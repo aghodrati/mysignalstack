@@ -150,5 +150,24 @@
     "trade_worthy": false,
     "context": "Airbound aims to build autonomous electric aircraft with manufacturing costs and operating costs far below existing drones, initially targeting cargo and later passenger travel. The article argues that sufficiently cheap flight could displace vans, trucks, cars, and other ground transportation, while also noting major unresolved engineering, safety, regulatory, manufacturing, and operational obstacles. Uber\u2019s Zipline relationship may provide defensive positioning, but it could also expose Uber to dependence on external drone platforms or competition from a lower-cost operator such as Airbound.",
     "source": "Not Boring"
+  },
+  {
+    "id": "f40ed5c9a066ed5e",
+    "ticker": "UBER",
+    "source_link": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+    "source_title": "Cybersecurity Monday: The COVID Moment Is Here",
+    "event_type": "other",
+    "created": "2026-11-30",
+    "claim": "UBER faces incremental privacy-breach liability and reputational risk",
+    "direction": "short",
+    "confidence": 0.97,
+    "importance": 4,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The Fireworks neocloud breach reportedly exposed data that led Uber to notify approximately 150,000 people that their driver\u2019s-license information had been taken. The article presents this as a supply-chain security failure involving multiple vendors, which could create costs from customer remediation, regulatory scrutiny, litigation, and trust erosion, although it provides no estimate of Uber\u2019s financial exposure or operational impact.",
+    "source": "SemiAnalysis"
   }
 ]

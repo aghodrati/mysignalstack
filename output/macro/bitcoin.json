@@ -1389,5 +1389,171 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "month",
+    "date": "2026-11-30",
+    "value": 58856.8515625,
+    "delta": -24.78208934242111,
+    "history": [
+      [
+        "2026-11-01",
+        78248.453125
+      ],
+      [
+        "2026-11-02",
+        76677.296875
+      ],
+      [
+        "2026-11-03",
+        77345.046875
+      ],
+      [
+        "2026-11-04",
+        80405.2890625
+      ],
+      [
+        "2026-11-05",
+        75942.125
+      ],
+      [
+        "2026-11-06",
+        75746.9296875
+      ],
+      [
+        "2026-11-07",
+        75747.578125
+      ],
+      [
+        "2026-11-08",
+        74584.6484375
+      ],
+      [
+        "2026-11-09",
+        75223.1484375
+      ],
+      [
+        "2026-11-10",
+        73720.1171875
+      ],
+      [
+        "2026-11-11",
+        73964.46875
+      ],
+      [
+        "2026-11-12",
+        71342.96875
+      ],
+      [
+        "2026-11-13",
+        68249.2734375
+      ],
+      [
+        "2026-11-14",
+        64128.05078125
+      ],
+      [
+        "2026-11-15",
+        65305.0625
+      ],
+      [
+        "2026-11-16",
+        64855.84375
+      ],
+      [
+        "2026-11-17",
+        64893.9453125
+      ],
+      [
+        "2026-11-18",
+        62987.265625
+      ],
+      [
+        "2026-11-19",
+        61901.8203125
+      ],
+      [
+        "2026-11-20",
+        58798.98046875
+      ],
+      [
+        "2026-11-21",
+        60094.08984375
+      ],
+      [
+        "2026-11-22",
+        61161.91015625
+      ],
+      [
+        "2026-11-23",
+        61210.984375
+      ],
+      [
+        "2026-11-24",
+        59747.765625
+      ],
+      [
+        "2026-11-25",
+        60378.19921875
+      ],
+      [
+        "2026-11-26",
+        60494.7109375
+      ],
+      [
+        "2026-11-27",
+        59866.37109375
+      ],
+      [
+        "2026-11-28",
+        59321.421875
+      ],
+      [
+        "2026-11-29",
+        59959.484375
+      ],
+      [
+        "2026-11-30",
+        58856.8515625
+      ]
+    ],
+    "narrative": "Bitcoin was essentially flat to slightly lower over the month, and the headlines do not identify a clear single catalyst. The discussion in \"From Cuts To Hikes: How 2026 Rewrote Bitcoin's Macro Outlook\" points to a potentially less supportive rate backdrop, while \"Nvidia Surges 31% - Why Is Bitcoin Still Struggling?\" underscores weak crypto-specific momentum; Paul Tudor Jones\u2019 increased ETF position is a bullish counterpoint but not enough to establish a broad trend.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Weekly Market Pulse: Random Thoughts",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      },
+      {
+        "title": "Billionaire Paul Tudor Jones\u2019 Firm Nearly Doubled Its Bitcoin ETF Shares to 1.36 Million",
+        "domain": "Yahoo",
+        "date": "20261127"
+      },
+      {
+        "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Friday Amid Technology Stock Rebound",
+        "domain": "Yahoo",
+        "date": "20261127"
+      },
+      {
+        "title": "From Cuts To Hikes: How 2026 Rewrote Bitcoin's Macro Outlook",
+        "domain": "SeekingAlpha",
+        "date": "20261127"
+      },
+      {
+        "title": "Market Brief: Nvidia Surges 31% - Why Is Bitcoin Still Struggling?",
+        "domain": "SeekingAlpha",
+        "date": "20261125"
+      },
+      {
+        "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Jensen Huang Returns to Nvidia",
+        "domain": "Yahoo",
+        "date": "20261123"
+      }
+    ],
+    "fetch_succeeded": true,
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

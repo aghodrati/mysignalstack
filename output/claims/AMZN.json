@@ -1727,5 +1727,43 @@
     "trade_worthy": false,
     "context": "The reported results include material limitations: software descriptor generation is much slower for indirect memory accesses, MXFP8 matrix multiplication reaches only 68.6% utilization in one full-chip test because of power throttling, and wider collectives are substantially slower than chip-local communication. These issues could require workload-specific optimization and limit how broadly the headline TCO advantage translates into production workloads, even though chip-local topology and newer Trainium3n racks mitigate some communication constraints.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "e72c83443219a935",
+    "ticker": "AMZN",
+    "source_link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+    "source_title": "Agentic Commerce and Cart Construction",
+    "event_type": "competitive",
+    "created": "2026-11-30",
+    "claim": "Amazon risks missing the broader agentic-commerce opportunity",
+    "direction": "short",
+    "confidence": 0.91,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Amazon\u2019s Alexa for Shopping focuses on product recommendations, comparison, price tracking, deal monitoring, and purchasing across Amazon and the web. The article argues that consumers will increasingly want an AI partner that understands a broader project or problem, iterates on requirements, and constructs carts across multiple retailers. Because Amazon\u2019s offering begins with an existing shopping need and emphasizes checkout, it may lose strategic ground to general-purpose agents that define solutions and assemble purchases before transaction execution.",
+    "source": "Stratechery"
+  },
+  {
+    "id": "2941d99e4c6819f6",
+    "ticker": "AMZN",
+    "source_link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+    "source_title": "Agentic Commerce and Cart Construction",
+    "event_type": "competitive",
+    "created": "2026-11-30",
+    "claim": "Amazon retains a strong position in transaction-focused agentic shopping",
+    "direction": "long",
+    "confidence": 0.82,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article acknowledges that Amazon\u2019s logistics and product-selection advantages make it an attractive place to complete purchases, and that Alexa for Shopping can act on customers\u2019 behalf, including purchasing when prices are right and handling groceries. This gives Amazon a credible near-term position if agentic commerce remains primarily an enhanced shopping and checkout interface, even though the author believes the larger opportunity lies in project-oriented cart construction.",
+    "source": "Stratechery"
   }
 ]

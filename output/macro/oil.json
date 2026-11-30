@@ -1289,5 +1289,151 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "month",
+    "date": "2026-11-30",
+    "value": 83.48999786376953,
+    "delta": -13.445989367411194,
+    "history": [
+      [
+        "2026-11-02",
+        96.45999908447266
+      ],
+      [
+        "2026-11-03",
+        96.08999633789062
+      ],
+      [
+        "2026-11-04",
+        88.12000274658203
+      ],
+      [
+        "2026-11-05",
+        90.5199966430664
+      ],
+      [
+        "2026-11-06",
+        90.83000183105469
+      ],
+      [
+        "2026-11-09",
+        86.8499984741211
+      ],
+      [
+        "2026-11-10",
+        86.04000091552734
+      ],
+      [
+        "2026-11-11",
+        86.52999877929688
+      ],
+      [
+        "2026-11-12",
+        88.73999786376953
+      ],
+      [
+        "2026-11-13",
+        88.55999755859375
+      ],
+      [
+        "2026-11-16",
+        85.72000122070312
+      ],
+      [
+        "2026-11-17",
+        86.01000213623047
+      ],
+      [
+        "2026-11-18",
+        83.26000213623047
+      ],
+      [
+        "2026-11-19",
+        83.20999908447266
+      ],
+      [
+        "2026-11-20",
+        83.9800033569336
+      ],
+      [
+        "2026-11-23",
+        80.16999816894531
+      ],
+      [
+        "2026-11-24",
+        82.05000305175781
+      ],
+      [
+        "2026-11-25",
+        83.68000030517578
+      ],
+      [
+        "2026-11-27",
+        83.08000183105469
+      ],
+      [
+        "2026-11-30",
+        83.48999786376953
+      ]
+    ],
+    "narrative": "WTI fell sharply over the month, but the headlines do not identify a clear single catalyst. The most relevant developments were uncertainty around OPEC+ after its delayed production-quota decision and Iraq considering suspending OPEC membership amid a capacity dispute, both of which could weaken confidence in supply coordination; reports of Houthi-Saudi mediation and Trump urging Israel not to attack Iran may have reduced immediate geopolitical-risk support for prices.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Iraq Considering Suspension Of OPEC Membership Amid Dispute With Saudi Arabia Over Capacity",
+        "domain": "Benzinga",
+        "date": "20261130"
+      },
+      {
+        "title": "'Houthis say proposal sent to Oman for mediation with Saudis' - Al Jazeera",
+        "domain": "Benzinga",
+        "date": "20261130"
+      },
+      {
+        "title": "'Trump to Axios: Israel shouldn't attack Iran before new government is formed' - Axios Interview",
+        "domain": "Benzinga",
+        "date": "20261130"
+      },
+      {
+        "title": "Commodities: OPEC+ Delays Production Quota Decision",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      },
+      {
+        "title": "Short-Term Energy Outlook, November 2026",
+        "domain": "SeekingAlpha",
+        "date": "20261127"
+      },
+      {
+        "title": "Exchange-Traded Funds Higher as US Equities Advance in Friday Trading",
+        "domain": "Yahoo",
+        "date": "20261127"
+      },
+      {
+        "title": "Sector Update: Energy Stocks Advance Premarket Friday",
+        "domain": "Yahoo",
+        "date": "20261127"
+      },
+      {
+        "title": "Commodities: Copper And Gold Rebound While Oil Extends Gains",
+        "domain": "SeekingAlpha",
+        "date": "20261127"
+      },
+      {
+        "title": "Sector Update: Energy Stocks Lean Lower Pre-Bell Wednesday",
+        "domain": "Yahoo",
+        "date": "20261125"
+      },
+      {
+        "title": "Stock Market Today: Nvidia\u2019s Board Shuts the Door on Huang as Chip Stocks Sink Before a Make-or-Break AI Week",
+        "domain": "ChartMill",
+        "date": "20261117"
+      }
+    ],
+    "fetch_succeeded": true,
+    "direction": "bearish",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

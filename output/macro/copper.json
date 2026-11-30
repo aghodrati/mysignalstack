@@ -1113,5 +1113,146 @@
     "direction": "bullish",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "month",
+    "date": "2026-11-30",
+    "value": 5.53849983215332,
+    "delta": -15.358754835231569,
+    "history": [
+      [
+        "2026-11-02",
+        6.543499946594238
+      ],
+      [
+        "2026-11-03",
+        6.378499984741211
+      ],
+      [
+        "2026-11-04",
+        6.4029998779296875
+      ],
+      [
+        "2026-11-05",
+        6.249000072479248
+      ],
+      [
+        "2026-11-06",
+        6.2179999351501465
+      ],
+      [
+        "2026-11-09",
+        6.328499794006348
+      ],
+      [
+        "2026-11-10",
+        6.2195000648498535
+      ],
+      [
+        "2026-11-11",
+        6.274499893188477
+      ],
+      [
+        "2026-11-12",
+        6.182499885559082
+      ],
+      [
+        "2026-11-13",
+        6.079500198364258
+      ],
+      [
+        "2026-11-16",
+        5.997499942779541
+      ],
+      [
+        "2026-11-17",
+        5.97599983215332
+      ],
+      [
+        "2026-11-18",
+        5.6595001220703125
+      ],
+      [
+        "2026-11-19",
+        5.625
+      ],
+      [
+        "2026-11-20",
+        5.4770002365112305
+      ],
+      [
+        "2026-11-23",
+        5.626999855041504
+      ],
+      [
+        "2026-11-24",
+        5.362500190734863
+      ],
+      [
+        "2026-11-25",
+        5.332499980926514
+      ],
+      [
+        "2026-11-27",
+        5.517000198364258
+      ],
+      [
+        "2026-11-30",
+        5.53849983215332
+      ]
+    ],
+    "narrative": "The month\u2019s sharp decline was most plausibly driven by an unwind of AI/data-center demand expectations: \u201cCopper Prices Plunge in Worst Day in Over a Year as AI Data-Center Bets Unravel,\u201d followed by reports that traders dumped AI bets and wiped out $50 billion. The later \u201cCopper And Gold Rebound\u201d headlines signal a bounce, but do not clearly reverse the underlying demand reassessment, while Druckenmiller\u2019s warning that 2027 could be disappointing added bearish sentiment.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Bullish Signals Appear Across The Precious Metals Sector",
+        "domain": "SeekingAlpha",
+        "date": "20261127"
+      },
+      {
+        "title": "Commodities: Copper And Gold Rebound While Oil Extends Gains",
+        "domain": "SeekingAlpha",
+        "date": "20261127"
+      },
+      {
+        "title": "Commodities: Oil Extends Rally As Copper Rebounds",
+        "domain": "SeekingAlpha",
+        "date": "20261126"
+      },
+      {
+        "title": "Whatever Happens to Copper Next, These 3 Investments Offer Different Ways to Play It",
+        "domain": "Yahoo",
+        "date": "20261119"
+      },
+      {
+        "title": "Copper Just Crashed 5% a Day After Druckenmiller Said He\u2019s Short",
+        "domain": "Yahoo",
+        "date": "20261119"
+      },
+      {
+        "title": "Copper Traders Dump AI Bets, Triggering a $50 Billion Wipeout",
+        "domain": "Benzinga",
+        "date": "20261119"
+      },
+      {
+        "title": "Copper Prices Plunge in Worst Day in Over a Year as AI Data-Center Bets Unravel",
+        "domain": "Yahoo",
+        "date": "20261118"
+      },
+      {
+        "title": "Druckenmiller Buys Miners, Warns '27 Could Be 'Disappointing'",
+        "domain": "Benzinga",
+        "date": "20261118"
+      },
+      {
+        "title": "NVIDIA\u2019s Shakeup Clouds Copper\u2019s AI Boom",
+        "domain": "Benzinga",
+        "date": "20261113"
+      }
+    ],
+    "fetch_succeeded": true,
+    "direction": "bearish",
+    "confidence": "medium",
+    "trade_worthy": true
   }
 ]

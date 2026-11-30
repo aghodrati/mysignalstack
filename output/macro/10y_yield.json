@@ -1252,5 +1252,143 @@
     ],
     "fetch_succeeded": true,
     "week": "2026-W48"
+  },
+  {
+    "period": "month",
+    "date": "2026-11-30",
+    "value": 4.960000038146973,
+    "delta": 0.06599998474121094,
+    "history": [
+      [
+        "2026-11-02",
+        4.894000053405762
+      ],
+      [
+        "2026-11-03",
+        4.952000141143799
+      ],
+      [
+        "2026-11-04",
+        4.894000053405762
+      ],
+      [
+        "2026-11-05",
+        4.836999893188477
+      ],
+      [
+        "2026-11-06",
+        4.859000205993652
+      ],
+      [
+        "2026-11-09",
+        4.863999843597412
+      ],
+      [
+        "2026-11-10",
+        4.982999801635742
+      ],
+      [
+        "2026-11-11",
+        4.998000144958496
+      ],
+      [
+        "2026-11-12",
+        5.103000164031982
+      ],
+      [
+        "2026-11-13",
+        5.1539998054504395
+      ],
+      [
+        "2026-11-16",
+        5.120999813079834
+      ],
+      [
+        "2026-11-17",
+        5.103000164031982
+      ],
+      [
+        "2026-11-18",
+        5.065999984741211
+      ],
+      [
+        "2026-11-19",
+        5.052000045776367
+      ],
+      [
+        "2026-11-20",
+        4.9120001792907715
+      ],
+      [
+        "2026-11-23",
+        4.918000221252441
+      ],
+      [
+        "2026-11-24",
+        4.9039998054504395
+      ],
+      [
+        "2026-11-25",
+        4.8480000495910645
+      ],
+      [
+        "2026-11-27",
+        4.935999870300293
+      ],
+      [
+        "2026-11-30",
+        4.960000038146973
+      ]
+    ],
+    "narrative": "The modest 7-basis-point rise was most plausibly driven by renewed inflation and fiscal-risk concerns, reflected in the headline about hotter-than-expected October CPI and warnings of a potentially reckless 50-basis-point hike. The reports that the next Fed hike is priced and that interest costs are consuming a record share of spending likely reinforced upward pressure on longer-term yields, though no single headline clearly explains the move.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Time To Buy These Leading Stocks",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      },
+      {
+        "title": "The Fed's Next Hike Is Priced, The Dot Plot Is Not",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      },
+      {
+        "title": "CIO Weekly: Extraordinary Times In Markets And Boardrooms",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      },
+      {
+        "title": "Vanguard and iShares Bond ETFs Skip January Every Year. The Missing Check Arrives in December",
+        "domain": "Yahoo",
+        "date": "20261125"
+      },
+      {
+        "title": "Bond ETFs Haven\u2019t Been This Rewarding in Years, So Why Is Wall Street Dumping Them?",
+        "domain": "Yahoo",
+        "date": "20261119"
+      },
+      {
+        "title": "AGG Lost Money Over 5 Years. Is 60/40 Broken?",
+        "domain": "Yahoo",
+        "date": "20261119"
+      },
+      {
+        "title": "\u2018The Cost Of US Debt Is Surging At An Alarming Rate\u2019: Interest Eats Record 31% Of Spending, Says Market Commentator",
+        "domain": "Benzinga",
+        "date": "20261117"
+      },
+      {
+        "title": "\u2018Fed Is Fighting the Wrong Inflation\u2019: Strategist Warns Kevin Warsh Against \u2018Reckless\u2019 50-Basis-Point Rate Hike After Hotter-Than-Expected October CPI",
+        "domain": "Benzinga",
+        "date": "20261111"
+      },
+      {
+        "title": "QUICK SPARK: SPY, QQQ Attract $9B as ETF Investors Shrug Off Volatility Worries",
+        "domain": "Benzinga",
+        "date": "20261110"
+      }
+    ],
+    "fetch_succeeded": true
   }
 ]

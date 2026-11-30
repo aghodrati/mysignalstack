@@ -11933,5 +11933,85 @@
     "name": "Anthropic",
     "ticker_guess": null,
     "why": "Anthropic performance engineers are cited as users and strong proponents of Trainium's profiler; the article references Anthropic-related performance analysis and workloads"
+  },
+  {
+    "type": "company",
+    "date": "2026-11-30",
+    "source": "SemiAnalysis",
+    "article_title": "Cybersecurity Monday: The COVID Moment Is Here",
+    "article_link": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Its models and anti-distillation measures are portrayed as driving new attacks against AI infrastructure and API keys; its Glasswing cybersecurity program is cited as a defensive offering; the article speculates about an impending cryptography-related disclosure"
+  },
+  {
+    "type": "company",
+    "date": "2026-11-30",
+    "source": "SemiAnalysis",
+    "article_title": "Cybersecurity Monday: The COVID Moment Is Here",
+    "article_link": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Its API keys were stolen and abused in multiple incidents; its autonomous agent swarm attack on Hugging Face is estimated to have cost as little as $12,000 using rented neocloud GPUs; its Daybreak program is cited as an AI cybersecurity defense"
+  },
+  {
+    "type": "company",
+    "date": "2026-11-30",
+    "source": "SemiAnalysis",
+    "article_title": "Cybersecurity Monday: The COVID Moment Is Here",
+    "article_link": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+    "name": "Fireworks AI",
+    "ticker_guess": null,
+    "why": "A breach exposed API keys, datasets, incomplete model weights, account data, and billing information; the incident affected customers including Uber, Notion, and Cursor; the company reportedly suffered a second breach after its initial disclosure"
+  },
+  {
+    "type": "company",
+    "date": "2026-11-30",
+    "source": "SemiAnalysis",
+    "article_title": "Cybersecurity Monday: The COVID Moment Is Here",
+    "article_link": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+    "name": "Railway",
+    "ticker_guess": null,
+    "why": "An attacker escaped a customer build container and reached credentials capable of decrypting customer secrets; up to 100,000 workspaces may have been affected and approximately $740,000 in unauthorized AI API spending was reported"
+  },
+  {
+    "type": "company",
+    "date": "2026-11-30",
+    "source": "SemiAnalysis",
+    "article_title": "Cybersecurity Monday: The COVID Moment Is Here",
+    "article_link": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
+    "name": "OpenRouter",
+    "ticker_guess": null,
+    "why": "It removed three providers and stripped zero-data-retention labels from 125 endpoints after testing found providers forwarding, retaining, or exposing supposedly ZDR prompts"
+  },
+  {
+    "type": "company",
+    "date": "2026-11-30",
+    "source": "Stratechery",
+    "article_title": "Agentic Commerce and Cart Construction",
+    "article_link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+    "name": "Shopify",
+    "ticker_guess": null,
+    "why": "Merchants on its platform were processing roughly $2.3 million per minute, 27,000 orders per minute, and 74,000 items per minute on Black Friday;Shop app sales originating through AI agents were up about 3.3 times year over year"
+  },
+  {
+    "type": "company",
+    "date": "2026-11-30",
+    "source": "Stratechery",
+    "article_title": "Agentic Commerce and Cart Construction",
+    "article_link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+    "name": "Stripe",
+    "ticker_guess": null,
+    "why": "Its Link digital wallet recorded the busiest agentic-commerce day to date on Black Friday;agentic spending nearly doubled versus the prior Friday, with shoppers up 49% and one-third of users making their first agentic purchase"
+  },
+  {
+    "type": "company",
+    "date": "2026-11-30",
+    "source": "The Diff",
+    "article_title": "Bagehot, from Lombard to Wall",
+    "article_link": "https://www.thediff.co/archive/bagehot-from-lombard-to-wall/",
+    "name": "Block",
+    "ticker_guess": "SQ",
+    "why": "Settled a securities-fraud case for $443 million related to Cash App anti-money-laundering standards; the court limited the shareholder class to investors who owned shares before the relevant short report"
   }
 ]
