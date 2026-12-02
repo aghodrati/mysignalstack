@@ -777,5 +777,43 @@
     "trade_worthy": false,
     "context": "The article says SpaceX will give every American child one share, while Elon Musk will personally provide another and intends to add one share annually. Musk\u2019s personal gifts would transfer existing ownership rather than dilute the company, but the company-provided initial share could require new issuance and therefore reduce existing holders\u2019 percentage ownership; the article does not provide SpaceX\u2019s total share count or issuance terms.",
     "source": "Not Boring"
+  },
+  {
+    "id": "befa204fe4405e0c",
+    "ticker": "SPCX",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+    "source_title": "Nvidia Partners With SpaceX To Launch Datacenters Into Space",
+    "event_type": "product_launch",
+    "created": "2026-12-02",
+    "claim": "SpaceX gains validation for its orbital AI-datacenter strategy",
+    "direction": "long",
+    "confidence": 0.86,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Nvidia selected SpaceX to develop and launch Kyber Galaxy, a space-qualified system expected to fly next year on solar-powered Starmind satellites. Nvidia also describes the system as a reference architecture for other space-qualified deployments, while FCC approval for up to one million orbital AI datacenters supports a potentially large future market for SpaceX\u2019s launch and satellite infrastructure. However, the article provides no expected revenue, contract value, or evidence that broader adoption will follow.",
+    "source": "Next Platform"
+  },
+  {
+    "id": "f583f18f9a7ad1f2",
+    "ticker": "SPCX",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+    "source_title": "Nvidia Partners With SpaceX To Launch Datacenters Into Space",
+    "event_type": "product_launch",
+    "created": "2026-12-02",
+    "claim": "Orbital datacenter economics could constrain SpaceX\u2019s AI-infrastructure opportunity",
+    "direction": "short",
+    "confidence": 0.9,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article says space datacenters face substantially higher costs than terrestrial facilities, with Boston Consulting Group estimating premiums of as much as 3x initially and about 1.5x even after a decade. Thermal management, spacecraft integration, and management of very large satellite constellations remain unresolved hurdles. These factors could limit customer demand, delay deployment, or reduce the profitability of SpaceX\u2019s orbital datacenter ambitions despite regulatory approval and Nvidia\u2019s partnership.",
+    "source": "Next Platform"
   }
 ]

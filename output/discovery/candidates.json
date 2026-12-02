@@ -12013,5 +12013,99 @@
     "name": "Block",
     "ticker_guess": "SQ",
     "why": "Settled a securities-fraud case for $443 million related to Cash App anti-money-laundering standards; the court limited the shareholder class to investors who owned shares before the relevant short report"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-01",
+    "source": "Stratechery",
+    "article_title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+    "article_link": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+    "name": "AI software",
+    "why": "AI-generated software is described as fundamentally different from human-written software; Frontier AI labs are positioned to capture the opportunity by delivering this software first"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-01",
+    "source": "Next Platform",
+    "article_title": "HPE Is The Best Barometer For Enterprise GenAI Adoption",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/01/hpe-is-the-best-barometer-for-enterprise-genai-adoption/5313804",
+    "name": "Hewlett Packard Enterprise",
+    "ticker_guess": "HPE",
+    "why": "Reported Q4 F2026 revenue of $14.55 billion, up 50.3% year over year; AI server revenue was estimated at $2.51 billion, up 2.9 times year over year; guided for fiscal 2027 revenue growth of 27%-35% and Cloud & AI growth of 30%-40%"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-01",
+    "source": "Next Platform",
+    "article_title": "HPE Is The Best Barometer For Enterprise GenAI Adoption",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/01/hpe-is-the-best-barometer-for-enterprise-genai-adoption/5313804",
+    "name": "Dell Technologies",
+    "ticker_guess": "DELL",
+    "why": "Had a $132.3 billion AI server and networking backlog at the end of its fiscal 2027 third quarter; generated approximately $37 billion in quarterly server and networking sales, about 2.6 times HPE\u2019s level"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-01",
+    "source": "Next Platform",
+    "article_title": "HPE Is The Best Barometer For Enterprise GenAI Adoption",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/01/hpe-is-the-best-barometer-for-enterprise-genai-adoption/5313804",
+    "name": "Juniper Networks",
+    "ticker_guess": "JNPR",
+    "why": "Its acquisition by HPE helped expand HPE\u2019s networking business; HPE\u2019s networking group generated $3.06 billion in Q4 sales, with routing revenue of $893 million"
+  },
+  {
+    "type": "company",
+    "date": "2026-11-30",
+    "source": "Next Platform",
+    "article_title": "The Moving Targets Of AI Spending Forecasts",
+    "article_link": "https://www.nextplatform.com/compute/2026/11/30/the-moving-targets-of-ai-spending-forecasts/5313505",
+    "name": "Gartner",
+    "ticker_guess": "IT",
+    "why": "Raised its AI infrastructure spending forecast to $1.56 trillion for 2026 and nearly $2.4 trillion for 2027; lowered some AI software and services forecasts; projects AI infrastructure revenue of $3.96 trillion across 2026 and 2027"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-01",
+    "source": "Doomberg",
+    "article_title": "Race to Zero",
+    "article_link": "https://newsletter.doomberg.com/p/race-to-zero",
+    "name": "gold",
+    "why": "Gold is discussed as a scarce store of value and competitor to Bitcoin; asteroid mining could make gold more abundant and cause prices to collapse, though the article considers early-2030s mining highly unlikely"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-01",
+    "source": "Doomberg",
+    "article_title": "Race to Zero",
+    "article_link": "https://newsletter.doomberg.com/p/race-to-zero",
+    "name": "Bitcoin",
+    "why": "Bitcoin and gold are presented as non-government-controlled stores of value whose worth depends on broad belief; AI-accelerated cryptographic attacks could threaten Bitcoin\u2019s digital infrastructure"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-01",
+    "source": "Doomberg",
+    "article_title": "Race to Zero",
+    "article_link": "https://newsletter.doomberg.com/p/race-to-zero",
+    "name": "artificial intelligence",
+    "why": "Advanced AI could accelerate software development and cryptographic cracking; the article examines whether AI could make asteroid mining feasible sooner than expected"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-01",
+    "source": "Doomberg",
+    "article_title": "Race to Zero",
+    "article_link": "https://newsletter.doomberg.com/p/race-to-zero",
+    "name": "quantum computing",
+    "why": "Quantum computing is identified as a longstanding potential threat to Bitcoin\u2019s elliptic-curve digital signatures and cryptographic security"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-01",
+    "source": "Doomberg",
+    "article_title": "Race to Zero",
+    "article_link": "https://newsletter.doomberg.com/p/race-to-zero",
+    "name": "asteroid mining",
+    "why": "The article considers whether mining space resources could make gold abundant; it concludes that asteroid mining in the early 2030s remains highly improbable"
   }
 ]

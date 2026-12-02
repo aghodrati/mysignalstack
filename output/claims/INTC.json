@@ -1442,5 +1442,43 @@
     "trade_worthy": false,
     "context": "Intel is pursuing a reported $2.3 billion acquisition of quantum software maker Classiq. CTO Pushkar Ranade said adding Classiq would shift Intel\u2019s quantum group from a decade-long research-and-development effort into an actual quantum computing business, complementing Intel\u2019s quantum chips and SDK with software capabilities. The move could improve Intel\u2019s competitive positioning against vendors such as IBM, D-Wave, Rigetti, and IonQ that already emphasize full-stack offerings, although the acquisition remains only a reported pursuit and the article provides no evidence of near-term revenue impact.",
     "source": "Next Platform"
+  },
+  {
+    "id": "d047708a450e7fd4",
+    "ticker": "INTC",
+    "source_link": "https://www.nextplatform.com/compute/2026/11/30/the-moving-targets-of-ai-spending-forecasts/5313505",
+    "source_title": "The Moving Targets Of AI Spending Forecasts",
+    "event_type": "guidance",
+    "created": "2026-11-30",
+    "claim": "AI infrastructure growth expands demand opportunities for Intel components",
+    "direction": "long",
+    "confidence": 0.68,
+    "importance": 4,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Gartner\u2019s sharply higher AI infrastructure forecasts cover servers, storage, and switching systems using Intel components alongside Nvidia, AMD, and hyperscaler-developed chips. The projected $1.56 trillion of 2026 revenue and nearly $2.4 trillion of 2027 revenue therefore enlarges the market Intel can address, but the article provides no evidence of Intel\u2019s market share, design wins, or ability to capture this growth.",
+    "source": "Next Platform"
+  },
+  {
+    "id": "766cd7e61bbc66b7",
+    "ticker": "INTC",
+    "source_link": "https://www.nextplatform.com/compute/2026/11/30/the-moving-targets-of-ai-spending-forecasts/5313505",
+    "source_title": "The Moving Targets Of AI Spending Forecasts",
+    "event_type": "guidance",
+    "created": "2026-11-30",
+    "claim": "AI adoption threatens Intel\u2019s legacy IT platform demand",
+    "direction": "short",
+    "confidence": 0.62,
+    "importance": 5,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article projects more than $1 trillion of cumulative decline in legacy IT platform spending from 2024 through 2027 as AI spending rises from 13.7% to 55.1% of overall IT spending. Because Intel supplies processors and related components for traditional server infrastructure, this migration creates a bearish demand risk for its established business, although Intel could also participate in the expanding AI infrastructure market.",
+    "source": "Next Platform"
   }
 ]

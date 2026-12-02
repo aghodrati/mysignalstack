@@ -1287,5 +1287,18 @@
   "https://stratechery.com/2026/agentic-commerce-and-cart-construction/": [
     "AMZN",
     "META"
+  ],
+  "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880": [
+    "NVDA",
+    "SPCX"
+  ],
+  "https://www.nextplatform.com/compute/2026/12/01/hpe-is-the-best-barometer-for-enterprise-genai-adoption/5313804": [
+    "AMD",
+    "NVDA"
+  ],
+  "https://www.nextplatform.com/compute/2026/11/30/the-moving-targets-of-ai-spending-forecasts/5313505": [
+    "AMD",
+    "INTC",
+    "NVDA"
   ]
 }

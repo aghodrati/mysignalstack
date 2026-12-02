@@ -738,5 +738,55 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.74,
     "confidence_after": 0.74
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-02",
+    "thesis": "AMD remains a moderately bullish, execution-dependent AI infrastructure and server-CPU growth story, with strong realized momentum and major 2027 upside potential offset by Nvidia and custom-silicon competition, HBM and system constraints, software gaps, lower initial Helios margins, and demanding valuation.",
+    "direction": "long",
+    "confidence": 0.6384,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.68,
+    "earnings_direction": "long",
+    "earnings_confidence": 0.9,
+    "pre_critic_confidence": 0.76,
+    "critic_multiplier": 0.84,
+    "expected_return_pct": 15,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "Data Center revenue continues compounding and management delivers on its expectation for more than 100% AI-related growth in 2027.",
+      "Venice Epyc ramps successfully, converting strong hyperscaler, enterprise, HPE, and Google demand into further CPU share gains and improving supply availability.",
+      "Helios and MI455X deployments scale at Microsoft, Meta, OpenAI, Anthropic, Oracle, and other customers with improving yields, margins, and ROCm production readiness.",
+      "AMD closes the inference software gap through ROCm, ATOM, TileRT, vLLM, SGLang, and distributed-serving improvements, narrowing performance-per-dollar gaps to Nvidia, TPU, and Trainium.",
+      "HBM, packaging, wafer, substrate, and optical-component capacity expands sufficiently to let AMD monetize demand rather than remain allocation constrained."
+    ],
+    "invalidation": [
+      "Nvidia, Google TPU, AWS Trainium, Microsoft Maia, OpenAI Jalape\u00f1o, or other custom accelerators sustain large production inference advantages that materially reduce AMD deployments, pricing, or utilization.",
+      "Helios suffers meaningful launch delays, yield problems, reliability issues, weak gross margins, or customer build-out delays, preventing the anticipated 2027 accelerator ramp.",
+      "HBM and broader component shortages persist long enough to cap AMD shipments, while rising memory costs compress accelerator economics and margins.",
+      "AMD fails to make ROCm, ATOM, and distributed inference sufficiently production-ready, leaving the company with benchmark wins but weak adoption on mainstream serving stacks.",
+      "Server CPU demand shifts materially toward Arm and hyperscaler-designed processors, undermining Venice-driven share gains and the agentic-AI CPU thesis.",
+      "Revenue or earnings growth slows materially relative to the roughly 37.8% revenue and 91.2% earnings growth backdrop, the 56% gross-margin outlook, or current consensus expectations, triggering valuation compression."
+    ],
+    "reasoning": "The bullish direction is supported by strong operating momentum, a 7.44% EPS beat, confident earnings-call guidance for accelerating Data Center, CPU, and Helios growth, and a corroborating fundamental outlook, but confidence is restrained by roughly 37x forward earnings, 20.9x EV/revenue, moderate operating margins, and increasingly credible competing hardware and software ecosystems.",
+    "claims_considered": 197
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-02",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [
+      "The thesis asserts a demanding valuation, but none of the provided claims contains valuation, share-price, or multiple evidence, making that conclusion unsupported.",
+      "\u201cMajor 2027 upside potential\u201d overstates the evidence: the claims support substantial TAM and product opportunity, but explicitly note that roadmap products have not been translated into specific revenue, earnings, or valuation outcomes and face demand-realization risk.",
+      "The synthesis describes strong realized momentum without sufficiently distinguishing realized Q1/Q2 revenue and Data Center growth from largely prospective Helios, MI450/MI455X, Venice, and 2027 accelerator expectations.",
+      "The offsetting risks are understated: multiple high-confidence claims identify severe and current inference disadvantages versus Nvidia, persistent software and networking gaps, HBM constraints, custom-silicon pressure, and delayed Helios ramp, while the thesis frames these mainly as execution-dependent rather than potentially limiting the core AI-growth case.",
+      "The phrase \u201clower initial Helios margins\u201d is only indirectly supported by claims about higher manufacturing, power, reliability, memory, and partner costs; no claim directly establishes initial margin levels or their magnitude."
+    ],
+    "llm_multiplier": 0.84,
+    "llm_reasoning": "The thesis broadly reflects the claims\u2019 bullish-versus-bearish balance, but it overreaches on valuation, 2027 upside, realized AI momentum, and the severity of current competitive and execution risks.",
+    "final_multiplier": 0.84,
+    "confidence_before": 0.76,
+    "confidence_after": 0.6384
   }
 ]
