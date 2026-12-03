@@ -1300,5 +1300,19 @@
     "AMD",
     "INTC",
     "NVDA"
+  ],
+  "https://www.nextplatform.com/compute/2026/12/03/hpe-takes-aim-at-ai-tokenomics/5314137": [
+    "AMD",
+    "NVDA"
+  ],
+  "https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987": [
+    "AMZN",
+    "CBRS",
+    "NVDA"
+  ],
+  "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model": [
+    "AMZN",
+    "GOOGL",
+    "NVDA"
   ]
 }

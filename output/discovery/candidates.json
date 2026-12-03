@@ -12107,5 +12107,133 @@
     "article_link": "https://newsletter.doomberg.com/p/race-to-zero",
     "name": "asteroid mining",
     "why": "The article considers whether mining space resources could make gold abundant; it concludes that asteroid mining in the early 2030s remains highly improbable"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-02",
+    "source": "Stratechery",
+    "article_title": "AWS re:Invent, Structural Security, Containing Agents",
+    "article_link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+    "name": "AI agents",
+    "why": "- AWS\u2019s annual announcement focused on how to effectively deliver agentic computing"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-02",
+    "source": "Stratechery",
+    "article_title": "AWS re:Invent, Structural Security, Containing Agents",
+    "article_link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+    "name": "Open-weight AI",
+    "why": "- The announcement included a new open-weights model"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-03",
+    "source": "Next Platform",
+    "article_title": "HPE Takes Aim At AI Tokenomics",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/03/hpe-takes-aim-at-ai-tokenomics/5314137",
+    "name": "Hewlett Packard Enterprise",
+    "ticker_guess": "HPE",
+    "why": "Introduced XL Open Private Cloud AI, token-based metering and billing, workload routing, Project Andiamo, and new ProLiant Gen13 systems; expanded its Helios AI infrastructure platform and emphasized owned infrastructure as a way to reduce rising AI token costs"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-03",
+    "source": "Next Platform",
+    "article_title": "HPE Takes Aim At AI Tokenomics",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/03/hpe-takes-aim-at-ai-tokenomics/5314137",
+    "name": "Juniper Networks",
+    "ticker_guess": "JNPR",
+    "why": "HPE's Helios validated design uses Juniper QFX5252 switches for scale-up networking and QFX5250 switches for scale-out, front-end, and storage connectivity; Juniper networking is supported by Project Andiamo"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-03",
+    "source": "Next Platform",
+    "article_title": "HPE Takes Aim At AI Tokenomics",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/03/hpe-takes-aim-at-ai-tokenomics/5314137",
+    "name": "Schneider Electric",
+    "ticker_guess": "SU.PA",
+    "why": "Working with HPE and AMD on a liquid-cooling reference design for Helios AI systems"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-03",
+    "source": "Next Platform",
+    "article_title": "HPE Takes Aim At AI Tokenomics",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/03/hpe-takes-aim-at-ai-tokenomics/5314137",
+    "name": "Kioxia",
+    "ticker_guess": null,
+    "why": "HPE's Alletra MP X10000 storage offering for Helios uses Kioxia LC9 Series 245TB SSDs; the configuration is intended to provide almost 100 petabytes of capacity in two racks"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-02",
+    "source": "Next Platform",
+    "article_title": "AWS Forges Its Own SRAM-Heavy AI Compute Engine For Decode",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987",
+    "name": "Groq",
+    "ticker_guess": null,
+    "why": "Its Language Processing Units are presented as a benchmark for low-latency inference; Nvidia acquired most of its assets for $20 billion nearly a year ago."
+  },
+  {
+    "type": "company",
+    "date": "2026-12-02",
+    "source": "Interconnects",
+    "article_title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+    "article_link": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Discussed as a leading closed-frontier AI lab; said to be pacing frontier releases and publicly addressing model distillation defenses; Gemini and Anthropic models are treated as key competitors in the closed-model race"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-02",
+    "source": "Interconnects",
+    "article_title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+    "article_link": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Discussed as a leading closed-frontier AI lab competing with Anthropic and Google; published a November distillation-defense announcement; podcast predicts it may IPO in 2027"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-02",
+    "source": "Interconnects",
+    "article_title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+    "article_link": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "name": "Thinking Machines",
+    "ticker_guess": null,
+    "why": "Released Inkling 2 Small and Inkling 2 Mini with relatively permissive licenses; described as having a strong post-training pipeline and contributing to the US open-model ecosystem"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-02",
+    "source": "Interconnects",
+    "article_title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+    "article_link": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "name": "Kimi",
+    "ticker_guess": null,
+    "why": "Identified as a Chinese open-model provider whose model performance is ahead of Amazon Ergo; described as shifting toward revenue-sharing licensing"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-02",
+    "source": "Interconnects",
+    "article_title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+    "article_link": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+    "name": "Zhipu",
+    "ticker_guess": null,
+    "why": "Identified as a Chinese frontier open-model provider; described as shifting toward revenue-sharing licensing and potentially affected by restrictions on compute and data access"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-02",
+    "source": "Not Boring",
+    "article_title": "My Essay on Michael Levin in LIFE",
+    "article_link": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
+    "name": "Runway",
+    "ticker_guess": null,
+    "why": "Building foundational AI for generating, editing and producing video, images and audio; claims 65M+ users and support for more than 80 media models; offers integrations with ChatGPT, Claude, Grok, Cursor and Replit"
   }
 ]

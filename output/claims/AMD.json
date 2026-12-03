@@ -3741,5 +3741,43 @@
     "trade_worthy": false,
     "context": "The article expects AI hardware prices to moderate as DRAM, HBM, flash memory, and packaging supply catches up with demand, and argues that AI infrastructure growth will eventually flatten as model-training and deployment capacity become sufficient. It places that inflection anywhere from 2030 to 2040, making the risk relevant to AMD\u2019s long-run accelerator growth and pricing power but too uncertain and distant to size precisely.",
     "source": "Next Platform"
+  },
+  {
+    "id": "d21ac7038aa35dad",
+    "ticker": "AMD",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/03/hpe-takes-aim-at-ai-tokenomics/5314137",
+    "source_title": "HPE Takes Aim At AI Tokenomics",
+    "event_type": "product_launch",
+    "created": "2026-12-03",
+    "claim": "HPE\u2019s expanded Helios platform supports AMD AI infrastructure demand",
+    "direction": "long",
+    "confidence": 0.86,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "HPE is expanding its AMD Helios rack-scale AI platform with validated Juniper networking designs, AMD Vulcano NICs, ROCm software integration, RDMA, large-scale Alletra/Kioxia storage, and a liquid-cooling reference design with Schneider Electric. These integrations make AMD-based AI systems easier for customers to deploy for inference and HPC, potentially improving AMD\u2019s platform competitiveness and supporting demand, but the article provides no order, revenue, or market-share indication.",
+    "source": "Next Platform"
+  },
+  {
+    "id": "070434498f436010",
+    "ticker": "AMD",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/03/hpe-takes-aim-at-ai-tokenomics/5314137",
+    "source_title": "HPE Takes Aim At AI Tokenomics",
+    "event_type": "product_launch",
+    "created": "2026-12-03",
+    "claim": "Project Andiamo could broaden AMD GPU deployments through service providers",
+    "direction": "long",
+    "confidence": 0.78,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "HPE\u2019s planned Project Andiamo software will provision, orchestrate, and operate shared AI infrastructure across AMD and Nvidia GPUs, enabling service providers to sell AI capacity as a service without building the management stack themselves. This could lower adoption friction and expand AMD\u2019s access to shared enterprise and neocloud infrastructure, although AMD competes directly with Nvidia within the same platform and initial availability is only planned for the next quarter.",
+    "source": "Next Platform"
   }
 ]

@@ -549,5 +549,24 @@
     "trade_worthy": false,
     "context": "Cerebras ended the third quarter with a $26.1 billion revenue backlog, primarily tied to OpenAI. The OpenAI arrangement covers 750 megawatts of inference capacity and could reach $20 billion-$30 billion through 2032 if additional capacity options are exercised, but much of that value depends on future capacity deployment and OpenAI exercising options. AWS, Oracle, and Microsoft commitments do not yet diversify reported backlog or revenue.",
     "source": "Next Platform"
+  },
+  {
+    "id": "cf3d42fac8d5bfc5",
+    "ticker": "CBRS",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987",
+    "source_title": "AWS Forges Its Own SRAM-Heavy AI Compute Engine For Decode",
+    "event_type": "product_launch",
+    "created": "2026-12-02",
+    "claim": "AWS\u2019s in-house decode hardware threatens Cerebras\u2019 AWS inference opportunity",
+    "direction": "short",
+    "confidence": 0.82,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "AWS previously planned to pair Trainium3 for inference prefill with Cerebras CS-3/WSE-3 systems for decode, with Cerebras citing up to 5X higher tokens per second than Trainium3 alone. Trainium3SR is AWS\u2019s own SRAM-heavy decode system, reportedly running AWS\u2019s Ergo model more than 5X faster than Trainium3 alone, and is entering Bedrock availability in coming months. The article explicitly says this system could reduce the need for the AWS-Cerebras disaggregated arrangement, though the extent of any displacement remains unconfirmed.",
+    "source": "Next Platform"
   }
 ]
