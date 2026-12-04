@@ -125,5 +125,48 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.7,
     "confidence_after": 0.7
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-04",
+    "thesis": "CBRS has compelling near-term growth and product momentum, but its extreme valuation, weak hardware margins, customer concentration, and intensifying in-house and GPU-based inference competition create an unfavorable risk/reward profile over the next several months.",
+    "direction": "short",
+    "confidence": 0.8,
+    "fundamental_direction": "neutral",
+    "fundamental_confidence": 0.72,
+    "earnings_direction": null,
+    "earnings_confidence": null,
+    "pre_critic_confidence": 0.8,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": -25,
+    "expected_horizon_days": 180,
+    "catalysts": [
+      "AWS Trainium3SR reduces or displaces planned Cerebras decode deployments in Bedrock and pressures Cerebras pricing",
+      "TileRT and other software-optimized NVIDIA inference solutions divert fungible speed-tier demand from dedicated Cerebras systems",
+      "Third-quarter hardware margins remain near 11% or deteriorate as production ramps and aggressive customer pricing persist",
+      "OpenAI-related backlog capacity is delayed, options are not exercised, or reported revenue remains concentrated in that customer",
+      "Unchanged CS-4 SRAM capacity and high power requirements limit adoption for large-model and long-context workloads"
+    ],
+    "invalidation": [
+      "CS-4 achieves broad production adoption with roughly 2x throughput at similar customer total cost and drives materially stronger orders",
+      "CS-4 and CS-5 ramps deliver management's expected 2027 sales tripling while manufacturing partners improve margins substantially",
+      "Oracle OCI, AMD Helios, AWS, and other partners generate diversified, recurring Cerebras demand that offsets AWS in-house silicon risk",
+      "Cerebras sustains rapid revenue growth while expanding cloud and services revenue and converts the reported EPS beat into durable profitability",
+      "Cerebras demonstrates that its bandwidth advantage remains decisive enough to preserve pricing power despite TileRT and Trainium3SR"
+    ],
+    "reasoning": "The reported quarter beat the -$0.14 EPS estimate with $0.12 EPS, and growth, services expansion, CS-4, and partner opportunities are meaningful positives, but the neutral fundamental picture highlights 73.2x forward earnings, 23.2x EV/revenue, deeply negative operating margins, and insider-selling risk, while no earnings-call evidence offsets the latest AWS competitive threat and low-margin, concentrated backlog concerns.",
+    "claims_considered": 31
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-04",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.8,
+    "confidence_after": 0.8
   }
 ]

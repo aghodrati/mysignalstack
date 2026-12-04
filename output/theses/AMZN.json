@@ -224,5 +224,49 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.82,
     "confidence_after": 0.82
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-04",
+    "thesis": "AMZN remains a high-confidence long as accelerating, highly profitable AWS demand, increasingly competitive custom silicon, and expanding infrastructure capacity outweigh heavy capex, financing, regulatory, and commerce-competition risks.",
+    "direction": "long",
+    "confidence": 0.84,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.8,
+    "earnings_direction": null,
+    "earnings_confidence": null,
+    "pre_critic_confidence": 0.84,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": 18,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "Trainium3 and Trainium3SR scale across AWS and demonstrate sustained inference cost, latency, and margin advantages versus Nvidia and other accelerators.",
+      "External Trainium3 sales begin in 2027, creating incremental merchant-silicon revenue beyond AWS consumption.",
+      "AWS converts its large backlog and largely booked Trainium and Graviton capacity into continued high growth and operating-profit expansion.",
+      "Project Houdini, SAMDC, secured power, and broader datacenter buildout accelerate usable AWS capacity during persistent AI demand.",
+      "Graviton5 adoption, DuckDB integration, Greenlight, Ergo, and other enterprise AI services increase AWS consumption and customer retention."
+    ],
+    "invalidation": [
+      "AI infrastructure capex and debt financing materially weaken Amazon's free cash flow, margins, or returns on invested capital without corresponding AWS monetization.",
+      "Trainium3/3SR adoption, execution, software maturity, or supply fails to deliver the reported cost and performance advantages, leaving AWS dependent on Nvidia and external inference suppliers.",
+      "AWS growth, backlog conversion, or utilization decelerates materially as AI demand disappoints or customers shift to Meta, neoclouds, AMD, or other alternatives.",
+      "Datacenter permitting, power, component, memory, or optical-supply constraints substantially delay capacity deployment beyond current plans.",
+      "Anthropic or other AI-governance restrictions, agentic-commerce competition, or antitrust actions materially reduce the value of Amazon's AI and consumer-platform advantages.",
+      "The reported EPS miss persists into broader earnings deterioration, while valuation compresses as growth, margin expansion, or cash-flow conversion fall short."
+    ],
+    "reasoning": "The independent fundamental picture is bullish on strong growth and improving profitability, the latest reported quarter showed only a modest EPS miss at $1.89 versus $1.96 expected, and no earnings-call picture was provided, so the dense positive AWS/custom-silicon evidence supports a long but with moderated confidence for execution, capital-intensity, financing, and valuation risks.",
+    "claims_considered": 108
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-04",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.84,
+    "confidence_after": 0.84
   }
 ]

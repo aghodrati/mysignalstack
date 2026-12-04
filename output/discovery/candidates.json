@@ -12235,5 +12235,55 @@
     "name": "Runway",
     "ticker_guess": null,
     "why": "Building foundational AI for generating, editing and producing video, images and audio; claims 65M+ users and support for more than 80 media models; offers integrations with ChatGPT, Claude, Grok, Cursor and Replit"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "SemiAnalysis",
+    "article_title": "The Everything Store Now Sells Annapurna Silicon",
+    "article_link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+    "name": "Groq",
+    "ticker_guess": null,
+    "why": "Its LP30/LPX SRAM inference systems are identified as a key competitor to Amazon Trainium3SR; Trn3SR is described as having substantially more SRAM per chip and potentially lower total cost."
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "SemiAnalysis",
+    "article_title": "The Everything Store Now Sells Annapurna Silicon",
+    "article_link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+    "name": "Astera Labs",
+    "ticker_guess": null,
+    "why": "Its Scorpio PCIe switches, Leo CXL memory controllers, and expected PCIe 7 Aries components are specified throughout the Trainium3SR and Trainium4 system designs; Amazon systems rely on these components for accelerator, memory, and networking connectivity."
+  },
+  {
+    "type": "company",
+    "date": "2026-12-03",
+    "source": "Stratechery",
+    "article_title": "An Interview With AWS CEO Matt Garman About AWS\u2019s Past and Future",
+    "article_link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Served as an anchor customer and design partner for AWS Trainium 2; helped AWS understand the requirements of modern large language models"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-03",
+    "source": "Stratechery",
+    "article_title": "An Interview With AWS CEO Matt Garman About AWS\u2019s Past and Future",
+    "article_link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+    "name": "DuckDB",
+    "ticker_guess": null,
+    "why": "AWS acquired the DuckDB company in August; AWS plans to embed its analytics engine across Athena, Redshift and EMR; positioned as a next-generation alternative to Spark for agentic analytics"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-03",
+    "source": "Next Platform",
+    "article_title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
+    "article_link": "https://www.nextplatform.com/ai/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5313397",
+    "name": "VMware",
+    "ticker_guess": null,
+    "why": "VMware Cloud Foundation is presented as Broadcom\u2019s platform for VMs, containers, and AI workloads; Broadcom says its NVMe memory tiering can reduce server total cost of ownership by up to 42%"
   }
 ]

@@ -568,5 +568,24 @@
     "trade_worthy": false,
     "context": "AWS previously planned to pair Trainium3 for inference prefill with Cerebras CS-3/WSE-3 systems for decode, with Cerebras citing up to 5X higher tokens per second than Trainium3 alone. Trainium3SR is AWS\u2019s own SRAM-heavy decode system, reportedly running AWS\u2019s Ergo model more than 5X faster than Trainium3 alone, and is entering Bedrock availability in coming months. The article explicitly says this system could reduce the need for the AWS-Cerebras disaggregated arrangement, though the extent of any displacement remains unconfirmed.",
     "source": "Next Platform"
+  },
+  {
+    "id": "871725ea0d056b1b",
+    "ticker": "CBRS",
+    "source_link": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
+    "source_title": "The Everything Store Now Sells Annapurna Silicon",
+    "event_type": "product_launch",
+    "created": "2026-12-04",
+    "claim": "Amazon\u2019s in-house decode silicon threatens Cerebras demand and pricing",
+    "direction": "short",
+    "confidence": 0.9,
+    "importance": 9,
+    "expected_return_pct": -12.0,
+    "expected_horizon_days": 180,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "Amazon had announced a multiyear AWS partnership to deploy Cerebras CS-3 systems for Bedrock, with Trainium handling prefill and Cerebras handling decode. The article argues Trainium3SR offers Amazon a more economical internal alternative by combining substantially more SRAM per chip with local DDR5 pools for KV-cache management, while AWS can target lower system costs than Cerebras. Consequently, Amazon may no longer need Cerebras for fast inference and could reduce future deployments or demand lower pricing, although Cerebras CS-4 retains a bandwidth advantage that may mitigate the competitive impact.",
+    "source": "SemiAnalysis"
   }
 ]

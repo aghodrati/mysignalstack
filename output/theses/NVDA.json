@@ -1342,5 +1342,51 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.78,
     "confidence_after": 0.78
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-04",
+    "thesis": "NVDA remains a fundamentally strong but increasingly risk-adjusted long: exceptional demand, Rubin-led growth, ecosystem breadth and supply-constrained customer orders outweigh rising custom-accelerator competition, financing exposure, memory-driven margin compression and regulatory risks over the next year.",
+    "direction": "long",
+    "confidence": 0.74,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.9,
+    "earnings_direction": "long",
+    "earnings_confidence": 0.78,
+    "pre_critic_confidence": 0.74,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": 25,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "Fiscal 2028 growth near the guided 70% level or continued upward revisions as Vera Rubin ramps.",
+      "Sustained hyperscaler, enterprise, neocloud and sovereign AI infrastructure spending, supported by the reported $2.5 trillion cloud-industry backlog and strong Dell and HPE orders.",
+      "Factory-built Rubin systems and expanded packaging, testing and optical capacity accelerating installation, revenue conversion and supply availability.",
+      "Production validation of Rubin's performance-per-dollar and tokens-per-megawatt advantages, particularly in agentic inference and power-constrained datacenters.",
+      "Continued evidence that CUDA, vLLM/SGLang integration, networking and full-stack systems preserve share against AMD, TPUs and custom accelerators.",
+      "Further quarterly execution above expectations, building on reported EPS of $2.68 versus the $2.48 estimate."
+    ],
+    "invalidation": [
+      "Material deceleration in hyperscaler or enterprise AI capex, cloud backlog conversion or token demand, including evidence that infrastructure returns are insufficient to support current spending.",
+      "Trainium, TPU, Maia, Cerebras or other custom accelerators achieving sustained production adoption and materially displacing Nvidia systems in inference or training.",
+      "Gross margin falling materially below the guided 71%-72% trough or persistent HBM, optical, logic and power shortages preventing demand conversion.",
+      "Large losses, defaults or impairments from Nvidia's guarantees, investments, take-or-pay arrangements and neocloud financing exposure.",
+      "Escalation of export-control, China-access, antitrust or governance investigations that restrict shipments, raise costs or impair customer confidence.",
+      "A renewed leadership disruption or evidence that Huang's reinstatement does not restore execution, supplier priority or strategic continuity.",
+      "A material valuation de-rating caused by growth slowing substantially below the fundamental and earnings-call outlook."
+    ],
+    "reasoning": "The independent fundamental picture, bullish earnings-call guidance and latest quarter's 8.27% EPS beat support a long bias, while the broad and credible risks around competition, supply costs, financing, regulation and leadership justify less-than-high confidence and a moderate expected return.",
+    "claims_considered": 200
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-04",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.74,
+    "confidence_after": 0.74
   }
 ]

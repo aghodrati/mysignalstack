@@ -1043,5 +1043,24 @@
     "trade_worthy": false,
     "context": "Broadcom is explicitly listed among the U.S. companies dependent on Chinese companies, Chinese engineers, and Chinese suppliers in the AI hardware supply chain. The article argues that passage of the Remote Access Security Act or similar measures would sever Chinese labs\u2019 remote access to U.S. GPUs, reduce cross-border engineering and open-source collaboration, motivate China to accelerate domestic accelerators, and potentially reduce chip production and AI-sector growth. These effects could raise supply-chain friction or weaken demand across Broadcom\u2019s AI-related business, but the article provides no direct estimate of Broadcom\u2019s exposure.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "1d7bebf328937588",
+    "ticker": "AVGO",
+    "source_link": "https://www.nextplatform.com/ai/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5313397",
+    "source_title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
+    "event_type": "competitive",
+    "created": "2026-12-03",
+    "claim": "VMware demand could strengthen Broadcom\u2019s enterprise software outlook",
+    "direction": "long",
+    "confidence": 0.8,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The survey indicates VMs remain central to production infrastructure, with AI and agentic workloads driving further VM adoption and VM-based isolation. Broadcom-sponsored content positions VMware Cloud Foundation as a platform for virtual machines, containers, AI workloads, resource pooling, and GPU/server utilization, while rising DRAM costs and low on-premises GPU utilization increase the value proposition of improving infrastructure efficiency. This supports potential demand for Broadcom\u2019s VMware software, but the article provides no sales, bookings, pricing, or adoption data specific to VCF.",
+    "source": "Next Platform"
   }
 ]

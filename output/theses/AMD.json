@@ -788,5 +788,51 @@
     "final_multiplier": 0.84,
     "confidence_before": 0.76,
     "confidence_after": 0.6384
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-04",
+    "thesis": "AMD remains a high-growth, execution-sensitive long: exceptional data-center momentum, Venice CPU share gains, and expanding Helios/AI demand outweigh serious HBM, software, custom-silicon, margin, and valuation risks, but the stock requires continued delivery rather than merely favorable TAM narratives.",
+    "direction": "long",
+    "confidence": 0.8,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.68,
+    "earnings_direction": "long",
+    "earnings_confidence": 0.9,
+    "pre_critic_confidence": 0.8,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": 18,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "Data Center revenue continues compounding, with 2027 revenue more than doubling as management expects.",
+      "Venice Epyc 9006 ramps across its broad OEM and cloud platform base, converting strong CPU demand into further share gains against Intel and Arm alternatives.",
+      "Helios and MI455X shipments scale at Microsoft, Meta, OpenAI, Oracle, HPE, and other service providers, validating AMD's rack-scale platform and improving accelerator revenue.",
+      "ROCm, ATOM, TileRT, and distributed-inference optimizations close enough of Nvidia's production software gap to improve AMD's performance per dollar on mainstream serving stacks.",
+      "AMD secures sufficient HBM, packaging, substrate, and optical-component capacity to meet demand without materially sacrificing gross margin.",
+      "Enterprise adoption of AMD-based AI Factory and Helios systems broadens beyond a small group of hyperscalers."
+    ],
+    "invalidation": [
+      "MI455X and Helios ramp delays, early-yield problems, or customer build-out and power constraints materially defer the expected 2027 AI revenue acceleration.",
+      "HBM, packaging, substrate, or optical shortages prevent AMD from converting demand into shipments, or rising component costs compress accelerator margins despite pricing power.",
+      "Nvidia, Google TPU, AWS Trainium, Microsoft Maia, OpenAI Jalape\u00f1o, Broadcom-led custom silicon, or other alternatives sustain large performance-per-dollar and software advantages that reduce AMD inference deployments and pricing.",
+      "ROCm, ATOM, networking, and distributed-serving reliability remain materially behind CUDA-based production stacks, limiting utilization and customer adoption despite favorable hardware specifications.",
+      "Arm and hyperscaler-designed CPUs, especially AWS Graviton, erode AMD's server-CPU share faster than Venice gains offset the structural shift away from x86.",
+      "Growth slows enough that the roughly 37x forward-earnings and 20.9x EV/revenue valuation compresses, or operating margins fail to improve from approximately 14.4%.",
+      "The strong earnings trajectory reverses, including a miss against the $13.0 billion Q3 revenue framework or deterioration from the latest $2.09 EPS result versus the $1.95 estimate."
+    ],
+    "reasoning": "The independent fundamental and earnings-call pictures are strongly bullish, and the latest quarter delivered a real 7.44% EPS beat with 50% revenue growth and 56% gross margin, while repeated evidence supports CPU and data-center execution; however, concentrated customer exposure, lower initial AI margins, supply constraints, formidable custom-silicon/software competition, and demanding valuation temper confidence and expected upside.",
+    "claims_considered": 200
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-04",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.8,
+    "confidence_after": 0.8
   }
 ]

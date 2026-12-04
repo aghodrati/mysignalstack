@@ -172,5 +172,48 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.62,
     "confidence_after": 0.62
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-04",
+    "thesis": "Intel\u2019s near-term earnings recovery and 18A execution are outweighed by accelerating AMD and Arm share losses, AWS insourcing, weak AI-accelerator exposure, foundry losses, and a demanding valuation, making the stock vulnerable to underperformance over the next year.",
+    "direction": "short",
+    "confidence": 0.79,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.68,
+    "earnings_direction": null,
+    "earnings_confidence": null,
+    "pre_critic_confidence": 0.79,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": -18,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "AMD Venice continues to outperform Intel Xeon on agents-per-dollar, performance, and price/performance, pressuring Intel\u2019s server pricing and share.",
+      "AWS continues migrating workloads to Graviton and expanding Trainium, reducing demand for Intel x86 CPUs and externally sourced AI infrastructure.",
+      "Intel\u2019s reported earnings or 2027 guidance continue to disappoint relative to elevated valuation expectations.",
+      "Intel\u2019s foundry losses remain large while external-customer revenue stays limited, and advanced packaging fails to achieve volume traction.",
+      "Delayed or weaker Diamond Rapids and HPC platform availability causes customers to defer Intel deployments or shift to AMD and Arm alternatives."
+    ],
+    "invalidation": [
+      "Sustained DCAI growth, supply expansion, pricing power, and margin improvement demonstrate that Intel can convert CPU scarcity and AI-host demand into durable share and cash-flow gains.",
+      "Intel materially improves server performance-per-watt and reverses AMD and Arm share losses, including successful adoption of next-generation Xeon platforms.",
+      "Panther Lake and 18A deliver competitive performance, yield, cost, and margins at scale, while 14A and foundry customer commitments progress ahead of expectations.",
+      "Foundry external revenue accelerates meaningfully and operating losses narrow toward breakeven, validating the capital raised for manufacturing and packaging expansion.",
+      "Further earnings materially beat expectations and guidance rises enough to justify the roughly 42x forward P/E and 8.8x EV/revenue valuation."
+    ],
+    "reasoning": "The latest quarter beat the $0.40 EPS estimate with $0.52 reported EPS, and the independent fundamental picture is moderately bullish, but there is no earnings-call evidence while the stronger, newer competitive evidence points to structural server displacement and ongoing execution risk that the premium valuation does not adequately discount.",
+    "claims_considered": 81
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-04",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.79,
+    "confidence_after": 0.79
   }
 ]

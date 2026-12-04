@@ -359,5 +359,24 @@
     "trade_worthy": false,
     "context": "Arm CEO Rene Haas extended his contract through 2033, while Nvidia reinstated Jensen Huang as CEO. This materially reduces the likelihood that Haas will leave Arm to succeed Huang, lowering near- to medium-term CEO succession and leadership-disruption risk for Arm.",
     "source": "Next Platform"
+  },
+  {
+    "id": "649d56b7d83c41c4",
+    "ticker": "ARM",
+    "source_link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+    "source_title": "An Interview With AWS CEO Matt Garman About AWS\u2019s Past and Future",
+    "event_type": "competitive",
+    "created": "2026-12-03",
+    "claim": "AWS adoption strengthens ARM\u2019s position in cloud server CPUs",
+    "direction": "long",
+    "confidence": 0.93,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Garman said more than 98% of AWS\u2019s 1,000 largest customers intentionally use Graviton for at least some workloads, and AWS has deployed more Graviton chips in recent years than Intel and AMD x86 chips combined. AWS also claims Graviton offers 20%\u201330% better performance at 10%\u201320% lower pricing for applicable workloads, suggesting sustained hyperscaler and enterprise validation of ARM-based server computing. The article does not quantify the direct financial benefit to ARM or specify royalty economics.",
+    "source": "Stratechery"
   }
 ]

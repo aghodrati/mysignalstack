@@ -1314,5 +1314,25 @@
     "AMZN",
     "GOOGL",
     "NVDA"
+  ],
+  "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna": [
+    "AMD",
+    "AMZN",
+    "CBRS",
+    "INTC",
+    "NVDA",
+    "TSM"
+  ],
+  "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/": [
+    "AMD",
+    "AMZN",
+    "ARM",
+    "INTC",
+    "MSFT",
+    "NVDA",
+    "TSM"
+  ],
+  "https://www.nextplatform.com/ai/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5313397": [
+    "AVGO"
   ]
 }
