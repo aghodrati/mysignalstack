@@ -777,5 +777,43 @@
     "trade_worthy": false,
     "context": "The article argues Jensen Huang personally secured Nvidia\u2019s supply commitments and preferential South Korean HBM allocation. It estimates SK Hynix\u2019s 2027 HBM4 pricing at roughly $3.0\u2013$3.3 per Gb for Nvidia versus $3.7\u2013$4.1 per Gb for other Tier 1 customers, with Nvidia\u2019s priority allegedly supported by reciprocal GPU allocation. Huang\u2019s departure could reduce that preferential relationship, allowing SK Hynix to allocate more capacity to AMD, Broadcom, Amazon, Google, and other customers at higher prices; the article estimates more than 70% of total capacity could be non-Nvidia by 2028.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "8cb9d58a981833a8",
+    "ticker": "SKHY",
+    "source_link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+    "source_title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+    "event_type": "regulatory",
+    "created": "2026-12-04",
+    "claim": "SK hynix\u2019s Wuxi DRAM capacity faces a long-term technology ceiling",
+    "direction": "short",
+    "confidence": 0.91,
+    "importance": 9,
+    "expected_return_pct": -10.0,
+    "expected_horizon_days": 365,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "SK hynix\u2019s Wuxi fab produces nearly 30% of its DRAM wafers, but foreign-owned Chinese fabs require annual US licenses and cannot freely expand or upgrade. The article says EUV equipment cannot be shipped to China; while 1a DRAM can be supported by running limited EUV layers in South Korea, 1b and 1c require more EUV steps that make this workaround too costly to scale. This could cap Wuxi\u2019s future node migration and constrain SK hynix\u2019s DRAM capacity growth and competitiveness.",
+    "source": "SemiAnalysis"
+  },
+  {
+    "id": "22ab7d749eefda7c",
+    "ticker": "SKHY",
+    "source_link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+    "source_title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+    "event_type": "regulatory",
+    "created": "2026-12-04",
+    "claim": "Chinese controls on YMTC IP could disrupt SK hynix\u2019s advanced NAND roadmap",
+    "direction": "short",
+    "confidence": 0.79,
+    "importance": 7,
+    "expected_return_pct": -6.0,
+    "expected_horizon_days": 240,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "SK hynix plans to begin V10 NAND mass production in the first half of 2027, targeting 128TB drives, using YMTC\u2019s Xtacking 3D-stacking technology. China is drafting restrictions on memory-design IP exports, and the article says Korean NAND roadmaps using YMTC patents may require Chinese regulatory approval while their Chinese-fab equipment remains subject to annual US licenses. Failure to secure licenses could delay or increase the cost of SK hynix\u2019s post-V10 NAND development and weaken its ability to use Chinese production capacity.",
+    "source": "SemiAnalysis"
   }
 ]

@@ -268,5 +268,49 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.84,
     "confidence_after": 0.84
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-05",
+    "thesis": "AMZN remains a constructive long as accelerating AWS demand, increasingly competitive custom silicon, expanding AI capacity, and a durable consumer platform outweigh heavy capital intensity, financing, execution, and regulatory risks.",
+    "direction": "long",
+    "confidence": 0.84,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.8,
+    "earnings_direction": null,
+    "earnings_confidence": null,
+    "pre_critic_confidence": 0.84,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": 18,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "Trainium3 and Trainium3SR scale commercially, improving AWS inference economics and reducing reliance on Nvidia and external decode suppliers.",
+      "External Trainium3 sales begin in 2027, creating a new merchant-silicon revenue stream beyond AWS rentals.",
+      "AWS converts its large backlog and mostly booked accelerator capacity into sustained growth while Project Houdini, SAMDC, and secured power accelerate capacity deployment.",
+      "Ergo adoption through Bedrock and outside-AWS deployments increases enterprise AI consumption and utilization of Trainium infrastructure.",
+      "Graviton5 adoption expands, supporting AWS cost advantages, customer retention, and higher cloud margins."
+    ],
+    "invalidation": [
+      "AI infrastructure spending, debt financing, memory and accelerator inflation, or datacenter delays materially weaken free-cash-flow conversion and returns on invested capital.",
+      "Trainium3/3SR software, prefill, execution, or supply constraints prevent the reported cost and performance advantages from translating into meaningful customer adoption.",
+      "AWS loses substantial AI share to Nvidia-based neoclouds, Meta Compute, AMD, or cheaper inference alternatives such as Tensordyne.",
+      "Anthropic access restrictions, Ergo's licensing or adoption limitations, or rival AI shopping agents materially weaken Amazon's AI and commerce ecosystem.",
+      "Datacenter permitting, power, regulatory, or antitrust restrictions materially delay expansion beyond currently committed capacity, while valuation compresses if growth or margin expansion disappoints.",
+      "Amazon's reported EPS miss persists alongside weaker AWS growth, lower margins, or poor cash-flow conversion."
+    ],
+    "reasoning": "The fundamental picture supports a premium but reasonably justified long, while the latest quarter modestly missed EPS estimates at $1.89 versus $1.96 and no earnings-call picture is available, so confidence is tempered below maximum despite the broad and increasingly concrete AWS/custom-silicon consensus.",
+    "claims_considered": 114
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-05",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.84,
+    "confidence_after": 0.84
   }
 ]

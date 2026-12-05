@@ -1435,5 +1435,82 @@
     "direction": "bearish",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2026-12-05",
+    "value": 83.1500015258789,
+    "delta": 0.08425576947694857,
+    "history": [
+      [
+        "2026-11-30",
+        82.4000015258789
+      ],
+      [
+        "2026-12-01",
+        86.41000366210938
+      ],
+      [
+        "2026-12-02",
+        86.98999786376953
+      ],
+      [
+        "2026-12-03",
+        84.36000061035156
+      ],
+      [
+        "2026-12-04",
+        83.1500015258789
+      ]
+    ],
+    "narrative": "WTI was essentially unchanged for the week (+0.08), and the headlines do not identify a clear, specific catalyst for the move. The F-16 incident near Iran and the sanctions-related tanker story could add geopolitical or supply-risk support, while the OPEC+ quota-decision delay adds uncertainty, but none appears to have produced a decisive market reaction.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "'F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat'- WSJ",
+        "domain": "Benzinga",
+        "date": "20261204"
+      },
+      {
+        "title": "'Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow'- Bloomberg",
+        "domain": "Benzinga",
+        "date": "20261204"
+      },
+      {
+        "title": "Sector Update: Energy Stocks Edge Higher Pre-Bell Friday",
+        "domain": "Yahoo",
+        "date": "20261204"
+      },
+      {
+        "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
+        "domain": "Yahoo",
+        "date": "20261204"
+      },
+      {
+        "title": "Stock Market Today: Quantum Fears Lift Cybersecurity and Sink Bitcoin as Huang Faces the Senate",
+        "domain": "ChartMill",
+        "date": "20261204"
+      },
+      {
+        "title": "Stock Market Today: Chips Rally on Jensen Huang's Defense, but Lawmakers Call It \"Willful Blindness\"",
+        "domain": "ChartMill",
+        "date": "20261202"
+      },
+      {
+        "title": "VIX Falls, But The Options Market Isn't Buying The Rebound",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      },
+      {
+        "title": "Commodities: OPEC+ Delays Production Quota Decision",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W49",
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

@@ -1539,5 +1539,77 @@
     "direction": "bearish",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2026-12-05",
+    "value": 3783.300048828125,
+    "delta": 3.9482346223809417,
+    "history": [
+      [
+        "2026-11-30",
+        3665.800048828125
+      ],
+      [
+        "2026-12-01",
+        3627.699951171875
+      ],
+      [
+        "2026-12-02",
+        3679.5
+      ],
+      [
+        "2026-12-03",
+        3770.89990234375
+      ],
+      [
+        "2026-12-04",
+        3783.300048828125
+      ]
+    ],
+    "narrative": "Gold was essentially flat over the week, and the headlines provide no clear, specific catalyst for the modest rise. The article about U.S. war funding facing scrutiny could offer a marginal safe-haven tailwind, but the other gold headlines are largely retrospective and the broader market coverage points more to positioning and upcoming data than a decisive shift.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "ETFs to Benefit as US War Funding Faces Scrutiny",
+        "domain": "Yahoo",
+        "date": "20261204"
+      },
+      {
+        "title": "JPMorgan: Bitcoin Bets Turn \u2018Extreme,\u2019 No Immediate Risk for Now, Musk Says",
+        "domain": "Benzinga",
+        "date": "20261204"
+      },
+      {
+        "title": "Buy Gold Now? What $1 Million In GLD Became",
+        "domain": "Yahoo",
+        "date": "20261204"
+      },
+      {
+        "title": "If You Invested $1000 In SPDR Gold Shares Stock 5 Years Ago, You Would Have This Much Today",
+        "domain": "Benzinga",
+        "date": "20261203"
+      },
+      {
+        "title": "VIX Falls, But The Options Market Isn't Buying The Rebound",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      },
+      {
+        "title": "Week Ahead: Payrolls, Nvidia Hearing And MSCI Deletions",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      },
+      {
+        "title": "Stock Market Today: Bargain Hunters Hand Wall Street Its Best Week Since April 2025, but Nvidia (NVDA) Can't Shake Its China Problem",
+        "domain": "ChartMill",
+        "date": "20261130"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W49",
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

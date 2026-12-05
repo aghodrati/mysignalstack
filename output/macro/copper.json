@@ -1254,5 +1254,41 @@
     "direction": "bearish",
     "confidence": "medium",
     "trade_worthy": true
+  },
+  {
+    "period": "week",
+    "date": "2026-12-05",
+    "value": 5.578000068664551,
+    "delta": 1.1056709825455258,
+    "history": [
+      [
+        "2026-11-30",
+        5.461999893188477
+      ],
+      [
+        "2026-12-01",
+        5.504000186920166
+      ],
+      [
+        "2026-12-02",
+        5.589000225067139
+      ],
+      [
+        "2026-12-03",
+        5.618000030517578
+      ],
+      [
+        "2026-12-04",
+        5.578000068664551
+      ]
+    ],
+    "narrative": "No clear single catalyst is available because there were no relevant headlines provided for the week. The sharp gain was therefore most plausibly driven by broad positioning, momentum, or other unreported market factors rather than a headline-specific development.",
+    "has_clear_driver": false,
+    "headlines_used": [],
+    "fetch_succeeded": true,
+    "week": "2026-W49",
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

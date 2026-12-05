@@ -1119,5 +1119,43 @@
     "trade_worthy": false,
     "context": "AWS says it works directly with TSMC on the end-to-end design and supply chain for custom AI servers, including Trainium. Trainium 3 is ramping faster than Trainium 2, and AWS is deploying it internally, selling servers externally, and using it to underpin Bedrock and other services. This points to sustained incremental demand for TSMC manufacturing capacity as AWS expands custom silicon over the next several quarters, although the article provides no shipment or revenue figures for TSMC.",
     "source": "Stratechery"
+  },
+  {
+    "id": "c333ddc1af8f1892",
+    "ticker": "TSM",
+    "source_link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+    "source_title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+    "event_type": "regulatory",
+    "created": "2026-12-04",
+    "claim": "TSM\u2019s China manufacturing growth and technology upgrades face tighter constraints",
+    "direction": "short",
+    "confidence": 0.97,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "TSMC\u2019s Nanjing facility remains exempt from country-wide controls, but it requires annual US licenses and cannot freely expand capacity or upgrade nodes. The proposed MATCH Act could further restrict DUV, TSV, deposition equipment, servicing and upgrades for Chinese facilities, while allied pressure on the Netherlands and Japan could limit access to ASML-related refurbishment and upgrades. This would cap the long-term competitiveness and growth of TSM\u2019s Nanjing operations, although existing production may continue under licenses.",
+    "source": "SemiAnalysis"
+  },
+  {
+    "id": "bd19379d2e6d63d0",
+    "ticker": "TSM",
+    "source_link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+    "source_title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+    "event_type": "regulatory",
+    "created": "2026-12-04",
+    "claim": "TSM faces greater licensing friction serving restricted Chinese chip designers",
+    "direction": "short",
+    "confidence": 0.9,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The BIS rule requires foundries and packaging companies to obtain licenses for certain chips shipped anywhere unless the designer appears on an approved BIS list. Although major US designers including Nvidia, AMD, Intel, Apple, Broadcom, Qualcomm, Alphabet, Amazon, Meta, Microsoft and Tesla are currently approved, Chinese or otherwise restricted designers using TSMC and Samsung to tape out through Singapore or Malaysia lose the prior workaround. This could delay, reduce or eliminate some China-linked foundry orders and increase compliance costs for TSM.",
+    "source": "SemiAnalysis"
   }
 ]

@@ -1555,5 +1555,70 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2026-12-05",
+    "value": 42669.421875,
+    "delta": -28.070803891195506,
+    "history": [
+      [
+        "2026-11-29",
+        59959.484375
+      ],
+      [
+        "2026-11-30",
+        59535.66015625
+      ],
+      [
+        "2026-12-01",
+        59621.58203125
+      ],
+      [
+        "2026-12-02",
+        58867.9921875
+      ],
+      [
+        "2026-12-03",
+        52760.890625
+      ],
+      [
+        "2026-12-04",
+        45358.2890625
+      ],
+      [
+        "2026-12-05",
+        42669.421875
+      ]
+    ],
+    "narrative": "No clear single catalyst emerges from these headlines for Bitcoin's roughly flat weekly move. The \u201cBitcoin's Liquidity Problem\u201d commentary points to cautious positioning, while stronger tech equities and upcoming payrolls may have offsetting effects; overall, this looks like broad market drift rather than a headline-driven repricing.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "StablecoinX shares are trading higher after the company launched its flagship infrastructure software platform, StablecoinX Harness.",
+        "domain": "Benzinga",
+        "date": "20261203"
+      },
+      {
+        "title": "Whale's Insight: Bitcoin's Liquidity Problem: Who Will Buy The Dip?",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      },
+      {
+        "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Tech Stocks Extend Recovery",
+        "domain": "Yahoo",
+        "date": "20261130"
+      },
+      {
+        "title": "Week Ahead: Payrolls, Nvidia Hearing And MSCI Deletions",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W49",
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

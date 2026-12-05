@@ -12285,5 +12285,181 @@
     "name": "VMware",
     "ticker_guess": null,
     "why": "VMware Cloud Foundation is presented as Broadcom\u2019s platform for VMs, containers, and AI workloads; Broadcom says its NVMe memory tiering can reduce server total cost of ownership by up to 42%"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "SemiAnalysis",
+    "article_title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+    "article_link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+    "name": "Huawei",
+    "ticker_guess": null,
+    "why": "Chinese domestic accelerator supplier used for inference by Chinese AI companies; expected to benefit as China shifts toward onshore training and inference; could face stronger restrictions under prospective MATCH legislation"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "SemiAnalysis",
+    "article_title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+    "article_link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+    "name": "Yangtze Memory Technologies Co. (YMTC)",
+    "ticker_guess": null,
+    "why": "China is reportedly considering restricting YMTC licensing of its NAND technology to Samsung and SK hynix; its Xtacking technology is important to Korean NAND roadmaps; memory design IP may be added to China\u2019s export-restricted list"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "SemiAnalysis",
+    "article_title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+    "article_link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+    "name": "Samsung Electronics",
+    "ticker_guess": "005930.KS",
+    "why": "Samsung\u2019s NAND roadmap reportedly depends on YMTC\u2019s Xtacking technology; its Xi\u2019an fab in China is exempt from country-wide controls but requires annual US licenses; Samsung is among the foreign companies affected by potential restrictions on Chinese fab equipment and IP"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "SemiAnalysis",
+    "article_title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+    "article_link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+    "name": "Semiconductor Manufacturing International Corporation (SMIC)",
+    "ticker_guess": "0981.HK",
+    "why": "Named as a potential target of the MATCH Act; proposed rules could restrict its access to DUV tools, US-content equipment, servicing and upgrades; the legislation would also cover facilities ever owned or controlled by SMIC"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "SemiAnalysis",
+    "article_title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+    "article_link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+    "name": "Super Micro Computer",
+    "ticker_guess": "SMCI",
+    "why": "Reportedly told customers in Southeast Asia that Nvidia server orders could not be shipped; its server supply chain is exposed to Chinese components and the article identifies it as dependent on access to Chinese-linked AI demand"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "Next Platform",
+    "article_title": "AWS Takes A Different Tack With Ergo Open Weight AI Models",
+    "article_link": "https://www.nextplatform.com/ai/2026/12/04/aws-takes-a-different-tack-with-ergo-open-weight-ai-models/5314775",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Ergo was compared with Anthropic\u2019s Claude Opus 5.5 on coding tasks; the article says Ergo was 3.5X faster and one-tenth the cost in the cited Bedrock comparison"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "Citrini Research",
+    "article_title": "Cyber Shakedown",
+    "article_link": "https://www.citriniresearch.com/p/cyber-shakedown",
+    "name": "Cloudflare",
+    "ticker_guess": "NET",
+    "why": "Accelerated its plan to become fully post-quantum from 2029 to 2027; will require vendors protecting its data to use post-quantum cryptography"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "Citrini Research",
+    "article_title": "Cyber Shakedown",
+    "article_link": "https://www.citriniresearch.com/p/cyber-shakedown",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Was described as claiming to have broken encryption and promoting its cybersecurity products; cited as part of the recent encryption scare"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "Citrini Research",
+    "article_title": "Cyber Shakedown",
+    "article_link": "https://www.citriniresearch.com/p/cyber-shakedown",
+    "name": "Palo Alto Networks",
+    "ticker_guess": "PANW",
+    "why": "Identified as one of the cybersecurity companies related to the post-quantum transition and expected enterprise security spending"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-05",
+    "source": "Doomberg",
+    "article_title": "Cold Dish",
+    "article_link": "https://newsletter.doomberg.com/p/cold-dish",
+    "name": "natural gas",
+    "why": "European gas storage is described as scandalously low entering winter 2026\u20132027; Germany\u2019s storage tanks are reported to be less than half full; historic Russian gas flows through the Urengoy\u2013Pomary\u2013Uzhhorod pipeline are presented as having ended"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-05",
+    "source": "Doomberg",
+    "article_title": "Cold Dish",
+    "article_link": "https://newsletter.doomberg.com/p/cold-dish",
+    "name": "extreme weather",
+    "why": "A Siberian cold area could reach temperatures as low as -45\u00b0C; forecasts indicate extreme cold moving westward toward Central Europe by December 7, 2026; Germany is identified as a potentially affected country"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-05",
+    "source": "Doomberg",
+    "article_title": "Cold Dish",
+    "article_link": "https://newsletter.doomberg.com/p/cold-dish",
+    "name": "electricity markets",
+    "why": "German-Luxembourg day-ahead electricity prices reached \u20ac558.05/MWh; the price rose about 135% from \u20ac237.84/MWh for the prior day; intraday settlement prices reportedly ranged from about \u20ac225 to \u20ac994/MWh"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-05",
+    "source": "Doomberg",
+    "article_title": "Cold Dish",
+    "article_link": "https://newsletter.doomberg.com/p/cold-dish",
+    "name": "renewable power",
+    "why": "Weak winds limited electricity generation during the cold spell; reduced wind and sunshine are identified as compounding winter power-demand pressures"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #222",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+    "name": "Runway",
+    "ticker_guess": null,
+    "why": "Offers generative tools for video, images and audio used by more than 65 million people; counts Nvidia, Amazon and most Fortune 100 companies among its users"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #222",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+    "name": "Samsung Heavy Industries",
+    "ticker_guess": null,
+    "why": "Partnering with Mouserian to develop a 50 MW floating Texas data center expandable to 100 MW; plans to use shipyard-built modules and river-water cooling"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #222",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+    "name": "Euler Biologics",
+    "ticker_guess": null,
+    "why": "Exited stealth with EB-001, a bispecific antibody intended to build muscle and bone; expects to enter clinical trials in 12\u201318 months"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #222",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Faces increased competition from Amazon\u2019s open-weights Ergo model and Google\u2019s AI efforts; Amazon and Google are described as owning stakes in the company"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-04",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #222",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+    "name": "Ocean Atomics",
+    "ticker_guess": null,
+    "why": "Raised a $75 million seed round; signed an agreement with the U.S. Navy to study floating nuclear power plants"
   }
 ]

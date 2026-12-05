@@ -169,5 +169,24 @@
     "trade_worthy": false,
     "context": "ASML still needs to demonstrate feed-forward metrology, reliable die-to-wafer contact, adaptation of non-bonding stations for die processing, and a sufficiently clean process loop. The track design also introduces contamination and handling challenges distinct from lithography, while ASML has not publicly announced a product despite the patent activity and reported architecture work.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "8a9a97c09beaed7f",
+    "ticker": "ASML",
+    "source_link": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+    "source_title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+    "event_type": "regulatory",
+    "created": "2026-12-04",
+    "claim": "Expanded controls threaten ASML\u2019s China sales and installed-base service revenue",
+    "direction": "short",
+    "confidence": 0.9,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The proposed MATCH Act would seek to ban China-wide access to DUV lithography tools and pressure the Netherlands to restrict servicing, upgrades, and refurbishment of existing ASML equipment at covered Chinese entities. The article specifically identifies ASML-related upgrades and refurbishment as areas of heightened US-China pressure. However, the proposal is not yet enacted, and later revisions reportedly softened servicing provisions and allowed some allied exemptions, making the timing and ultimate scope uncertain.",
+    "source": "SemiAnalysis"
   }
 ]

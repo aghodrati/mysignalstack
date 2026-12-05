@@ -2202,5 +2202,43 @@
     "trade_worthy": false,
     "context": "The article argues that meaningful consumer agent commerce will involve agents solving broader problems and constructing carts across multiple retailers, while Meta CEO Mark Zuckerberg reportedly seeks a meaningful percentage of Muse transactions. Because cart construction\u2014not checkout\u2014is presented as the core value, and Muse transactions are reportedly being blocked by retailers, Meta\u2019s planned transaction-based monetization may struggle to scale. The article suggests advertising or user-paid agents could be more viable models, but does not establish a specific adoption or revenue timeline.",
     "source": "Stratechery"
+  },
+  {
+    "id": "84ca4ea627b52ef8",
+    "ticker": "META",
+    "source_link": "https://stratechery.com/2026/agent-questions/",
+    "source_title": "2026.49: Agent Questions",
+    "event_type": "product_launch",
+    "created": "2026-12-04",
+    "claim": "Meta gains a major opportunity in agentic commerce",
+    "direction": "long",
+    "confidence": 0.86,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Stratechery argues that agentic commerce is not mainly about completing a purchase; it is about using a problem-solving partner to understand needs and construct carts. Because current definitions and metrics are too narrow, this emerging behavior could create a substantial role for Meta, although the article does not specify adoption, monetization, competitive positioning, or a concrete timeframe.",
+    "source": "Stratechery"
+  },
+  {
+    "id": "e70ae5ca5d05582d",
+    "ticker": "META",
+    "source_link": "https://www.nextplatform.com/ai/2026/12/04/aws-takes-a-different-tack-with-ergo-open-weight-ai-models/5314775",
+    "source_title": "AWS Takes A Different Tack With Ergo Open Weight AI Models",
+    "event_type": "product_launch",
+    "created": "2026-12-04",
+    "claim": "AWS Ergo intensifies competition for Meta\u2019s open-model ecosystem",
+    "direction": "short",
+    "confidence": 0.84,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "AWS is positioning Ergo as an American open-weight alternative to Meta\u2019s Muse Spark Open model, Nvidia\u2019s Nemotron family, and Chinese models. Ergo can be downloaded, fine-tuned, distilled, and deployed outside AWS, while AWS is promoting its performance, low Bedrock pricing, and Trainium integration. This could reduce the differentiation and developer adoption advantage of Meta\u2019s open-model strategy, although the article provides no direct evidence of lost Meta revenue or users.",
+    "source": "Next Platform"
   }
 ]

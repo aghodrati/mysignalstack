@@ -1401,5 +1401,72 @@
     "direction": "bearish",
     "confidence": "medium",
     "trade_worthy": true
+  },
+  {
+    "period": "week",
+    "date": "2026-12-05",
+    "value": 45.68299865722656,
+    "delta": 5.828523758900039,
+    "history": [
+      [
+        "2026-11-30",
+        42.917999267578125
+      ],
+      [
+        "2026-12-01",
+        42.79800033569336
+      ],
+      [
+        "2026-12-02",
+        44.23699951171875
+      ],
+      [
+        "2026-12-03",
+        45.92599868774414
+      ],
+      [
+        "2026-12-04",
+        45.68299865722656
+      ]
+    ],
+    "narrative": "Silver's sharp weekly rebound appears to reflect a broader precious-metals rotation: the headline that gold and silver surged as Bitcoin fell below $53,000, alongside the Gold Miners ETF's 16% climb, supports renewed safe-haven and bargain-buying demand. However, the conflicting report that gold and silver had just fallen for a third straight month points to a rebound from weakness rather than a clearly established new catalyst.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Gold Miners ETF Climbs 16% in Under Two Weeks as Precious Metals Rebound",
+        "domain": "Yahoo",
+        "date": "20261203"
+      },
+      {
+        "title": "Bitcoin Crashes Below $53,000, Gold and Silver Surge \u2014 Peter Schiff Says Markets Are \u2018Acting Rationally\u2019",
+        "domain": "Benzinga",
+        "date": "20261203"
+      },
+      {
+        "title": "10 Undervalued Silver Miners With Surging Operating Cash Flow",
+        "domain": "SeekingAlpha",
+        "date": "20261201"
+      },
+      {
+        "title": "Gold and Silver Prices Just Fell for a Third Straight Month",
+        "domain": "Yahoo",
+        "date": "20261201"
+      },
+      {
+        "title": "KSLV: Silver Bullet Addition To My 21% Yielding Portfolio Watchlist",
+        "domain": "SeekingAlpha",
+        "date": "20261130"
+      },
+      {
+        "title": "Stock Market Today: Bargain Hunters Hand Wall Street Its Best Week Since April 2025, but Nvidia (NVDA) Can't Shake Its China Problem",
+        "domain": "ChartMill",
+        "date": "20261130"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W49",
+    "direction": "bullish",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

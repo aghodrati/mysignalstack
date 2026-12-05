@@ -182,5 +182,12 @@
     "closed_date": null,
     "actual_return_pct": null,
     "close_reason": null
+  },
+  {
+    "event": "closed",
+    "id": "5463e8d7819aa896",
+    "closed_date": "2026-12-05",
+    "actual_return_pct": 0.326228608861312,
+    "close_reason": "invalidated"
   }
 ]

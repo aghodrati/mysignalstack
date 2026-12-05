@@ -2962,5 +2962,24 @@
     "trade_worthy": false,
     "context": "The speakers describe Google\u2019s Gemini 4 Neon as a meaningful improvement, citing better reliability, speed, communication, and fewer unwanted safety lectures. They say it feels like a credible Claude replacement for some users and that adoption has increased because the model is more useful in ordinary agentic and coding workflows. This could support Google\u2019s competitive position and AI product adoption, although the evidence is primarily anecdotal and the article provides no quantified effect on revenue, margins, or market share.",
     "source": "Interconnects"
+  },
+  {
+    "id": "d82721a45cc1bb38",
+    "ticker": "GOOGL",
+    "source_link": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+    "source_title": "Weekly Dose of Optimism #222",
+    "event_type": "product_launch",
+    "created": "2026-12-04",
+    "claim": "DeepMind strengthens Google\u2019s competitive position in frontier AI",
+    "direction": "long",
+    "confidence": 0.86,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Google DeepMind\u2019s Apache-licensed CellGemma, trained on more than 564 million cell states, reportedly beat the population-average baseline across all 32 held-out evaluations and helped identify drugs that increased CAR-T visibility in cancer cell lines. This adds evidence of strong frontier-model capabilities and expands Google\u2019s AI presence into computational biology, although the model remains early-stage and the article gives no direct revenue or product-monetization pathway.",
+    "source": "Not Boring"
   }
 ]

@@ -1674,5 +1674,89 @@
       }
     ],
     "fetch_succeeded": true
+  },
+  {
+    "period": "week",
+    "date": "2026-12-05",
+    "value": 21.670000076293945,
+    "delta": -2.1399993896484375,
+    "history": [
+      [
+        "2026-11-30",
+        21.959999084472656
+      ],
+      [
+        "2026-12-01",
+        19.260000228881836
+      ],
+      [
+        "2026-12-02",
+        18.3799991607666
+      ],
+      [
+        "2026-12-03",
+        18.459999084472656
+      ],
+      [
+        "2026-12-04",
+        21.670000076293945
+      ]
+    ],
+    "narrative": "The VIX's 2.14-point weekly decline appears to reflect a broad unwinding of fear and renewed equity positioning, consistent with CNBC TV18's report that the gauge halved in six sessions and the CNBC headline that it made an unprecedented move. However, the headlines identify the volatility reversal rather than a clear underlying catalyst; the move was likely driven by positioning and a fading risk shock rather than one specific event.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "VIX Flashes Signal That a Major Stock Rally Is Coming, Analyst Says",
+        "domain": "Business Insider",
+        "date": "20261203"
+      },
+      {
+        "title": "Wall Street's Fear Gauge Just Made History. It Could be a Bullish Signal for Stocks",
+        "domain": "International Business Times",
+        "date": "20261203"
+      },
+      {
+        "title": "BT Opening Bell: Sensex rises 350 pts, Nifty crosses 25,750; here's what analysts say",
+        "domain": "Business Today",
+        "date": "20261203"
+      },
+      {
+        "title": "Wall Street fear gauge VIX halves in six sessions as investors return to stocks",
+        "domain": "CNBC TV18",
+        "date": "20261203"
+      },
+      {
+        "title": "The 'VIX' just did something it hasn't done in 40 years",
+        "domain": "CNBC",
+        "date": "20261202"
+      },
+      {
+        "title": "Sensex crashes 1,270 pts as crude oil, US yields rise on D-Street",
+        "domain": "The Hindu Business Line",
+        "date": "20261202"
+      },
+      {
+        "title": "Fear Gauge Gave Key Signal, Just Not What You Expected",
+        "domain": "Investor's Business Daily",
+        "date": "20261201"
+      },
+      {
+        "title": "VIX Falls, But The Options Market Isn't Buying The Rebound",
+        "domain": "Seeking Alpha",
+        "date": "20261130"
+      },
+      {
+        "title": "How to Read Today\u2019s Stock Market: 7 Indicators to Check Before Investing",
+        "domain": "TechBullion",
+        "date": "20261130"
+      },
+      {
+        "title": "How One CEO's Exit And Return Sent Wall Street's Fear Gauge On A Wild Ride",
+        "domain": "NDTV Profit",
+        "date": "20261129"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W49"
   }
 ]
