@@ -12461,5 +12461,15 @@
     "name": "Ocean Atomics",
     "ticker_guess": null,
     "why": "Raised a $75 million seed round; signed an agreement with the U.S. Navy to study floating nuclear power plants"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-05",
+    "source": "The Diff",
+    "article_title": "Longreads + Open Thread",
+    "article_link": "https://www.thediff.co/archive/longreads-open-thread-212/",
+    "name": "Situational Awareness",
+    "ticker_guess": null,
+    "why": "Profiled as an AI-focused organization whose employees are heavy users of inference; one team member reportedly spent $2 million on inference in a single month"
   }
 ]

@@ -85,5 +85,85 @@
     "reported_eps": 3.32,
     "surprise_pct": 2.53,
     "type": "earnings_result"
+  },
+  {
+    "call_date": "2026-12-09",
+    "when": "2026-12-09T16:00:00-05:00",
+    "eps_estimate": 3.83,
+    "reported_quarters": [
+      {
+        "earnings_date": "2025-12-11",
+        "eps_estimate": 1.87,
+        "reported_eps": 1.95,
+        "surprise_pct": 4.38
+      },
+      {
+        "earnings_date": "2026-03-04",
+        "eps_estimate": 2.02,
+        "reported_eps": 2.05,
+        "surprise_pct": 1.32
+      },
+      {
+        "earnings_date": "2026-06-03",
+        "eps_estimate": 2.4,
+        "reported_eps": 2.44,
+        "surprise_pct": 1.74
+      },
+      {
+        "earnings_date": "2026-09-02",
+        "eps_estimate": 3.24,
+        "reported_eps": 3.32,
+        "surprise_pct": 2.53
+      }
+    ],
+    "type": "earnings_reminder"
+  },
+  {
+    "date": "2026-12-06",
+    "call_date": "2026-12-09",
+    "narrative": "Investors should focus on whether Broadcom\u2019s AI-related demand remains strong and broad-based, while also watching for evidence that growth is translating into continued dividend expansion, as highlighted by Yahoo\u2019s recent coverage. The options-related headline suggests expectations for elevated post-earnings volatility, so guidance on the durability and pace of AI growth may matter more than the quarter\u2019s backward-looking results. Marvell\u2019s upgrade points to intensifying investor interest and competition in custom silicon and AI connectivity, making Broadcom\u2019s positioning and customer concentration important topics. The TSMC investment dispute and the Fed decision add macro and supply-chain context, but based on these headlines, my expectation is for a closely scrutinized report with a favorable bias if management reaffirms strong AI momentum and gives confident forward commentary.",
+    "headlines_used": [
+      {
+        "title": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing",
+        "domain": "Yahoo",
+        "date": "20261206"
+      },
+      {
+        "title": "Why One Wall Street Analyst Sees 60% Upside in Broadcom",
+        "domain": "Yahoo",
+        "date": "20261206"
+      },
+      {
+        "title": "Earnings Volatility Watch: Broadcom Tests The AI Trade, But 5 Stocks Are Priced Fo Bigger Swings This Week",
+        "domain": "Benzinga",
+        "date": "20261206"
+      },
+      {
+        "title": "Fed's Rate Decision In Focus Following Weak Jobs Data",
+        "domain": "SeekingAlpha",
+        "date": "20261205"
+      },
+      {
+        "title": "Trump Claims TSMC Pledged $365 Billion in US, But Chipmaker Insists Investment Remains $265 Billion After Groundbreaking Ceremony for New Arizona Facility",
+        "domain": "Benzinga",
+        "date": "20261204"
+      },
+      {
+        "title": "S&P 500 Top Movers: Gainers and Losers in Today's US Session",
+        "domain": "ChartMill",
+        "date": "20261204"
+      },
+      {
+        "title": "S&P 500 Top Movers: Gainers and Losers in Dec. 4, 2026 US Session",
+        "domain": "ChartMill",
+        "date": "20261204"
+      },
+      {
+        "title": "Marvell Q3: A $150 Stock With A $35 EPS Ambition (Rating Upgrade)",
+        "domain": "SeekingAlpha",
+        "date": "20261201"
+      }
+    ],
+    "type": "earnings_preview"
   }
 ]

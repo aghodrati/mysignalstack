@@ -16,3 +16,4 @@ date,ticker,action,shares,price,note,rule
 2026-11-14,NVDA,SELL,1.1103215310618275,162.82009887695312,"loop_a 80d72b8fae3d6963 closed (invalidated, return=-27.7%)",loop_a
 2026-11-14,SKHY,BUY,3.68443478174507,131.83990478515625,"loop_a 5463e8d7819aa896 entry_conf=78% horizon=365d: SK Hynix remains a fundamentally attractive long as tight AI-driven HBM, DRAM, a",loop_a
 2026-12-05,SKHY,SELL,3.68443478174507,132.27000427246094,"loop_a 5463e8d7819aa896 closed (invalidated, return=+0.3%)",loop_a
+2026-12-06,AMD,BUY,1.0599425466249488,450.6300048828125,"loop_a a575519fb1687a1f entry_conf=80% horizon=365d: AMD remains a high-growth, execution-sensitive long: exceptional data-center mom",loop_a

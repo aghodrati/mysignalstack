@@ -55,5 +55,24 @@
     "trade_worthy": false,
     "context": "The article warns that hyperscalers are rapidly using debt and equity to finance AI capacity and compares the financing structures with the leveraged railroad expansion preceding the Panic of 1873. It says Berkshire\u2019s investment works if Google\u2019s demand expectations are correct, but the broader buildout could become dangerous if AI revenues arrive too slowly to support the capital being deployed. This creates downside exposure for Berkshire\u2019s Google position, though the $10 billion investment is characterized as relatively small relative to both companies.",
     "source": "Stratechery"
+  },
+  {
+    "id": "6bf4f07154cc256e",
+    "ticker": "BRK-B",
+    "source_link": "https://www.thediff.co/archive/longreads-open-thread-212/",
+    "source_title": "Longreads + Open Thread",
+    "event_type": "leadership_change",
+    "created": "2026-12-05",
+    "claim": "Buffett\u2019s death raises Berkshire\u2019s future investment-performance risk",
+    "direction": "short",
+    "confidence": 0.86,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article says Buffett combined a folksy public persona with sophisticated negotiation of complex investment deals and had compounded his net worth for decades. His death therefore removes a demonstrated source of investing and dealmaking expertise, creating uncertainty about whether Berkshire can sustain the historical alpha associated with his leadership; the article provides no successor details or quantified impact.",
+    "source": "The Diff"
   }
 ]
