@@ -2164,5 +2164,43 @@
     "trade_worthy": false,
     "context": "Ergo is positioned as a leading U.S. open-weights coding model and was explicitly described as Amazon taking aim at Anthropic, in which Amazon owns a substantial stake through equity and convertible notes. Wider availability of a capable, low-priced, commercially modifiable Amazon model could pressure Anthropic\u2019s relative position or reduce the strategic value of Amazon relying on Anthropic, although the article says Ergo is not yet frontier class and is unlikely to materially dent OpenAI or Anthropic revenue in the near term.",
     "source": "Not Boring"
+  },
+  {
+    "id": "57dba96cd6b2ecce",
+    "ticker": "AMZN",
+    "source_link": "https://www.thediff.co/archive/the-gift-of-a-small-but-growing-addressable-market/",
+    "source_title": "The Gift of a Small But Growing Addressable Market",
+    "event_type": "other",
+    "created": "2026-12-07",
+    "claim": "AWS can deploy datacenter capacity faster and respond more flexibly to demand",
+    "direction": "long",
+    "confidence": 0.93,
+    "importance": 8,
+    "expected_return_pct": 4.0,
+    "expected_horizon_days": 180,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "Amazon says AWS has cut datacenter deployment timelines from 30 months to 12 months by securing land and power earlier, coordinating hardware deliveries with construction, and starting other time-consuming work in advance. This should improve AWS\u2019s ability to bring capacity online, potentially support cloud growth, and reduce the risk of capacity arriving too late during AI demand surges.",
+    "source": "The Diff"
+  },
+  {
+    "id": "d1c9e3799b5ae8a3",
+    "ticker": "AMZN",
+    "source_link": "https://www.thediff.co/archive/the-gift-of-a-small-but-growing-addressable-market/",
+    "source_title": "The Gift of a Small But Growing Addressable Market",
+    "event_type": "other",
+    "created": "2026-12-07",
+    "claim": "More predictable compute supply could reduce the intensity of AWS\u2019s AI infrastructure boom",
+    "direction": "short",
+    "confidence": 0.78,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article argues that earlier-locked compute supply and more predictable demand will gradually ease the scarcity that has made AI infrastructure spending unusually manic. For AWS, normalization could reduce exceptional infrastructure-demand growth or scarcity-related pricing benefits, although the article does not quantify the effect on revenue or margins.",
+    "source": "The Diff"
   }
 ]

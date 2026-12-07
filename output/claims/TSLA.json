@@ -226,5 +226,24 @@
     "trade_worthy": false,
     "context": "Tesla unveiled Powercore, a 7.4 MW solid-state transformer intended to reduce electrical bottlenecks in data-center construction and potentially support grid stabilization. The article argues that strong demand for solid-state transformers could benefit Tesla alongside Heron Power, while Tesla\u2019s broader vertically integrated industrial ecosystem may support its ability to manufacture and deploy the technology. However, the article provides no orders, revenue guidance, production capacity, or adoption timeline.",
     "source": "Not Boring"
+  },
+  {
+    "id": "a6f3035f3a7ed1d4",
+    "ticker": "TSLA",
+    "source_link": "https://www.thediff.co/archive/the-gift-of-a-small-but-growing-addressable-market/",
+    "source_title": "The Gift of a Small But Growing Addressable Market",
+    "event_type": "other",
+    "created": "2026-12-07",
+    "claim": "Charging infrastructure constrains Tesla\u2019s near-term EV growth",
+    "direction": "short",
+    "confidence": 0.9,
+    "importance": 4,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article compares Tesla\u2019s market entry with early automobiles, when inadequate roads, fuel distribution, repair shops, and legal norms limited car ownership. Similarly, EVs are more useful when buyers can reliably charge them, so the still-developing charging network limits Tesla\u2019s immediately addressable market and adoption pace. The article also suggests this constraint can support more controlled, gradual expansion as infrastructure improves.",
+    "source": "The Diff"
   }
 ]

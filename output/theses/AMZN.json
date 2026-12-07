@@ -312,5 +312,55 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.84,
     "confidence_after": 0.84
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-07",
+    "thesis": "AMZN remains a fundamentally supported long as accelerating AWS demand, faster datacenter deployment, and increasingly competitive custom silicon should drive durable growth and margin expansion, though heavy AI investment, financing needs, and competitive risks limit upside confidence.",
+    "direction": "long",
+    "confidence": 0.6888,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.8,
+    "earnings_direction": null,
+    "earnings_confidence": null,
+    "pre_critic_confidence": 0.84,
+    "critic_multiplier": 0.82,
+    "expected_return_pct": 16,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "AWS growth remains strong as its large backlog, mostly booked capacity, and enterprise AI demand convert into revenue.",
+      "Trainium3, Trainium3SR, Graviton5, and Ergo adoption improve AWS inference economics, utilization, and differentiation versus Nvidia-based alternatives.",
+      "AWS cuts datacenter deployment timelines toward 12 months and expands capacity through modular construction and secured power.",
+      "External Trainium3 sales begin in 2027, creating a new merchant-silicon revenue stream beyond AWS rentals.",
+      "Custom silicon and AI-service productivity gains support sustained AWS operating-margin expansion."
+    ],
+    "invalidation": [
+      "AWS growth or backlog conversion slows materially as AI demand, Bedrock consumption, or capacity utilization disappoints.",
+      "AI infrastructure capex, memory and accelerator shortages, debt costs, or datacenter permitting delays materially depress free cash flow, margins, or returns on invested capital.",
+      "Trainium3, Trainium3SR, Graviton5, or Ergo adoption is limited by software immaturity, prefill and execution weaknesses, or Nvidia's superior performance per megawatt.",
+      "Meta, specialized neoclouds, competing AI models, or agent-mediated commerce meaningfully take share from AWS and Amazon's retail ecosystem.",
+      "The reported EPS miss persists through weaker operating performance, while valuation compression follows normalization of unusually high earnings growth."
+    ],
+    "reasoning": "The independent fundamentals are bullish with 19.6% revenue growth, improving profitability, a PEG of 1.46, and roughly 15.6% consensus upside, while the latest quarter modestly missed EPS estimates at $1.89 versus $1.96 and no earnings-call picture is available, so the strong AWS/custom-silicon evidence supports a high-confidence but not maximal long call tempered by capex, debt, competition, and valuation risks.",
+    "claims_considered": 116
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-07",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [
+      "The claims support strong near-term AWS demand, but mostly describe expectations over the coming quarters; they do not establish durable multi-year growth.",
+      "\u201cMargin expansion\u201d overreaches the evidence: lower pricing, Graviton5 power and chiplet costs, memory and component inflation, AI capex, debt financing, and low Ergo pricing all create explicit margin and cash-flow pressure.",
+      "Faster datacenter deployment is qualified by utility interconnection, commissioning, labor, supply, permitting, and restrictive-state delays; the claims support improved flexibility, not unconstrained acceleration.",
+      "Custom-silicon competitiveness is not uniformly established: Trainium software immaturity, Trainium3 prefill weakness and execution issues, power/capacity constraints, AMD competition, and fixed Trainium-Cerebras architecture could limit realized benefits.",
+      "The thesis underweights material downside claims involving Anthropic/model-access policy, neocloud GPU competition, Meta and agentic-commerce competition, regulatory risk, China restrictions, and optical/memory supply concentration.",
+      "The 84% confidence appears too high because several positive catalysts are speculative or forward-looking, including Trainium4 packaging, merchant-silicon monetization, future capacity, and the durability of adoption."
+    ],
+    "llm_multiplier": 0.82,
+    "llm_reasoning": "The claims support a credible near-term AWS growth case, but their explicit cost, execution, capacity, financing, competitive, and policy caveats do not justify confidently asserting durable growth and margin expansion.",
+    "final_multiplier": 0.82,
+    "confidence_before": 0.84,
+    "confidence_after": 0.6888
   }
 ]

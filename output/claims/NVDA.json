@@ -8700,5 +8700,43 @@
     "trade_worthy": false,
     "context": "The BAAJA law imposes deadlines on environmental reviews and litigation, expands federal transmission authority, and requires data centers to fund incremental grid upgrades. By reducing delays for data centers, transmission and energy projects, it may support faster deployment of AI infrastructure that uses Nvidia systems, although the article provides no specific Nvidia orders or deployment timeline.",
     "source": "Not Boring"
+  },
+  {
+    "id": "c25258883ba87dc4",
+    "ticker": "NVDA",
+    "source_link": "https://www.thediff.co/archive/the-gift-of-a-small-but-growing-addressable-market/",
+    "source_title": "The Gift of a Small But Growing Addressable Market",
+    "event_type": "other",
+    "created": "2026-12-07",
+    "claim": "Improved datacenter supply elasticity may moderate NVDA\u2019s AI demand boom",
+    "direction": "short",
+    "confidence": 0.76,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "AWS says it cut datacenter deployment time from 30 months to 12 months by securing land, power, and hardware earlier and coordinating deliveries with construction. As compute supply becomes more predictable and locked in ahead of demand, the scarcity-driven intensity of AI infrastructure spending could ease, potentially reducing the pace or urgency of purchases from NVDA over the coming months.",
+    "source": "The Diff"
+  },
+  {
+    "id": "8b92e4d3f5d0aca8",
+    "ticker": "NVDA",
+    "source_link": "https://www.thediff.co/archive/the-gift-of-a-small-but-growing-addressable-market/",
+    "source_title": "The Gift of a Small But Growing Addressable Market",
+    "event_type": "other",
+    "created": "2026-12-07",
+    "claim": "Nvidia\u2019s delayed 10-Q highlights governance and compliance risks",
+    "direction": "short",
+    "confidence": 0.94,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "NVDA delayed its 10-Q over procedural issues, including inadequate processes for tracking chip destinations and users and alleged failures to follow workplace policies concerning relationships. The article views a late filing as preferable to a later restatement with additional details, but the episode may increase regulatory, reporting, and reputational risk for NVDA.",
+    "source": "The Diff"
   }
 ]

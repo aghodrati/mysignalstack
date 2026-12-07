@@ -12471,5 +12471,72 @@
     "name": "Situational Awareness",
     "ticker_guess": null,
     "why": "Profiled as an AI-focused organization whose employees are heavy users of inference; one team member reportedly spent $2 million on inference in a single month"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-07",
+    "source": "Stratechery",
+    "article_title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+    "article_link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+    "name": "cryptography",
+    "why": "Covers encryption and elliptic-curve cryptography; examines what is and is not known about recent cryptographic breakthroughs"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-07",
+    "source": "Stratechery",
+    "article_title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+    "article_link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+    "name": "AI",
+    "why": "Discusses the relationship between encryption and artificial intelligence"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-07",
+    "source": "Stratechery",
+    "article_title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+    "article_link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+    "name": "national security",
+    "why": "Examines how the NSA\u2019s privileged position in cryptography is fundamentally changing"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-07",
+    "source": "The Diff",
+    "article_title": "The Gift of a Small But Growing Addressable Market",
+    "article_link": "https://www.thediff.co/archive/the-gift-of-a-small-but-growing-addressable-market/",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Reportedly fell short of revenue projections, with ARR flat over the prior two months; Its highly substitutable products and discrete model releases may cause greater early revenue volatility"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-07",
+    "source": "The Diff",
+    "article_title": "The Gift of a Small But Growing Addressable Market",
+    "article_link": "https://www.thediff.co/archive/the-gift-of-a-small-but-growing-addressable-market/",
+    "name": "ByteDance",
+    "ticker_guess": null,
+    "why": "Used unusually large social-media advertising expenditures to bootstrap its streaming business to sustainable scale"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-07",
+    "source": "The Diff",
+    "article_title": "The Gift of a Small But Growing Addressable Market",
+    "article_link": "https://www.thediff.co/archive/the-gift-of-a-small-but-growing-addressable-market/",
+    "name": "Netflix",
+    "ticker_guess": null,
+    "why": "Entered streaming around the 2007 broadband adoption inflection point, when broadband was sufficiently widespread but streaming content was still limited"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-07",
+    "source": "The Diff",
+    "article_title": "The Gift of a Small But Growing Addressable Market",
+    "article_link": "https://www.thediff.co/archive/the-gift-of-a-small-but-growing-addressable-market/",
+    "name": "YouTube",
+    "ticker_guess": null,
+    "why": "Launched into streaming near the 2007 broadband tipping point, benefiting from sufficient broadband penetration and limited available content"
   }
 ]
