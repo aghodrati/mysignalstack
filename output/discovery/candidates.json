@@ -12538,5 +12538,155 @@
     "name": "YouTube",
     "ticker_guess": null,
     "why": "Launched into streaming near the 2007 broadband tipping point, benefiting from sufficient broadband penetration and limited available content"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-08",
+    "source": "Stratechery",
+    "article_title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+    "article_link": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+    "name": "Mellanox Technologies",
+    "ticker_guess": null,
+    "why": "The subject of the Nvidia-Mellanox trade-off analysis"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-08",
+    "source": "Stratechery",
+    "article_title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+    "article_link": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+    "name": "The New York Times Company",
+    "ticker_guess": null,
+    "why": "Acquired Letterboxd, described by the article as a smart purchase"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-08",
+    "source": "Stratechery",
+    "article_title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+    "article_link": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+    "name": "Letterboxd",
+    "ticker_guess": null,
+    "why": "Was acquired by The New York Times"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-08",
+    "source": "Next Platform",
+    "article_title": "HPE Expects More Silicon Diversity \u2013 In The EU At Least",
+    "article_link": "https://www.nextplatform.com/enterprise/2026/12/08/hpe-expects-more-silicon-diversity-in-the-eu-at-least/5314635",
+    "name": "Hewlett Packard Enterprise",
+    "ticker_guess": null,
+    "why": "Expects to integrate more European GPU technologies into its HPC and AI platforms over the next few years; launched a consolidated HPE Certified refurbishment program to improve equipment availability and affordability; plans a CXL memory offering for select ProLiant configurations"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-07",
+    "source": "Next Platform",
+    "article_title": "IBM Releases PQC Roadmap Amid AI Quantum Encryption Maelstrom",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/07/ibm-releases-pqc-roadmap-amid-ai-quantum-encryption-maelstrom/5315108",
+    "name": "IBM",
+    "ticker_guess": null,
+    "why": "Released a three-phase quantum-safe migration roadmap spanning work begun a decade ago through beyond 2030; is expanding its Quantum Safe software, hardware, and services portfolio; announced organizational PQC-transition events beginning December 9"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-07",
+    "source": "Next Platform",
+    "article_title": "IBM Releases PQC Roadmap Amid AI Quantum Encryption Maelstrom",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/07/ibm-releases-pqc-roadmap-amid-ai-quantum-encryption-maelstrom/5315108",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Published four research papers describing strategies for solving mathematical problems underlying ML-DSA and ML-KEM; later joined OpenAI in accelerating advanced cryptographic capabilities in frontier models to the first half of 2027"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-07",
+    "source": "Next Platform",
+    "article_title": "IBM Releases PQC Roadmap Amid AI Quantum Encryption Maelstrom",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/07/ibm-releases-pqc-roadmap-amid-ai-quantum-encryption-maelstrom/5315108",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Jointly announced with Anthropic that it is accelerating advanced cryptographic capabilities after identifying weaknesses in current Internet data-protection encoding; has paused AI-driven cryptography research at the NSA\u2019s request"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-07",
+    "source": "Interconnects",
+    "article_title": "RSI's human factors",
+    "article_link": "https://www.interconnects.ai/p/rsis-human-factors",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Described as having a stable, highly motivated organization that could help it win at the frontier; criticized as potentially less safe because its strong belief that it must build the technology first may impair rational risk analysis"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-07",
+    "source": "Interconnects",
+    "article_title": "RSI's human factors",
+    "article_link": "https://www.interconnects.ai/p/rsis-human-factors",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Compared favorably with Anthropic on safety; Sam Altman is cited as highly motivated by competition with Anthropic"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-07",
+    "source": "Interconnects",
+    "article_title": "RSI's human factors",
+    "article_link": "https://www.interconnects.ai/p/rsis-human-factors",
+    "name": "xAI",
+    "ticker_guess": null,
+    "why": "Presented as an organizational counterexample, where repeated talent turnover without a clear plan may have left the company stifled"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-08",
+    "source": "Not Boring",
+    "article_title": "The Shape of Cars to Come",
+    "article_link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+    "name": "TELO Trucks",
+    "ticker_guess": null,
+    "why": "Developing a crew-cab electric mini pickup with F-150-like utility in a footprint smaller than a two-door MINI Cooper; claims AI-based engineering and validation enabled a 25-person team to build production-intent, crash-validated vehicles for less than $25 million; plans to reduce body-in-white parts from more than 300 to 85, eventually 23, while cutting manufacturing footprint by 90% and capex by 80%"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-08",
+    "source": "Not Boring",
+    "article_title": "The Shape of Cars to Come",
+    "article_link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+    "name": "BYD",
+    "ticker_guess": "BYDDY",
+    "why": "Described as a leading Chinese automaker benefiting from China\u2019s low-cost EV supply chain and intense domestic competition; cited as offering roughly $13,000 vehicles with more than 200 miles of highway range and optional LiDAR-based autonomous driving; Chinese automakers including BYD are adopting advanced manufacturing and exporting at global scale"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-08",
+    "source": "Not Boring",
+    "article_title": "The Shape of Cars to Come",
+    "article_link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+    "name": "Rivian",
+    "ticker_guess": "RIVN",
+    "why": "Characterized as one of the EV startups most likely to reach its production goals; has raised more than $10 billion while competing in crowded luxury and mid-market SUV and truck segments"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-08",
+    "source": "Not Boring",
+    "article_title": "The Shape of Cars to Come",
+    "article_link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+    "name": "Ford Motor Company",
+    "ticker_guess": "F",
+    "why": "Presented as a historical mass-production pioneer whose assembly-line methods drove vehicle costs down; cited as a likely vulnerable legacy automaker facing Chinese competition, high fixed costs, and structural disincentives to disrupt its existing business"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-08",
+    "source": "Not Boring",
+    "article_title": "The Shape of Cars to Come",
+    "article_link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+    "name": "General Motors",
+    "ticker_guess": "GM",
+    "why": "Discussed as a historical manufacturing and financing innovator that helped establish consumer auto credit; cited as a legacy automaker that may need to shrink, merge, or become a contract manufacturer or brand licensor as the industry shifts"
   }
 ]

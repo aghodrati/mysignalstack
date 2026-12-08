@@ -8738,5 +8738,43 @@
     "trade_worthy": false,
     "context": "NVDA delayed its 10-Q over procedural issues, including inadequate processes for tracking chip destinations and users and alleged failures to follow workplace policies concerning relationships. The article views a late filing as preferable to a later restatement with additional details, but the episode may increase regulatory, reporting, and reputational risk for NVDA.",
     "source": "The Diff"
+  },
+  {
+    "id": "098cd04f33e3afb6",
+    "ticker": "NVDA",
+    "source_link": "https://www.nextplatform.com/enterprise/2026/12/08/hpe-expects-more-silicon-diversity-in-the-eu-at-least/5314635",
+    "source_title": "HPE Expects More Silicon Diversity \u2013 In The EU At Least",
+    "event_type": "supply_chain",
+    "created": "2026-12-08",
+    "claim": "European sovereignty initiatives threaten NVDA\u2019s long-term regional share",
+    "direction": "short",
+    "confidence": 0.84,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "HPE expects EU-funded or subsidized tenders to require integration of European technologies, and expects more European GPU alternatives to be integrated into platforms within two years, mainly for GPU workloads. This could create incremental competition for Nvidia in European government, institutional, and enterprise HPC/AI deployments, although the article does not quantify adoption or displacement.",
+    "source": "Next Platform"
+  },
+  {
+    "id": "08e4194e7083208e",
+    "ticker": "NVDA",
+    "source_link": "https://www.nextplatform.com/enterprise/2026/12/08/hpe-expects-more-silicon-diversity-in-the-eu-at-least/5314635",
+    "source_title": "HPE Expects More Silicon Diversity \u2013 In The EU At Least",
+    "event_type": "supply_chain",
+    "created": "2026-12-08",
+    "claim": "Longer customer upgrade cycles could slow NVDA\u2019s newest-GPU demand",
+    "direction": "short",
+    "confidence": 0.88,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "HPE says Nvidia and AMD are keeping previous GPU generations available longer, while customers increasingly accept prior-generation systems instead of buying the latest products. Budget, power, and supply-chain constraints are encouraging customers to extend existing Nvidia systems, which may reduce the pace of upgrades to Nvidia\u2019s newest products even if it sustains some demand for older generations.",
+    "source": "Next Platform"
   }
 ]

@@ -834,5 +834,50 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.8,
     "confidence_after": 0.8
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-08",
+    "thesis": "AMD is a high-growth but execution-sensitive long as accelerating data-center revenue, Venice CPU share gains, and Helios/MI455X demand can drive substantial earnings growth, while HBM scarcity, weaker inference economics and software, custom silicon, and a demanding valuation cap near-term upside.",
+    "direction": "long",
+    "confidence": 0.68,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.68,
+    "earnings_direction": "long",
+    "earnings_confidence": 0.9,
+    "pre_critic_confidence": 0.68,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": 18,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "Data-center revenue more than doubles in 2027 and Q4 AI revenue grows roughly 50% sequentially.",
+      "Helios and MI455X ramp successfully at Microsoft, Meta, OpenAI, Oracle, and other customers, with improving yields and gross margins.",
+      "Venice Epyc 9006 expands AMD server-CPU share and monetizes agentic-AI, enterprise, HPC, and EDA workloads.",
+      "ROCm, ATOM, TileRT, and distributed-inference software close the production performance gap with NVIDIA on long-context and agentic workloads.",
+      "HBM, packaging, wafer, and substrate supply improves enough for AMD to convert excess accelerator and Epyc demand into shipments.",
+      "The reported $2.09 EPS versus a $1.95 estimate, alongside sustained approximately 56% gross margins, supports continued upward earnings revisions."
+    ],
+    "invalidation": [
+      "Helios production, yield, customer build-out, or power constraints delay the expected 2027 revenue ramp and keep data-center AI margins below expectations.",
+      "HBM and optical-component shortages materially limit Instinct shipments or raise costs faster than AMD can pass them through.",
+      "NVIDIA, Google TPU, AWS Trainium, Microsoft Maia, Cerebras, and other custom accelerators sustain large performance-per-dollar and software advantages that reduce AMD inference wins, pricing, or utilization.",
+      "ROCm and AMD serving stacks fail to deliver reliable upstream distributed inference, context-parallelism, and production features, leaving benchmark advantages commercially irrelevant.",
+      "Venice fails to sustain server-CPU share gains against Arm, Graviton, and hyperscaler-designed processors, or supply shortages prevent AMD from meeting Epyc demand.",
+      "Revenue growth or guidance decelerates enough to expose the roughly 37x forward-earnings and 20.9x EV/revenue valuation to material multiple compression."
+    ],
+    "reasoning": "The independent fundamentals and latest call strongly support a long through robust growth, confident 2027 data-center guidance, 56% gross margins, and a 7.44% EPS beat, but the call's supply and margin caveats, persistent inference/software disadvantages, custom-silicon substitution, and premium valuation warrant a moderate rather than high-conviction estimate.",
+    "claims_considered": 200
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-08",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.68,
+    "confidence_after": 0.68
   }
 ]

@@ -245,5 +245,43 @@
     "trade_worthy": false,
     "context": "The article compares Tesla\u2019s market entry with early automobiles, when inadequate roads, fuel distribution, repair shops, and legal norms limited car ownership. Similarly, EVs are more useful when buyers can reliably charge them, so the still-developing charging network limits Tesla\u2019s immediately addressable market and adoption pace. The article also suggests this constraint can support more controlled, gradual expansion as infrastructure improves.",
     "source": "The Diff"
+  },
+  {
+    "id": "097bc0f39b1ebab6",
+    "ticker": "TSLA",
+    "source_link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+    "source_title": "The Shape of Cars to Come",
+    "event_type": "competitive",
+    "created": "2026-12-08",
+    "claim": "TELO could pressure Tesla\u2019s future vehicle cost advantage",
+    "direction": "short",
+    "confidence": 0.78,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "TELO presents a compact electric pickup architecture and manufacturing system intended to deliver full-size-truck utility in a much smaller package. It claims that AI-enabled engineering, sharply reduced body-in-white part counts, a 90% smaller factory footprint, and 80% lower capital expenditure could make it globally competitive at low or mid volumes, potentially challenging Tesla\u2019s cost and manufacturing advantage in urban utility vehicles. These are company claims and remain unproven.",
+    "source": "Not Boring"
+  },
+  {
+    "id": "a37b13a71a3c29aa",
+    "ticker": "TSLA",
+    "source_link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+    "source_title": "The Shape of Cars to Come",
+    "event_type": "competitive",
+    "created": "2026-12-08",
+    "claim": "Tesla retains a meaningful manufacturing and autonomy lead over traditional automakers",
+    "direction": "long",
+    "confidence": 0.83,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article identifies Tesla\u2019s gigacasting and parallel \u201cunboxing\u201d assembly process as major manufacturing innovations, with Tesla targeting roughly five seconds of assembly time per Cybercab. It also says Tesla is developing an in-house autonomy stack and targeting Cybercab pricing of $30,000 or less, supporting Tesla\u2019s ability to compete on manufacturing efficiency, affordable autonomous transportation, and adaptation speed relative to legacy automakers.",
+    "source": "Not Boring"
   }
 ]
