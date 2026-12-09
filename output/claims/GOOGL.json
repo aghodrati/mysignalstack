@@ -2981,5 +2981,43 @@
     "trade_worthy": false,
     "context": "Google DeepMind\u2019s Apache-licensed CellGemma, trained on more than 564 million cell states, reportedly beat the population-average baseline across all 32 held-out evaluations and helped identify drugs that increased CAR-T visibility in cancer cell lines. This adds evidence of strong frontier-model capabilities and expands Google\u2019s AI presence into computational biology, although the model remains early-stage and the article gives no direct revenue or product-monetization pathway.",
     "source": "Not Boring"
+  },
+  {
+    "id": "8ff5d9f0c483601f",
+    "ticker": "GOOGL",
+    "source_link": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "source_title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+    "event_type": "product_launch",
+    "created": "2026-12-07",
+    "claim": "GOOGL strengthens its AI-for-science competitive position",
+    "direction": "long",
+    "confidence": 0.82,
+    "importance": 5,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Google released CellGemma, a compact model for predicting cellular responses to drugs, genetic perturbations, cytokines, and clinical treatments. Its reported performance exceeded published neural and foundation-model baselines, while its ability to run large virtual screens on a single workstation GPU could broaden researcher adoption. The article does not establish licensing revenue, cloud demand, or a near-term financial impact for Google.",
+    "source": "Import AI"
+  },
+  {
+    "id": "9dcb33c6622e02c9",
+    "ticker": "GOOGL",
+    "source_link": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+    "source_title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+    "event_type": "product_launch",
+    "created": "2026-11-30",
+    "claim": "GOOGL gains modest datacenter efficiency and AI-capacity benefits",
+    "direction": "long",
+    "confidence": 0.95,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "HardwareDx uses a graph foundation model trained across machine topologies to diagnose faulty components from sensor and LLM-generated text features. After six months across more than 50 machine-learning clusters, Google reported over 95% precision and recall, 18.3% lower GPU-platform downtime, 16.1% lower TPU-platform downtime, and 25.1%-28.3% shorter hardware QA cycles. These improvements could modestly reduce infrastructure friction and increase effective availability for Google\u2019s AI workloads, but the article provides no financial impact or evidence that the benefit is material to consolidated earnings.",
+    "source": "Import AI"
   }
 ]
