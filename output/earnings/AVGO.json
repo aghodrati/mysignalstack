@@ -165,5 +165,38 @@
       }
     ],
     "type": "earnings_preview"
+  },
+  {
+    "report_date": "2026-12-09",
+    "eps_estimate": 3.83,
+    "reported_eps": 3.91,
+    "surprise_pct": 2.14,
+    "type": "earnings_result"
+  },
+  {
+    "date": "2026-12-10",
+    "transcript_date": "2026-12-10",
+    "transcript_url": "https://www.fool.com/earnings/call-transcripts/2026/12/10/broadcom-avgo-q4-2026-earnings-call-transcript/",
+    "earnings_direction": "long",
+    "earnings_confidence": 0.78,
+    "guidance_summary": "Q1 FY2027 revenue guided to $38.7 billion, including approximately $30.1 billion of semiconductor revenue and $26 billion of AI semiconductor revenue, plus $8.6 billion of infrastructure software revenue. Consolidated gross margin is expected at approximately 71%, operating margin at approximately 66%, non-GAAP tax rate at 16%, diluted share count at approximately 4.93 billion, and capex at $1.4 billion. Full-year FY2027 AI revenue guidance was raised to $125 billion, with management expecting four high-volume XPUs across four frontier customers.",
+    "guidance_change": "no prior call on record",
+    "management_tone": "confident",
+    "key_qa_moments": [
+      "Analysts challenged the durability of the 2028 outlook given political, financing, and land/power/shell risks. Tan cited detailed tracking of roughly 40 sites, customer prepayments, and estimated that about 60% would be deployed in 2028, but framed the forecast as a judgment with a haircut rather than providing firm project-level backing.",
+      "Analysts pressed on gross-margin compression from rising memory content and whether operating margins could remain near 66%. Tan emphasized rising XPU complexity, ASPs, and value-added networking, while Thuener relied on continued OpEx discipline; management confirmed confidence in maintaining operating margin but gave no longer-term numerical trajectory.",
+      "When asked to reaffirm or update the prior $230 billion FY2028 AI revenue and $30 EPS outlook, Tan explicitly declined to answer: \u201cI'm not answering that question.\u201d This was the clearest evasive moment in the call.",
+      "On financing risk, management disclosed that residual-value-guarantee exposure could expand from $1.5 billion currently to approximately $50 billion by the end of FY2027. Tan said support is selective and temporary, while noting that Anthropic's IPO improves the profile of one backed customer."
+    ],
+    "risks": [
+      "Extreme customer and end-market concentration among roughly five U.S. frontier model builders, with four expected to drive high-volume XPU deployments.",
+      "Residual-value-guarantee and vendor-financing exposure could rise dramatically to approximately $50 billion, creating contingent balance-sheet and credit risk if customers or AI projects underperform.",
+      "Gross margin is expected to fall to approximately 71% as AI and memory content mix increases; management would not provide a clear longer-term operating-margin trajectory.",
+      "AI infrastructure execution remains dependent on land, power, shell readiness, wafer and memory supply, and customer financing; management expects only about 60% of roughly 40 tracked 2028 sites to deploy.",
+      "The call did not reaffirm the previously discussed FY2028 $230 billion AI revenue and $30 EPS targets, despite repeated analyst requests.",
+      "Demand forecasts depend on sustained frontier-model CapEx and token economics, with potential sensitivity to open-weight competition, pricing pressure, or slower customer monetization."
+    ],
+    "summary": "Broadcom delivered exceptionally strong results and raised FY2027 AI revenue guidance to $125 billion, with Q1 AI revenue expected to reach $26 billion and operating margin held near 66% despite mix-driven gross-margin pressure. The Q&A reinforced strong XPU and networking demand, but also exposed substantial concentration, execution, financing, and contingent-guarantee risks; management was highly confident on near-term demand but evasive on longer-term targets and margin trajectory.",
+    "type": "earnings_transcript"
   }
 ]

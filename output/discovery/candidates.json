@@ -12889,5 +12889,65 @@
     "name": "Evident Machines",
     "ticker_guess": null,
     "why": "Built FrontierEE Bench to evaluate AI agents on physical electrical-engineering lab tasks; developed software allowing agents to control networked lab instruments and request camera images while human operators perform physical manipulation; its benchmark found the top model achieved a 36.7% pass@1 rate"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-10",
+    "source": "SemiAnalysis",
+    "article_title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+    "article_link": "https://newsletter.semianalysis.com/p/vlsi2026",
+    "name": "Samsung Electronics",
+    "ticker_guess": "005930.KS",
+    "why": "Presented SF2P, a fourth-generation GAA platform focused on channel, interconnect and Hyper Cell improvements; demonstrated 42 nm-gate-pitch 3DSFET CFETs and exploratory 3D DRAM and 1000-layer NAND technologies"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-10",
+    "source": "SemiAnalysis",
+    "article_title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+    "article_link": "https://newsletter.semianalysis.com/p/vlsi2026",
+    "name": "Kioxia",
+    "ticker_guess": "285A.T",
+    "why": "Presented multi-stacked cell-array NAND architecture targeting more than 1,000 word lines through wafer-to-wafer bonding; demonstrated a 436-layer mechanically stacked prototype and proposed crossed-bitline layouts to improve density and read performance"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-10",
+    "source": "SemiAnalysis",
+    "article_title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+    "article_link": "https://newsletter.semianalysis.com/p/vlsi2026",
+    "name": "IBM",
+    "ticker_guess": "IBM",
+    "why": "Demonstrated functional GAA CMOS using single-exposure high-NA EUV BEOL interconnects; presented staggered NanoStack SRAM concepts claiming more than 40% cell-height reduction, while its 0.7 nm announcement remained largely research-stage"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-10",
+    "source": "SemiAnalysis",
+    "article_title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+    "article_link": "https://newsletter.semianalysis.com/p/vlsi2026",
+    "name": "imec",
+    "ticker_guess": null,
+    "why": "Validated electrical behavior of high-NA EUV stitched metal at 24 nm pitch; modeled double-flip sequential CFETs and backside split-VDD SRAM with potential core-area and write-energy benefits"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-10",
+    "source": "SemiAnalysis",
+    "article_title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+    "article_link": "https://newsletter.semianalysis.com/p/vlsi2026",
+    "name": "Lam Research",
+    "ticker_guess": "LRCX",
+    "why": "Participated with ASML and imec in sub-20 nm high-NA EUV, dry metal-oxide resist and ruthenium direct-metal-etch process demonstrations"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-10",
+    "source": "Next Platform",
+    "article_title": "The Coming ChatGPT Moment For Quantum Computing",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885",
+    "name": "Quantum Machines",
+    "ticker_guess": null,
+    "why": "Unveiled Quanta, an agentic AI system that autonomously calibrates newly encountered quantum processing units; develops OPX1000 and Quantum Orchestration Platform hardware and software for coordinating quantum and classical computing; integrated OPX1000 with Nvidia CUDA-Q QEC using Nvidia's GH200 and NQVLink"
   }
 ]

@@ -188,5 +188,43 @@
     "trade_worthy": false,
     "context": "The proposed MATCH Act would seek to ban China-wide access to DUV lithography tools and pressure the Netherlands to restrict servicing, upgrades, and refurbishment of existing ASML equipment at covered Chinese entities. The article specifically identifies ASML-related upgrades and refurbishment as areas of heightened US-China pressure. However, the proposal is not yet enacted, and later revisions reportedly softened servicing provisions and allowed some allied exemptions, making the timing and ultimate scope uncertain.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "86c74da99d144367",
+    "ticker": "ASML",
+    "source_link": "https://newsletter.semianalysis.com/p/vlsi2026",
+    "source_title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+    "event_type": "competitive",
+    "created": "2026-12-10",
+    "claim": "High-NA validation strengthens ASML\u2019s long-term EUV demand outlook",
+    "direction": "long",
+    "confidence": 0.88,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "imec demonstrated electrically comparable stitched interconnects at 24 nm pitch, while IBM demonstrated a functional 101-stage inverter chain using single-exposure high-NA EUV BEOL patterning. These results address high-NA\u2019s major field-size and process-complexity barriers, and the potential to replace a four-mask low-NA module with one exposure improves the eventual economic case for ASML\u2019s high-NA systems. However, lower-pitch bridging, gapfill, via integration and reliability remain unresolved, so the implication is primarily for adoption over the next several years rather than immediate revenue.",
+    "source": "SemiAnalysis"
+  },
+  {
+    "id": "33827a768b2cf067",
+    "ticker": "ASML",
+    "source_link": "https://newsletter.semianalysis.com/p/vlsi2026",
+    "source_title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+    "event_type": "competitive",
+    "created": "2026-12-10",
+    "claim": "TSMC\u2019s delayed high-NA adoption defers a major ASML demand catalyst",
+    "direction": "short",
+    "confidence": 0.84,
+    "importance": 7,
+    "expected_return_pct": -6.0,
+    "expected_horizon_days": 730,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "TSMC reiterated that it does not expect to use high-NA EUV before 2029, citing cost, while current high-NA demonstrations remain short of production readiness. Because TSMC is a major advanced-node customer and its adoption could materially expand high-NA system demand, this timing suggests ASML\u2019s near-term high-NA revenue and order-growth opportunity may be delayed, even though IBM and imec\u2019s results support eventual adoption.",
+    "source": "SemiAnalysis"
   }
 ]

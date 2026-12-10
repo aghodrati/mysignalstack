@@ -43,5 +43,58 @@
     "final_multiplier": 0.738,
     "confidence_before": 0.24,
     "confidence_after": 0.17712
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-10",
+    "thesis": "ASML remains a high-confidence long because exceptional AI- and advanced-node demand, raised guidance, committed customer capacity and strong margins outweigh delayed high-NA adoption, China-policy risk and elevated valuation.",
+    "direction": "long",
+    "confidence": 0.6786,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.78,
+    "earnings_direction": "long",
+    "earnings_confidence": 0.88,
+    "pre_critic_confidence": 0.87,
+    "critic_multiplier": 0.78,
+    "expected_return_pct": 18,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "FY2026 revenue reaches or exceeds the \u20ac44-45 billion guide, with EUV growth above 45% and strong installed-base-management sales.",
+      "Customer commitments through 2028-2030 translate into orders while ASML expands low-NA EUV and DUV immersion capacity by roughly 30% or more.",
+      "Pricing increases on critical products and upgrades begin contributing in 2027 and fully benefit results from 2028 onward.",
+      "High-NA EUV stitching, BEOL and process-integration demonstrations progress toward production readiness, validating broader adoption.",
+      "Hybrid-bonding development produces a commercially viable tool that expands ASML's packaging revenue and strengthens scanner-related customer lock-in.",
+      "Continued earnings execution, including further beats after the reported \u20ac11.82 EPS versus \u20ac10.76 estimate, supports multiple and earnings expectations."
+    ],
+    "invalidation": [
+      "A material semiconductor-spending slowdown or customer fab and cleanroom delays causes orders, installations or the FY2026 guide to weaken.",
+      "Expanded export controls materially restrict Chinese DUV sales, upgrades, servicing and refurbishment beyond current assumptions, impairing roughly 20% China exposure and installed-base revenue.",
+      "TSMC's delayed high-NA adoption broadens into a prolonged industry-wide deferral, undermining the expected multi-year high-NA demand cycle.",
+      "Capacity expansion is constrained by supplier execution, ramp costs or installation bottlenecks, preventing ASML from meeting committed 2027-2030 demand.",
+      "Upgrade revenue normalizes sharply and gross margins fall materially as high-margin installed-base sales prove unsustainable.",
+      "Huawei's non-EUV approach or Tesla's free-electron-laser architecture achieves demonstrated commercial manufacturing capability, creating a credible long-term substitute for ASML's leading-edge systems.",
+      "A 29.2x forward earnings valuation compresses materially because growth expectations, analyst sentiment or semiconductor-cycle conditions deteriorate."
+    ],
+    "reasoning": "The latest quarter beat EPS estimates by 9.86%, while the independent fundamental picture and earnings call both support a strong long through high growth, margins, raised guidance, pricing and customer visibility; the principal offsets are valuation, export controls, execution, high-NA timing and unproven future competitors.",
+    "claims_considered": 12
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-10",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [
+      "The thesis asserts exceptional AI demand, committed customer capacity, strong margins, and elevated valuation, but none of those claims is provided; only revenue growth and raised sales outlook are supported.",
+      "It concludes that positives outweigh risks without evidence-based weighting, while omitting or underemphasizing the high-confidence Tesla threat, China-policy impact, and bonding engineering constraints.",
+      "High-NA evidence is internally mixed: validation supports long-term demand, but TSMC\u2019s delayed adoption explicitly defers a major catalyst; the synthesis does not reconcile the timing or magnitude of these effects.",
+      "The bonding expansion is presented as a positive despite claims that the initial opportunity may be narrow and entry could be delayed or constrained.",
+      "The August Q2 momentum and raised 2026 outlook may be partly stale by December 10, while the synthesis treats them as continuing forward support without a claim establishing persistence.",
+      "The 87% confidence level is not supported by the claims because several major positives are speculative or absent and two material competitive threats are not integrated into the conclusion."
+    ],
+    "llm_multiplier": 0.78,
+    "llm_reasoning": "The claims support a positive operating backdrop but do not substantiate the thesis\u2019s broader assertions, risk-adjusted superiority, or high confidence.",
+    "final_multiplier": 0.78,
+    "confidence_before": 0.87,
+    "confidence_after": 0.6786
   }
 ]

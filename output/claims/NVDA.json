@@ -8890,5 +8890,24 @@
     "trade_worthy": false,
     "context": "The author reiterates an AI-bubble thesis, arguing that highly valued market leaders can initially resist a prolonged bear market but ultimately suffer significant declines. The article specifically maintains concerns about Nvidia-related depreciation economics and circular financing, implying that apparent AI growth and elevated valuation multiples may not be durable.",
     "source": "Cassandra Unchained"
+  },
+  {
+    "id": "6d9a48e28c07bb6e",
+    "ticker": "NVDA",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/10/the-coming-chatgpt-moment-for-quantum-computing/5315885",
+    "source_title": "The Coming ChatGPT Moment For Quantum Computing",
+    "event_type": "product_launch",
+    "created": "2026-12-10",
+    "claim": "NVDA gains a stronger foothold in quantum-classical computing",
+    "direction": "long",
+    "confidence": 0.86,
+    "importance": 3,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Quantum Machines integrated its OPX1000 control platform with Nvidia\u2019s CUDA-Q quantum error-correction library, using Nvidia\u2019s GH200 Grace Hopper platform and NQVLink interconnect for GPU-accelerated syndrome extraction and decoding. This validates Nvidia hardware and software as part of the emerging quantum-control and error-correction stack, but the article provides no evidence of material revenue, shipment volume, or customer scale.",
+    "source": "Next Platform"
   }
 ]

@@ -215,5 +215,48 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.79,
     "confidence_after": 0.79
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-10",
+    "thesis": "Intel\u2019s near-term DCAI recovery, 18A execution and earnings beat are outweighed by accelerating AMD and Arm share loss, AWS custom silicon substitution, weak AI-accelerator exposure, foundry losses, high valuation and disappointing forward guidance, making the risk/reward modestly bearish.",
+    "direction": "short",
+    "confidence": 0.8,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.68,
+    "earnings_direction": null,
+    "earnings_confidence": null,
+    "pre_critic_confidence": 0.8,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": -15,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "AMD Venice continues taking server CPU share and forcing Intel pricing concessions.",
+      "AWS continues migrating workloads to Graviton and Trainium, reducing Intel cloud demand.",
+      "Intel\u2019s lack of a competitive datacenter AI accelerator leaves it excluded from the fastest-growing infrastructure spending.",
+      "Further earnings or 2027 guidance disappointments expose weak server, client or foundry economics.",
+      "Intel Foundry remains loss-making while external-customer revenue and commercial packaging wins fail to scale."
+    ],
+    "invalidation": [
+      "DCAI sustains its Q2 recovery with strong growth, expanding margins and materially improved cash generation.",
+      "Intel converts its Xeon supply shortage into durable shipment, pricing and market-share gains despite AMD Venice and Arm competition.",
+      "18A-P and Panther Lake demonstrate sustained performance, yield and cost advantages that drive successful products and external foundry adoption.",
+      "Intel\u2019s advanced packaging, custom-processor or AI partnerships produce meaningful incremental revenue and profitability.",
+      "Operating performance improves enough to support the current roughly 42x forward P/E and 8.8x EV/revenue valuation."
+    ],
+    "reasoning": "The last quarter beat its $0.40 EPS estimate with $0.52 reported EPS, and independent fundamentals lean bullish, but the absence of an earnings-call picture, elevated valuation and broad, high-confidence evidence of structural competitive erosion make the forward thesis bearish.",
+    "claims_considered": 85
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-10",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.8,
+    "confidence_after": 0.8
   }
 ]

@@ -1157,5 +1157,43 @@
     "trade_worthy": false,
     "context": "The BIS rule requires foundries and packaging companies to obtain licenses for certain chips shipped anywhere unless the designer appears on an approved BIS list. Although major US designers including Nvidia, AMD, Intel, Apple, Broadcom, Qualcomm, Alphabet, Amazon, Meta, Microsoft and Tesla are currently approved, Chinese or otherwise restricted designers using TSMC and Samsung to tape out through Singapore or Malaysia lose the prior workaround. This could delay, reduce or eliminate some China-linked foundry orders and increase compliance costs for TSM.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "0ca58b7e7cbff139",
+    "ticker": "TSM",
+    "source_link": "https://newsletter.semianalysis.com/p/vlsi2026",
+    "source_title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+    "event_type": "competitive",
+    "created": "2026-12-10",
+    "claim": "A16 strengthens TSM\u2019s near-term AI and HPC foundry competitiveness",
+    "direction": "long",
+    "confidence": 0.86,
+    "importance": 10,
+    "expected_return_pct": 10.0,
+    "expected_horizon_days": 180,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "TSMC plans A16 volume production in Q4 2026, with Super Power Rail direct backside contacts, N2P-compatible transistor IV curves, six threshold-voltage options and no reported flip-chip packaging degradation. TSMC\u2019s simulations showed 8\u201310% higher frequency at iso-voltage, 20% lower power at iso-speed and 8\u201310% lower area at iso-speed versus N2P. Backside NMOS contacts also improved SRAM speed by 5\u20137% and SRAM area by 2\u20133%, while TSMC demonstrated a working 224G PAM-4 receiver. These features position A16 as a strong near-term platform for high-performance AI/HPC designs against Intel 18A-P and Samsung SF2P.",
+    "source": "SemiAnalysis"
+  },
+  {
+    "id": "7c2e32b9b251f2ca",
+    "ticker": "TSM",
+    "source_link": "https://newsletter.semianalysis.com/p/vlsi2026",
+    "source_title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+    "event_type": "competitive",
+    "created": "2026-12-10",
+    "claim": "TSMC\u2019s delayed high-NA adoption creates longer-term scaling risk",
+    "direction": "short",
+    "confidence": 0.72,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "TSMC reiterated that it would not use high-NA EUV before 2029, citing cost, while Intel, IBM and imec demonstrated increasingly practical high-NA approaches. IBM showed a functional 101-stage inverter chain using single-exposure high-NA EUV BEOL interconnects, with comparable delay and above-90% yield versus a four-mask low-NA module; imec demonstrated electrically comparable stitched 24 nm-pitch interconnects. Avoiding high-NA may limit near-term capital and process cost, but could leave TSMC dependent on more complex low-NA multi-patterning as pitches tighten and competitors gain experience with fewer masks and process steps.",
+    "source": "SemiAnalysis"
   }
 ]
