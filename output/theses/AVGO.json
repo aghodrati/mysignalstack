@@ -138,5 +138,50 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.84,
     "confidence_after": 0.84
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-11",
+    "thesis": "AVGO remains a high-conviction long as exceptionally strong custom-XPU and AI-networking growth, expanding hyperscaler commitments, VMware cash generation, and improved growth-adjusted valuation outweigh concentration, supply, margin, leverage, and customer-financing risks.",
+    "direction": "long",
+    "confidence": 0.85,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.8,
+    "earnings_direction": "long",
+    "earnings_confidence": 0.78,
+    "pre_critic_confidence": 0.85,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": 28,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "FY2027 AI XPU and networking revenue reaches or exceeds the raised approximately $125 billion outlook, with Q1 AI semiconductor revenue near the guided $26 billion.",
+      "Continued high-volume XPU deployment by Google, Meta, OpenAI, Anthropic, ByteDance, and other frontier-model customers, including 2027 production ramps for new custom accelerators.",
+      "Broad adoption of Tomahawk 6 Ultra and subsequent Ethernet scale-up and scale-out products through AMD Helios, Arista, Oracle, and other AI infrastructure deployments.",
+      "Successful commercialization of 3.5D XDSiP programs and additional customer XPU shipments, validating Broadcom's advanced-packaging moat.",
+      "VMware Private AI Cloud and AI Factory adoption strengthens infrastructure-software growth and preserves the company's high-margin earnings and cash-flow cushion.",
+      "Secured HBM, wafer, and advanced-packaging capacity allows Broadcom to meet demand without material production delays or allocation losses."
+    ],
+    "invalidation": [
+      "AI infrastructure spending, frontier-model CapEx, or token economics slow enough to undermine the $125 billion FY2027 AI outlook or the longer-term XPU ramp.",
+      "The previously discussed FY2028 AI revenue trajectory is materially reduced as customers delay deployments because of land, power, shell, financing, supply-chain, or project-readiness constraints.",
+      "Residual-value guarantees and customer financing expand toward approximately $50 billion and produce material losses because financially constrained customers default or compute assets cannot be resold as expected.",
+      "Rising HBM content, memory costs, Ethernet price competition, or lower-margin custom-XPU mix causes sustained operating-margin deterioration below management's approximately 66% target.",
+      "Concentration among roughly five frontier-model customers, intensified Marvell-Lumentum competition, Nvidia's proprietary networking dominance, or Meta's internalization of infrastructure materially reduces Broadcom's share or pricing power.",
+      "The elevated 23.9x EV-to-revenue valuation, negative insider flow, sharply weaker institutional support, or negative analyst revisions trigger a de-rating despite continued revenue growth."
+    ],
+    "reasoning": "The long thesis is supported by strong independent fundamentals, confident earnings-call guidance for $125 billion of FY2027 AI revenue and approximately 66% operating margin, and a latest-quarter EPS beat of 2.14%, while the call's evasiveness on FY2028 targets, concentration, margin pressure, execution risks, and potentially $50 billion of guarantees justify a measured rather than maximal confidence.",
+    "claims_considered": 59
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-11",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.85,
+    "confidence_after": 0.85
   }
 ]

@@ -872,5 +872,24 @@
     "trade_worthy": false,
     "context": "SK Hynix\u2019s HBM4 packaging work passed reliability testing for a 12-layer mass-reflow molded-underfill vehicle, but future HBM4E and HBM5 stacks will require thinner dies, tighter gaps, and more layers within similar package-height limits. The company\u2019s simulations showed bridge-based and advanced-substrate packages generating substantially higher die and extremely-low-k dielectric stress than full silicon interposers, raising future co-design, yield, reliability, and packaging-cost requirements even though the current process remained void-free and stable.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "55ece947370c86cf",
+    "ticker": "SKHY",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/11/the-ai-xpu-business-is-still-accelerating-at-broadcom/5315969",
+    "source_title": "The AI XPU Business Is Still Accelerating At Broadcom",
+    "event_type": "earnings",
+    "created": "2026-12-11",
+    "claim": "Broadcom\u2019s AI expansion supports stronger HBM demand for SK Hynix",
+    "direction": "long",
+    "confidence": 0.87,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Broadcom expects approximately $125 billion of fiscal 2027 AI XPU and networking revenue and is securing HBM memory capacity from SK Hynix, Samsung, and Micron. This indicates that Broadcom\u2019s accelerating custom-AI-chip deployments should create additional demand for HBM supplied by SK Hynix, although the article provides no allocation split or pricing terms among suppliers.",
+    "source": "Next Platform"
   }
 ]

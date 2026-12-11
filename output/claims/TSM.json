@@ -1195,5 +1195,24 @@
     "trade_worthy": false,
     "context": "TSMC reiterated that it would not use high-NA EUV before 2029, citing cost, while Intel, IBM and imec demonstrated increasingly practical high-NA approaches. IBM showed a functional 101-stage inverter chain using single-exposure high-NA EUV BEOL interconnects, with comparable delay and above-90% yield versus a four-mask low-NA module; imec demonstrated electrically comparable stitched 24 nm-pitch interconnects. Avoiding high-NA may limit near-term capital and process cost, but could leave TSMC dependent on more complex low-NA multi-patterning as pitches tighten and competitors gain experience with fewer masks and process steps.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "cc8b6677e5af7022",
+    "ticker": "TSM",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/11/the-ai-xpu-business-is-still-accelerating-at-broadcom/5315969",
+    "source_title": "The AI XPU Business Is Still Accelerating At Broadcom",
+    "event_type": "earnings",
+    "created": "2026-12-11",
+    "claim": "Broadcom\u2019s AI ramp boosts TSMC advanced-foundry demand",
+    "direction": "long",
+    "confidence": 0.88,
+    "importance": 7,
+    "expected_return_pct": 8.0,
+    "expected_horizon_days": 365,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "Broadcom expects approximately $125 billion of AI XPU and networking revenue in fiscal 2027 and previously forecast approximately $230 billion for fiscal 2028. To support this growth, it is securing semiconductor manufacturing capacity from TSMC, implying higher demand and potentially stronger utilization for TSMC\u2019s advanced manufacturing services as Broadcom\u2019s custom XPU volumes scale.",
+    "source": "Next Platform"
   }
 ]

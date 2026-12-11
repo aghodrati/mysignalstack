@@ -3019,5 +3019,43 @@
     "trade_worthy": false,
     "context": "HardwareDx uses a graph foundation model trained across machine topologies to diagnose faulty components from sensor and LLM-generated text features. After six months across more than 50 machine-learning clusters, Google reported over 95% precision and recall, 18.3% lower GPU-platform downtime, 16.1% lower TPU-platform downtime, and 25.1%-28.3% shorter hardware QA cycles. These improvements could modestly reduce infrastructure friction and increase effective availability for Google\u2019s AI workloads, but the article provides no financial impact or evidence that the benefit is material to consolidated earnings.",
     "source": "Import AI"
+  },
+  {
+    "id": "cee549e00e41cc7a",
+    "ticker": "GOOGL",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/11/the-ai-xpu-business-is-still-accelerating-at-broadcom/5315969",
+    "source_title": "The AI XPU Business Is Still Accelerating At Broadcom",
+    "event_type": "earnings",
+    "created": "2026-12-11",
+    "claim": "Google\u2019s TPU strategy is gaining market validation and supports AI infrastructure growth",
+    "direction": "long",
+    "confidence": 0.78,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Broadcom identifies Google as a major AI XPU customer, while Google is also allowing Anthropic to purchase its own TPU systems. Broadcom expects AI XPU and networking revenue to reach approximately $125 billion in fiscal 2027, with XPUs representing about 75% of AI revenue. This indicates substantial and growing demand for Google\u2019s custom-accelerator ecosystem and could support Google Cloud\u2019s AI infrastructure competitiveness and customer adoption.",
+    "source": "Next Platform"
+  },
+  {
+    "id": "d5769a27213bc09e",
+    "ticker": "GOOGL",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/11/the-ai-xpu-business-is-still-accelerating-at-broadcom/5315969",
+    "source_title": "The AI XPU Business Is Still Accelerating At Broadcom",
+    "event_type": "earnings",
+    "created": "2026-12-11",
+    "claim": "Google\u2019s TPU expansion remains dependent on constrained external semiconductor capacity",
+    "direction": "short",
+    "confidence": 0.7,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Broadcom is securing the manufacturing and memory inputs needed for Google-linked AI hardware, including TSMC foundry capacity and HBM from Samsung, SK Hynix, and Micron. The relationship gives Google access to a major custom-XPU supply chain, but also leaves TPU scaling dependent on Broadcom\u2019s execution and the availability of advanced manufacturing and memory capacity as AI demand accelerates.",
+    "source": "Next Platform"
   }
 ]

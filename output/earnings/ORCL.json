@@ -120,5 +120,95 @@
     ],
     "summary": "Oracle reported exceptionally strong acceleration, led by 121% OCI growth, record RPO, very high GPU utilization, and a raised FY27 revenue and EPS outlook. The Q&A reinforced strong demand and pricing power, but also exposed meaningful uncertainty around free-cash-flow timing, ongoing CapEx intensity, gross-margin pressure, and execution risks in scaling data-center capacity.",
     "type": "earnings_transcript"
+  },
+  {
+    "call_date": "2026-12-14",
+    "when": "2026-12-14T16:00:00-05:00",
+    "eps_estimate": 1.89,
+    "reported_quarters": [
+      {
+        "earnings_date": "2025-12-10",
+        "eps_estimate": 1.64,
+        "reported_eps": 2.26,
+        "surprise_pct": 38.04
+      },
+      {
+        "earnings_date": "2026-03-10",
+        "eps_estimate": 1.69,
+        "reported_eps": 1.79,
+        "surprise_pct": 5.69
+      },
+      {
+        "earnings_date": "2026-06-10",
+        "eps_estimate": 1.96,
+        "reported_eps": 2.11,
+        "surprise_pct": 7.52
+      },
+      {
+        "earnings_date": "2026-09-10",
+        "eps_estimate": 1.74,
+        "reported_eps": 1.92,
+        "surprise_pct": 10.45
+      }
+    ],
+    "type": "earnings_reminder"
+  },
+  {
+    "date": "2026-12-11",
+    "call_date": "2026-12-14",
+    "narrative": "Investors should focus on Oracle\u2019s cloud and AI infrastructure demand, especially whether growth and forward guidance justify the heavy spending that has made its bondholders and AI-cloud financing a recurring concern in the headlines. The call should also clarify how Oracle is managing capital expenditures, debt, margins, and competitive pressure from Amazon and other cloud providers amid a more bearish Fed backdrop for \u201cneoclouds.\u201d With options traders anticipating an unusually large move and analysts debating whether the stock can rebound ahead of Q2 results, expectations appear elevated but fragile. I would expect a potentially volatile reaction: constructive commentary on AI bookings, cloud capacity, and backlog could support the shares, while cautious spending, financing, or demand guidance could reinforce the recent skepticism.",
+    "headlines_used": [
+      {
+        "title": "\u201cNo Cash Bailout\u201d for AI, Says Senator Schiff. Oracle\u2019s Bondholders Should Listen",
+        "domain": "Yahoo",
+        "date": "20261211"
+      },
+      {
+        "title": "Is Oracle Stock Poised for a Rebound as Q2 Earnings Approach?",
+        "domain": "Yahoo",
+        "date": "20261211"
+      },
+      {
+        "title": "Amazon Could Be A Big Winner As AI Cloud Rivals Face A $515 Billion Spending Cut, Says Investor Joseph Carlson",
+        "domain": "Benzinga",
+        "date": "20261211"
+      },
+      {
+        "title": "Cloudflare To Rally Around 51%? Here Are 10 Top Analyst Forecasts For Friday",
+        "domain": "Benzinga",
+        "date": "20261211"
+      },
+      {
+        "title": "Large Cap Growth Outlook: Positioning For Stabilization",
+        "domain": "SeekingAlpha",
+        "date": "20261211"
+      },
+      {
+        "title": "From Rotation To Liquidation",
+        "domain": "SeekingAlpha",
+        "date": "20261210"
+      },
+      {
+        "title": "Fed guidance turns bearish for neoclouds, says BondCliQ's Chris White",
+        "domain": "CNBC",
+        "date": "20261210"
+      },
+      {
+        "title": "Most Active S&P 500 Stocks Today: INTC, BAC and T Lead Volume",
+        "domain": "ChartMill",
+        "date": "20261209"
+      },
+      {
+        "title": "Options traders see historic earnings move for this Nvidia-linked giant",
+        "domain": "CNBC",
+        "date": "20261209"
+      },
+      {
+        "title": "Most Active S&P 500 Stocks on Dec. 8: NVDA, T and SNDK Top Volume",
+        "domain": "ChartMill",
+        "date": "20261208"
+      }
+    ],
+    "type": "earnings_preview"
   }
 ]

@@ -333,5 +333,50 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.93,
     "confidence_after": 0.93
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-11",
+    "thesis": "TSM remains a high-confidence long because exceptional AI/HPC demand, accelerating N2/A16 adoption, expanding advanced packaging, and customer diversification are driving unusually strong growth and utilization, while valuation remains reasonable relative to earnings growth despite rising capex and geopolitical risks.",
+    "direction": "long",
+    "confidence": 0.91,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.9,
+    "earnings_direction": "long",
+    "earnings_confidence": 0.88,
+    "pre_critic_confidence": 0.91,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": 25,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "Q4 2026 revenue reaches or exceeds the $52.3-$54.3 billion guidance range with margins near or above the guided levels.",
+      "Broadcom's approximately $125 billion fiscal-2027 AI XPU and networking outlook translates into additional TSMC wafer and packaging demand.",
+      "N2 capacity more than doubles in 2027 and AMD Venice, MI455X, Microsoft Maia 300, AWS Trainium, Google TPU, and other AI programs ramp successfully.",
+      "A16 enters volume production with its stated performance, power, area, SRAM, and high-speed interconnect advantages, strengthening TSMC's leading-edge competitiveness.",
+      "CoWoS, CoWoS-L, liquid cooling, hybrid bonding, and custom HBM capacity expand sufficiently to convert strong AI demand into shipments and revenue.",
+      "OpenAI Jalape\u00f1o and other hyperscaler custom-ASIC programs ramp through 2027, broadening TSMC's AI exposure beyond Nvidia."
+    ],
+    "invalidation": [
+      "AI demand weakens materially because of data-center power, financing, HBM, networking, packaging, or other supply-chain constraints, causing customer forecasts and utilization to fall.",
+      "Aggressive $60-$64 billion 2026 capex and subsequent investment produce overcapacity, weaker free-cash-flow conversion, or materially lower returns if semiconductor demand normalizes.",
+      "CoWoS-L or other advanced-packaging bottlenecks prevent TSMC from converting wafer demand into customer shipments, while Intel EMIB-T or competing alternatives take meaningful share.",
+      "N2 or A16 ramps experience material yield, execution, or margin problems, or Intel 18A, Samsung, SMIC, or other competitors achieve a sustained leading-edge share gain.",
+      "Taiwan geopolitical disruption, tighter China licensing and equipment restrictions, or loss of major customer commitments materially interrupts production or limits growth.",
+      "Overseas-fab gross-margin dilution widens beyond the expected 3%-4%, consumer weakness worsens, or earnings growth slows enough to make the roughly 20x forward P/E excessive."
+    ],
+    "reasoning": "The independent fundamentals and latest call strongly corroborate the news consensus through 36%-plus revenue growth, 77.4% earnings growth, margins above 59%, confident multi-year AI commentary, and 14% midpoint sequential Q4 guidance, while the latest quarter's $4.60 EPS modestly beat the $4.52 estimate by 1.67%; these positives outweigh capex, packaging, competitive, geopolitical, and execution risks, though they cap confidence below certainty.",
+    "claims_considered": 64
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-11",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.91,
+    "confidence_after": 0.91
   }
 ]

@@ -853,5 +853,24 @@
     "trade_worthy": false,
     "context": "AMD says insufficient HBM allocations from Micron, Samsung, and SK Hynix are limiting its Instinct GPU production, while the article describes DRAM costs as exceptionally high. This indicates that HBM remains a supply-constrained input with strong demand from AI accelerator vendors, supporting Micron\u2019s pricing environment, although constrained capacity may also limit shipment volume.",
     "source": "Next Platform"
+  },
+  {
+    "id": "9a32fed48f372662",
+    "ticker": "MU",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/11/the-ai-xpu-business-is-still-accelerating-at-broadcom/5315969",
+    "source_title": "The AI XPU Business Is Still Accelerating At Broadcom",
+    "event_type": "earnings",
+    "created": "2026-12-11",
+    "claim": "Broadcom\u2019s AI ramp supports Micron\u2019s HBM demand and revenue outlook",
+    "direction": "long",
+    "confidence": 0.78,
+    "importance": 5,
+    "expected_return_pct": 8.0,
+    "expected_horizon_days": 180,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "Broadcom expects approximately $125 billion of fiscal 2027 AI XPU and networking revenue, up from its prior $115 billion estimate, with momentum expected to continue into fiscal 2028. Building these systems requires HBM capacity, and Broadcom is securing HBM from Samsung, SK Hynix, and Micron, indicating that Micron could participate in the rapidly expanding memory demand associated with Broadcom\u2019s custom accelerators and networking systems.",
+    "source": "Next Platform"
   }
 ]
