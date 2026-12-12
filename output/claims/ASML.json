@@ -226,5 +226,24 @@
     "trade_worthy": true,
     "context": "TSMC reiterated that it does not expect to use high-NA EUV before 2029, citing cost, while current high-NA demonstrations remain short of production readiness. Because TSMC is a major advanced-node customer and its adoption could materially expand high-NA system demand, this timing suggests ASML\u2019s near-term high-NA revenue and order-growth opportunity may be delayed, even though IBM and imec\u2019s results support eventual adoption.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "9f29bb3482e5fc42",
+    "ticker": "ASML",
+    "source_link": "https://newsletter.doomberg.com/p/match-kings",
+    "source_title": "MATCH Kings",
+    "event_type": "regulatory",
+    "created": "2026-12-12",
+    "claim": "MATCH Act passage could pressure ASML\u2019s China-related sales and operations",
+    "direction": "short",
+    "confidence": 0.9,
+    "importance": 9,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The proposed Multilateral Alignment of Technology Controls on Hardware Act would impose tougher US export controls on allied manufacturers of semiconductor equipment, including the Netherlands. Because ASML supplies the high-end lithography systems needed for leading-edge chips, the bill could constrain its ability to serve Chinese customers or otherwise complicate its European operations. Dutch Prime Minister Rob Jetten opposed the measure as unnecessary, while the article warns that passage could intensify US-China trade tensions and create broader consequences for European semiconductor suppliers.",
+    "source": "Doomberg"
   }
 ]

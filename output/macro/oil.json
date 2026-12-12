@@ -1512,5 +1512,72 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2026-12-12",
+    "value": 77.19999694824219,
+    "delta": -7.155748007755469,
+    "history": [
+      [
+        "2026-12-07",
+        81.58999633789062
+      ],
+      [
+        "2026-12-08",
+        82.29000091552734
+      ],
+      [
+        "2026-12-09",
+        82.01000213623047
+      ],
+      [
+        "2026-12-10",
+        81.91000366210938
+      ],
+      [
+        "2026-12-11",
+        77.19999694824219
+      ]
+    ],
+    "narrative": "WTI\u2019s sharp weekly decline was most plausibly driven by signs of Iran-war de-escalation, which reduce perceived geopolitical supply risk, alongside the IEA\u2019s expectation of declining fourth-quarter demand, as reported in \u201cOil Falls After US House Vote Indicates Potential Iran War De-Escalation \u2014 IEA Sees Demand Declining In Q4.\u201d The broader \u201cGreat Oil Reversal\u201d and \u201cFed Hikes, Oil Cracks\u201d coverage reinforces a bearish macro and positioning backdrop, while cheaper oil is already lifting airlines.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "The Great Oil Reversal: Wall Street's Next Disinflation Trade",
+        "domain": "SeekingAlpha",
+        "date": "20261212"
+      },
+      {
+        "title": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+        "domain": "SeekingAlpha",
+        "date": "20261212"
+      },
+      {
+        "title": "Sector Update: Energy Stocks Fall Premarket Friday",
+        "domain": "Yahoo",
+        "date": "20261211"
+      },
+      {
+        "title": "Oil Falls After US House Vote Indicates Potential Iran War De-Escalation \u2014 IEA Sees Demand Declining In Q4",
+        "domain": "Yahoo",
+        "date": "20261211"
+      },
+      {
+        "title": "United Airlines Stock Rallies as Oil Price Slump Lifts Airline Sector: What\u2019s Happening?",
+        "domain": "Benzinga",
+        "date": "20261211"
+      },
+      {
+        "title": "Iran War To End? Two Developments Raise Hopes",
+        "domain": "Benzinga",
+        "date": "20261211"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W50",
+    "direction": "bearish",
+    "confidence": "medium",
+    "trade_worthy": true
   }
 ]

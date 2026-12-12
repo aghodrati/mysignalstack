@@ -13039,5 +13039,85 @@
     "name": "Anthropic",
     "ticker_guess": null,
     "why": "Anthropic mathematician Levent Alp\u00f6ge, heavily using Claude, claimed progress on multiple major open problems in number theory; the purported proofs remain unverified and contain Lean \u201csorry\u201d placeholders"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-12",
+    "source": "SemiAnalysis",
+    "article_title": "Is the US Running Out of People to Build Datacenters?",
+    "article_link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+    "name": "Core Scientific",
+    "ticker_guess": null,
+    "why": "Co-founder Russell Cann estimated 2027 datacenter capex at $12 million-$13 million per MW, citing labor as a significant cost increase; cited as an example of rising electrician compensation"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-12",
+    "source": "SemiAnalysis",
+    "article_title": "Is the US Running Out of People to Build Datacenters?",
+    "article_link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+    "name": "Sterling Infrastructure",
+    "ticker_guess": null,
+    "why": "Hiring about 80 electricians per week in Texas to meet datacenter demand; backlog grew about 60% and operating margins expanded by about 170 basis points"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-12",
+    "source": "SemiAnalysis",
+    "article_title": "Is the US Running Out of People to Build Datacenters?",
+    "article_link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+    "name": "Comfort Systems USA",
+    "ticker_guess": null,
+    "why": "Identified as an aggregator of scarce construction labor with pricing power; backlog grew about 60% and operating margins expanded by about 170 basis points"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-12",
+    "source": "SemiAnalysis",
+    "article_title": "Is the US Running Out of People to Build Datacenters?",
+    "article_link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+    "name": "EMCOR Group",
+    "ticker_guess": null,
+    "why": "Identified alongside Sterling Infrastructure and Comfort Systems as a beneficiary of scarce datacenter construction labor; backlog grew about 60% and operating margins expanded by about 170 basis points"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-12",
+    "source": "SemiAnalysis",
+    "article_title": "Is the US Running Out of People to Build Datacenters?",
+    "article_link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+    "name": "TeraWulf",
+    "ticker_guess": null,
+    "why": "Moved the first CB-5 data hall at Lake Mariner from the second half of 2026 to early January 2027; CTO cited electrical labor availability and customer design changes as factors"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-12",
+    "source": "The Diff",
+    "article_title": "Longreads + Open Thread",
+    "article_link": "https://www.thediff.co/archive/longreads-open-thread-213/",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Noah Feldman discusses its convoluted governance structure, with different rights and vetoes for nonprofits, founders, employees, and other constituencies; its structure is presented as an attempt to reflect the company's complex underlying reality"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-12",
+    "source": "The Diff",
+    "article_title": "Longreads + Open Thread",
+    "article_link": "https://www.thediff.co/archive/longreads-open-thread-213/",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "The article says Sam Altman effectively had super-voting power in 2023 despite lacking formal equity ownership; OpenAI is used as a comparison for concentrated and informal governance power"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-12",
+    "source": "The Diff",
+    "article_title": "Longreads + Open Thread",
+    "article_link": "https://www.thediff.co/archive/longreads-open-thread-213/",
+    "name": "Vitol",
+    "ticker_guess": null,
+    "why": "The commodity trading company is cited in a historical example involving a $1 million payment to a Balkan warlord over fuel-oil receivables; it is also mentioned as an example of the risks and unusual conduct associated with physical commodity trading"
   }
 ]

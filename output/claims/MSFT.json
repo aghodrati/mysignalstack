@@ -1727,5 +1727,24 @@
     "trade_worthy": false,
     "context": "AWS is introducing Quick as an AI-native workplace environment that connects enterprise data, workflows and permissions across sources, with spreadsheet, word-processing and presentation capabilities planned inside the product. Garman specifically positions it against conventional productivity copilots, arguing that users receive limited value when copilots lack broad access to enterprise data and workflows, which directly targets Microsoft\u2019s productivity and Copilot franchise.",
     "source": "Stratechery"
+  },
+  {
+    "id": "9d182c278ab0e9d4",
+    "ticker": "MSFT",
+    "source_link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+    "source_title": "Is the US Running Out of People to Build Datacenters?",
+    "event_type": "macro",
+    "created": "2026-12-12",
+    "claim": "MSFT faces elevated datacenter build-cost and schedule risk through 2028",
+    "direction": "short",
+    "confidence": 0.9,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Microsoft\u2019s large US campuses require thousands of construction workers, including more than 3,000 at Mount Pleasant, while regional labor pools are insufficient in key markets such as Virginia. The article estimates labor adds about $1.7 million per MW to the increase from traditional to liquid-cooled AI datacenter designs, and notes that wage premiums, worker housing, travel logistics and shortages can delay projects. Modularization, camps, broader apprentice ratios and retention programs may contain the risk, but MSFT\u2019s expanding 2027\u20132028 buildout remains exposed to regional labor bottlenecks and cost inflation.",
+    "source": "SemiAnalysis"
   }
 ]

@@ -1439,5 +1439,64 @@
     ],
     "fetch_succeeded": true,
     "week": "2026-W49"
+  },
+  {
+    "period": "week",
+    "date": "2026-12-12",
+    "value": 4.882999897003174,
+    "delta": -0.13899993896484375,
+    "history": [
+      [
+        "2026-12-07",
+        5.004000186920166
+      ],
+      [
+        "2026-12-08",
+        5.004000186920166
+      ],
+      [
+        "2026-12-09",
+        4.936999797821045
+      ],
+      [
+        "2026-12-10",
+        4.928999900817871
+      ],
+      [
+        "2026-12-11",
+        4.882999897003174
+      ]
+    ],
+    "narrative": "The most plausible catalyst is the report that Trump wrote directly to Fed officials to push for lower rates, which could have reinforced expectations of easier monetary policy and helped pull Treasury yields lower. The sell-off and IEF \u201ccushion\u201d headlines are consistent with defensive positioning, but they do not identify a more specific independent driver.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Treasury Yields Snapshot: December 11, 2026",
+        "domain": "SeekingAlpha",
+        "date": "20261211"
+      },
+      {
+        "title": "Tech Outperforms And Other Surprises",
+        "domain": "SeekingAlpha",
+        "date": "20261211"
+      },
+      {
+        "title": "Is IEF Your Cushion If This Sell-Off Lasts?",
+        "domain": "Yahoo",
+        "date": "20261211"
+      },
+      {
+        "title": "In December 2018, Kevin Warsh Urged The Fed To Stop Raising Rates. Powell Hiked Anyway, And By Christmas Eve The S&P 500 Was 19.8% Below Its Record. Will Warsh\u2019s Hike Kill The Santa Rally?",
+        "domain": "Yahoo",
+        "date": "20261210"
+      },
+      {
+        "title": "Reported December 8, 'Trump Wrote Directly to Fed Officials to Push for Lower Rates' - NY Times Exclusive",
+        "domain": "Benzinga",
+        "date": "20261209"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W50"
   }
 ]

@@ -2240,5 +2240,24 @@
     "trade_worthy": false,
     "context": "AWS is positioning Ergo as an American open-weight alternative to Meta\u2019s Muse Spark Open model, Nvidia\u2019s Nemotron family, and Chinese models. Ergo can be downloaded, fine-tuned, distilled, and deployed outside AWS, while AWS is promoting its performance, low Bedrock pricing, and Trainium integration. This could reduce the differentiation and developer adoption advantage of Meta\u2019s open-model strategy, although the article provides no direct evidence of lost Meta revenue or users.",
     "source": "Next Platform"
+  },
+  {
+    "id": "eb02d9bd10829afa",
+    "ticker": "META",
+    "source_link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+    "source_title": "Is the US Running Out of People to Build Datacenters?",
+    "event_type": "macro",
+    "created": "2026-12-12",
+    "claim": "META faces higher datacenter costs and execution risk from regional labor bottlenecks",
+    "direction": "short",
+    "confidence": 0.86,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "META\u2019s large US campuses are exposed to the article\u2019s regional shortages of electricians and other craft workers: its New Albany campus reportedly peaked at about 1,200 tradespeople, while its Richland Parish project is expected to require more than 7,500 workers at peak. Labor already contributes materially to the increase from traditional to liquid-cooled AI datacenter costs, and constrained local housing, worker mobility and hiring competition could raise META\u2019s construction costs or delay capacity. The article\u2019s conclusion is that modularization, worker camps, apprenticeships, retention and higher pay should prevent a structural national shortage through 2028, so this is an execution and margin risk rather than a thesis that META cannot build its planned infrastructure.",
+    "source": "SemiAnalysis"
   }
 ]

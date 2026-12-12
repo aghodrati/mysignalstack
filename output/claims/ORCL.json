@@ -739,5 +739,24 @@
     "trade_worthy": false,
     "context": "If excess datacenter capacity causes weaker neocloud competitors to become distressed, the article argues Oracle could use its stock as acquisition currency. Oracle\u2019s larger existing businesses and stated funding position could allow it to present itself as a blue-chip consolidator, potentially acquiring capacity or competitors at attractive prices, though this remains contingent on industry oversupply and management action.",
     "source": "The Diff"
+  },
+  {
+    "id": "652003a1a772193c",
+    "ticker": "ORCL",
+    "source_link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+    "source_title": "Is the US Running Out of People to Build Datacenters?",
+    "event_type": "macro",
+    "created": "2026-12-12",
+    "claim": "ORCL faces higher datacenter construction costs and potential deployment delays",
+    "direction": "short",
+    "confidence": 0.87,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Oracle is cited as developing a datacenter campus expected to support roughly 1,000 ongoing jobs, placing it among the operators exposed to the article\u2019s projected 2027-28 labor bottlenecks. Regional shortages, worker housing constraints, elevated electrician premiums, and complex liquid-cooled AI construction could increase Oracle\u2019s datacenter capex and delay capacity coming online, although modularization, worker camps, apprenticeships, retention programs, and higher pay can mitigate the risk. The article provides no Oracle-specific cost or schedule estimate.",
+    "source": "SemiAnalysis"
   }
 ]

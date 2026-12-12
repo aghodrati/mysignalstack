@@ -8909,5 +8909,43 @@
     "trade_worthy": false,
     "context": "Quantum Machines integrated its OPX1000 control platform with Nvidia\u2019s CUDA-Q quantum error-correction library, using Nvidia\u2019s GH200 Grace Hopper platform and NQVLink interconnect for GPU-accelerated syndrome extraction and decoding. This validates Nvidia hardware and software as part of the emerging quantum-control and error-correction stack, but the article provides no evidence of material revenue, shipment volume, or customer scale.",
     "source": "Next Platform"
+  },
+  {
+    "id": "b7fb90a62484e749",
+    "ticker": "NVDA",
+    "source_link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+    "source_title": "Is the US Running Out of People to Build Datacenters?",
+    "event_type": "macro",
+    "created": "2026-12-12",
+    "claim": "NVDA\u2019s modular datacenter systems could accelerate AI infrastructure deployments",
+    "direction": "long",
+    "confidence": 0.82,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Nvidia\u2019s DSX POD is presented as an all-in-one datacenter module that Nvidia says can reduce deployment time from six months to as little as 14 days, excluding supporting site infrastructure. SemiAnalysis estimates all-in-one modules can remove about 63% of MEP field hours, directly addressing the regional labor and logistics bottlenecks expected through 2028. If adopted, the system could help customers bring Nvidia-based AI capacity online faster and support continued infrastructure demand, though the article provides no quantified DSX POD sales or adoption forecast.",
+    "source": "SemiAnalysis"
+  },
+  {
+    "id": "57d3f011255ee734",
+    "ticker": "NVDA",
+    "source_link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+    "source_title": "Is the US Running Out of People to Build Datacenters?",
+    "event_type": "macro",
+    "created": "2026-12-12",
+    "claim": "Datacenter labor shortages could delay or slow NVDA customer deployments",
+    "direction": "short",
+    "confidence": 0.78,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article forecasts severe regional shortages during the 2027-28 construction wave, including Virginia requiring roughly 14,000 electricians versus a deployable local pool of about 7,700. Labor and logistics constraints have already contributed to project delays, while labor represents roughly 37% of the cost increase from traditional to liquid-cooled AI datacenters. Delays or cost escalation at customer campuses could defer installation and utilization of Nvidia systems, although modularization, worker mobility, training and higher pay may prevent a national structural shortage through 2028.",
+    "source": "SemiAnalysis"
   }
 ]

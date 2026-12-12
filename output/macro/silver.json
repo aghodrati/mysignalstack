@@ -1468,5 +1468,72 @@
     "direction": "bullish",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2026-12-12",
+    "value": 43.29199981689453,
+    "delta": -5.233892061842138,
+    "history": [
+      [
+        "2026-12-07",
+        44.63399887084961
+      ],
+      [
+        "2026-12-08",
+        44.92399978637695
+      ],
+      [
+        "2026-12-09",
+        45.46699905395508
+      ],
+      [
+        "2026-12-10",
+        43.90299987792969
+      ],
+      [
+        "2026-12-11",
+        43.29199981689453
+      ]
+    ],
+    "narrative": "The clearest plausible driver is the week's reported Fed hike, alongside tighter financial conditions highlighted in \u201cWeekend Commentary: Warsh, Financial Conditions, And A Z.1,\u201d which would pressure non-yielding silver. \u201cWeek In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce\u201d also points to a broader risk/commodity reset, while the listed silver articles offer no distinct bullish catalyst.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Weekend Commentary: Warsh, Financial Conditions, And A Z.1",
+        "domain": "SeekingAlpha",
+        "date": "20261212"
+      },
+      {
+        "title": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+        "domain": "SeekingAlpha",
+        "date": "20261212"
+      },
+      {
+        "title": "Silver Prices Today: What Investors Need to Know About Silver\u2019s Latest Move",
+        "domain": "Yahoo",
+        "date": "20261211"
+      },
+      {
+        "title": "Diversify Beyond the AI-Heavy Market in 2027 With Gold and Silver ETFs",
+        "domain": "Yahoo",
+        "date": "20261211"
+      },
+      {
+        "title": "Google\u2019s Top Stories, Searches for 2026: SpaceX IPO, Jensen Huang, Gold Top Financial Terms",
+        "domain": "Benzinga",
+        "date": "20261209"
+      },
+      {
+        "title": "Reported Earlier, Franco-Nevada Enters Precious Metals Stream With Rio Tinto For Silver Produced From Rio's Kennecott Copper Operation, Including The Bingham Canyon Mine, For An Upfront Deposit Of $2.75B",
+        "domain": "Benzinga",
+        "date": "20261209"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W50",
+    "direction": "bearish",
+    "confidence": "medium",
+    "trade_worthy": true
   }
 ]

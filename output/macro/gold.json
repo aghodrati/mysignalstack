@@ -1611,5 +1611,72 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2026-12-12",
+    "value": 3743.699951171875,
+    "delta": -1.0467078250512074,
+    "history": [
+      [
+        "2026-12-07",
+        3784.800048828125
+      ],
+      [
+        "2026-12-08",
+        3797.10009765625
+      ],
+      [
+        "2026-12-09",
+        3801.800048828125
+      ],
+      [
+        "2026-12-10",
+        3745.800048828125
+      ],
+      [
+        "2026-12-11",
+        3743.699951171875
+      ]
+    ],
+    "narrative": "The clearest plausible driver is the week\u2019s reported Fed hike and tighter financial conditions, highlighted in Seeking Alpha\u2019s \u201cWeek In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce,\u201d which likely pressured gold through higher yields and reduced macro hedging demand. The headlines about a 4% selloff and Karen Finerman arguing the long-term case for gold remains strong are more sentiment commentary than a specific catalyst, so the modest decline still partly looks like positioning and drift.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Weekend Commentary: Warsh, Financial Conditions, And A Z.1",
+        "domain": "SeekingAlpha",
+        "date": "20261212"
+      },
+      {
+        "title": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+        "domain": "SeekingAlpha",
+        "date": "20261212"
+      },
+      {
+        "title": "\u2018I Put $50,000 Into Gold in 2019. It Hit $173,500 in January and Fell to $118,300 This Week,\u2019 Says a 71-Year-Old Retiree Weighing Whether to Sell",
+        "domain": "Yahoo",
+        "date": "20261211"
+      },
+      {
+        "title": "Karen Finerman Says the Case for Owning Gold May Be Stronger Than Ever Despite a 4% Selloff",
+        "domain": "Yahoo",
+        "date": "20261211"
+      },
+      {
+        "title": "Google\u2019s Top Stories, Searches for 2026: SpaceX IPO, Jensen Huang, Gold Top Financial Terms",
+        "domain": "Benzinga",
+        "date": "20261209"
+      },
+      {
+        "title": "Kevin O'Leary Warns Bitcoin Faces a 'Slow Grind Down': Why Risk Even 1%?",
+        "domain": "Benzinga",
+        "date": "20261208"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W50",
+    "direction": "bearish",
+    "confidence": "medium",
+    "trade_worthy": true
   }
 ]

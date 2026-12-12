@@ -1620,5 +1620,70 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2026-12-12",
+    "value": 47868.80078125,
+    "delta": 11.275342799863509,
+    "history": [
+      [
+        "2026-12-06",
+        46408.94921875
+      ],
+      [
+        "2026-12-07",
+        47403.43359375
+      ],
+      [
+        "2026-12-08",
+        47297.51953125
+      ],
+      [
+        "2026-12-09",
+        50420.12890625
+      ],
+      [
+        "2026-12-10",
+        46876.62890625
+      ],
+      [
+        "2026-12-11",
+        46930.4453125
+      ],
+      [
+        "2026-12-12",
+        47868.80078125
+      ]
+    ],
+    "narrative": "Bitcoin's roughly flat week appears to reflect broad macro positioning rather than a specific catalyst. The SeekingAlpha review citing Fed hikes, falling oil, and a chip rebound, along with the mixed ETF and equity-futures headlines, is too cross-current to explain a clear crypto direction; no headline directly identifies a Bitcoin driver.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Weekend Commentary: Warsh, Financial Conditions, And A Z.1",
+        "domain": "SeekingAlpha",
+        "date": "20261212"
+      },
+      {
+        "title": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+        "domain": "SeekingAlpha",
+        "date": "20261212"
+      },
+      {
+        "title": "Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
+        "domain": "Yahoo",
+        "date": "20261211"
+      },
+      {
+        "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
+        "domain": "Yahoo",
+        "date": "20261207"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W50",
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

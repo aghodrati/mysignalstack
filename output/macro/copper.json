@@ -1290,5 +1290,57 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2026-12-12",
+    "value": 5.388999938964844,
+    "delta": -3.388313506151608,
+    "history": [
+      [
+        "2026-12-07",
+        5.468999862670898
+      ],
+      [
+        "2026-12-08",
+        5.502500057220459
+      ],
+      [
+        "2026-12-09",
+        5.578499794006348
+      ],
+      [
+        "2026-12-10",
+        5.474999904632568
+      ],
+      [
+        "2026-12-11",
+        5.388999938964844
+      ]
+    ],
+    "narrative": "Copper's sharp weekly decline was most plausibly driven by a more hawkish macro backdrop: the Dec. 11 review highlights Fed hikes and weaker oil, while the related commentary focuses on tighter financial conditions\u2014both negative for cyclical demand and risk appetite. The chip rebound is a partial offset, but the IRA copper-bars story is too idiosyncratic to explain the futures move.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Weekend Commentary: Warsh, Financial Conditions, And A Z.1",
+        "domain": "SeekingAlpha",
+        "date": "20261212"
+      },
+      {
+        "title": "Week In Review: Dec 11, 2026 - Fed Hikes, Oil Cracks, Chips Bounce",
+        "domain": "SeekingAlpha",
+        "date": "20261212"
+      },
+      {
+        "title": "He Buys $150,000 of Copper Bars in His IRA as the U.S. Stockpiles the Metal. One Line in the Tax Code Turns the Whole Purchase Into a $150,000 Withdrawal",
+        "domain": "Yahoo",
+        "date": "20261210"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W50",
+    "direction": "bearish",
+    "confidence": "medium",
+    "trade_worthy": true
   }
 ]
