@@ -13119,5 +13119,24 @@
     "name": "Vitol",
     "ticker_guess": null,
     "why": "The commodity trading company is cited in a historical example involving a $1 million payment to a Balkan warlord over fuel-oil receivables; it is also mentioned as an example of the risks and unusual conduct associated with physical commodity trading"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-13",
+    "source": "Not Boring",
+    "article_title": "Ridicule is a Feature",
+    "article_link": "https://www.notboring.co/p/ridicule-is-a-feature",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "CEO Dario Amodei was named TIME\u2019s 2026 Person of the Year; Amodei defended Anthropic\u2019s AI vision in TIME and 60 Minutes interviews; The company faces online criticism over its leadership rhetoric and perceived lack of accountability"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-13",
+    "source": "Not Boring",
+    "article_title": "Ridicule is a Feature",
+    "article_link": "https://www.notboring.co/p/ridicule-is-a-feature",
+    "name": "artificial intelligence",
+    "why": "Article focuses on public distrust of AI and Anthropic\u2019s response; Dario Amodei argues distrust stems from other industry participants rather than Anthropic or AI itself; Online ridicule targets perceived hubris in AI leadership"
   }
 ]
