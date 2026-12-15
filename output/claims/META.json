@@ -2259,5 +2259,24 @@
     "trade_worthy": false,
     "context": "META\u2019s large US campuses are exposed to the article\u2019s regional shortages of electricians and other craft workers: its New Albany campus reportedly peaked at about 1,200 tradespeople, while its Richland Parish project is expected to require more than 7,500 workers at peak. Labor already contributes materially to the increase from traditional to liquid-cooled AI datacenter costs, and constrained local housing, worker mobility and hiring competition could raise META\u2019s construction costs or delay capacity. The article\u2019s conclusion is that modularization, worker camps, apprenticeships, retention and higher pay should prevent a structural national shortage through 2028, so this is an execution and margin risk rather than a thesis that META cannot build its planned infrastructure.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "aa2cd422c0bfcbac",
+    "ticker": "META",
+    "source_link": "https://stratechery.com/2026/ai-computers/",
+    "source_title": "AI Computers",
+    "event_type": "competitive",
+    "created": "2026-12-14",
+    "claim": "AI strengthens Meta\u2019s smart-glasses opportunity",
+    "direction": "long",
+    "confidence": 0.86,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article argues that AI supplies the missing use case for wearable computers: Meta\u2019s Orion glasses become more compelling because sensors can provide an AI agent with contextual input and the glasses can deliver context-aware interfaces. This supports Meta\u2019s positioning in AI-enabled glasses and suggests the emerging agent-centric computing paradigm may expand demand for its wearable hardware, although the article provides no specific commercialization, shipment, or financial forecast.",
+    "source": "Stratechery"
   }
 ]

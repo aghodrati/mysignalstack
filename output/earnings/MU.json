@@ -116,5 +116,85 @@
     ],
     "summary": "The call strongly supports a bullish view: Q1 revenue and EPS guidance are exceptionally high, gross margins are expected to remain elevated, demand is broadening from accelerator HBM into CPU-based agentic-AI systems, and more than 75% of FY2027 shipments are already allocated or contracted. Q&A reinforced confidence in tight conditions through 2028 and favorable pricing, although management's lack of visibility on market balance, ongoing mobile/client bit declines, high HBM trade ratios, and long-dated clean-room spending remain important risks.",
     "type": "earnings_transcript"
+  },
+  {
+    "call_date": "2026-12-17",
+    "when": "2026-12-17T16:00:00-05:00",
+    "eps_estimate": 38.44,
+    "reported_quarters": [
+      {
+        "earnings_date": "2025-12-17",
+        "eps_estimate": 3.96,
+        "reported_eps": 4.78,
+        "surprise_pct": 20.58
+      },
+      {
+        "earnings_date": "2026-03-18",
+        "eps_estimate": 9.16,
+        "reported_eps": 12.2,
+        "surprise_pct": 33.21
+      },
+      {
+        "earnings_date": "2026-06-24",
+        "eps_estimate": 20.69,
+        "reported_eps": 25.11,
+        "surprise_pct": 21.39
+      },
+      {
+        "earnings_date": "2026-09-30",
+        "eps_estimate": 31.82,
+        "reported_eps": 33.42,
+        "surprise_pct": 5.03
+      }
+    ],
+    "type": "earnings_reminder"
+  },
+  {
+    "date": "2026-12-15",
+    "call_date": "2026-12-17",
+    "narrative": "Investors should focus on whether Micron\u2019s results and forward guidance confirm that memory pricing remains in a strong upcycle, as one headline calls the company a \u201cStrong Buy Beyond The Memory Pricing Supercycle,\u201d while another highlights a wave of price-target cuts ahead of earnings. The key questions are likely demand and pricing across DRAM and NAND, inventory conditions, and whether AI-related data-center demand is offsetting any weakness in more cyclical end markets. The recent stock pop and broader chip rebound suggest optimism has returned, but the target cuts imply expectations may have been tempered. I would expect a solid report to help validate the bullish thesis, while cautious guidance or signs that pricing momentum is peaking could trigger renewed volatility.",
+    "headlines_used": [
+      {
+        "title": "Jim Cramer on 5 Stocks After the Sell-Off and the Dips He\u2019d Buy",
+        "domain": "Yahoo",
+        "date": "20261214"
+      },
+      {
+        "title": "Why Did Micron Stock Pop Today?",
+        "domain": "Yahoo",
+        "date": "20261214"
+      },
+      {
+        "title": "Most-Active S&P 500 Stocks in Today's US Session",
+        "domain": "ChartMill",
+        "date": "20261214"
+      },
+      {
+        "title": "Micron: Strong Buy Beyond The Memory Pricing Supercycle",
+        "domain": "SeekingAlpha",
+        "date": "20261214"
+      },
+      {
+        "title": "Micron Heads Into Q1 Earnings After A Wave Of Price Target Cuts",
+        "domain": "SeekingAlpha",
+        "date": "20261214"
+      },
+      {
+        "title": "Oil Collapses, Airlines Soar (UAL) and Chips Bounce Back (AVGO), But Wall Street Still Books Its Second-Worst Week of 2026",
+        "domain": "ChartMill",
+        "date": "20261214"
+      },
+      {
+        "title": "Nvidia To $180? Here Are 10 Top Analyst Forecasts For Monday",
+        "domain": "Benzinga",
+        "date": "20261214"
+      },
+      {
+        "title": "Wedbush Maintains Outperform on Micron Technology, Lowers Price Target to $1200",
+        "domain": "Benzinga",
+        "date": "20261214"
+      }
+    ],
+    "type": "earnings_preview"
   }
 ]

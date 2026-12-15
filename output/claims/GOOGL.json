@@ -3057,5 +3057,24 @@
     "trade_worthy": false,
     "context": "Broadcom is securing the manufacturing and memory inputs needed for Google-linked AI hardware, including TSMC foundry capacity and HBM from Samsung, SK Hynix, and Micron. The relationship gives Google access to a major custom-XPU supply chain, but also leaves TPU scaling dependent on Broadcom\u2019s execution and the availability of advanced manufacturing and memory capacity as AI demand accelerates.",
     "source": "Next Platform"
+  },
+  {
+    "id": "aacb1dd0a5b29449",
+    "ticker": "GOOGL",
+    "source_link": "https://www.thediff.co/archive/the-other-ai-balance-sheet/",
+    "source_title": "The Other AI Balance Sheet",
+    "event_type": "other",
+    "created": "2026-12-14",
+    "claim": "GOOGL could assume additional tail liability from AI reinsurance",
+    "direction": "short",
+    "confidence": 0.9,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Google\u2019s cyber-risk insurance materials reportedly say Google itself might reinsure contracts sold by insurers. Under the article\u2019s proposed structure, insurers would absorb more predictable AI-related losses while Google retained less predictable risks, potentially exposing GOOGL to difficult-to-model claims as AI deployment expands. The article does not quantify premiums, reserves, or likely losses, so the financial impact remains uncertain.",
+    "source": "The Diff"
   }
 ]

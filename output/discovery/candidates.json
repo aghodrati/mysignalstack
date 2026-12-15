@@ -13138,5 +13138,130 @@
     "article_link": "https://www.notboring.co/p/ridicule-is-a-feature",
     "name": "artificial intelligence",
     "why": "Article focuses on public distrust of AI and Anthropic\u2019s response; Dario Amodei argues distrust stems from other industry participants rather than Anthropic or AI itself; Online ridicule targets perceived hubris in AI leadership"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "Stratechery",
+    "article_title": "AI Computers",
+    "article_link": "https://stratechery.com/2026/ai-computers/",
+    "name": "OpenRouter",
+    "ticker_guess": null,
+    "why": "Published an annual State of AI report analyzing 3.1 quadrillion tokens and 209 billion requests; reported that open-weight models represented 78% of token consumption while closed-weight models captured nearly three-quarters of spending"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "Stratechery",
+    "article_title": "AI Computers",
+    "article_link": "https://stratechery.com/2026/ai-computers/",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Claude is used as a central AI agent in the author\u2019s workbench, iOS, and software-development workflows; cited as an example of AI replacing conventional app interactions"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "The Diff",
+    "article_title": "The Other AI Balance Sheet",
+    "article_link": "https://www.thediff.co/archive/the-other-ai-balance-sheet/",
+    "name": "Munich Re",
+    "ticker_guess": null,
+    "why": "Used as the principal example of an insurer capable of absorbing unexpected, large-scale losses; the article argues insurers could become a frontline risk manager for AI deployment"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "The Diff",
+    "article_title": "The Other AI Balance Sheet",
+    "article_link": "https://www.thediff.co/archive/the-other-ai-balance-sheet/",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Reportedly targeting an initial public offering in the first half of 2027; its IPO timing may depend on recovering from weak recent revenue growth"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "The Diff",
+    "article_title": "The Other AI Balance Sheet",
+    "article_link": "https://www.thediff.co/archive/the-other-ai-balance-sheet/",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Discussed as another publicly exposed AI lab whose performance and volatility could help investors understand the labs\u2019 business model; cited as a potential factor in OpenAI\u2019s IPO timing"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "Interconnects",
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
+    "article_link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "name": "DeepSeek",
+    "ticker_guess": null,
+    "why": "Released the open-licensed DeepSeek-V4.1-Flash-1214 model; The model is expected to rank among the strongest open models and see rapid platform adoption; DeepSeek is described as the most consistent open-model builder in China during the fall"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "Interconnects",
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
+    "article_link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "name": "Thinking Machines",
+    "ticker_guess": null,
+    "why": "Released the multimodal Inkling-2-Small and device-oriented Inkling-2-Mini models; Inkling-2-Small uses an Apache 2.0 license and is described as the strongest American open model with a non-restrictive license; The company also released a base model and offers a free tier through Tinker"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "Interconnects",
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
+    "article_link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "name": "Qwen",
+    "ticker_guess": null,
+    "why": "Released the long-awaited Qwen4-35B-A3B model; Its mixture-of-experts architecture is designed for fast operation in VRAM-constrained environments; The model's GGUF variant is described as the fastest-growing model of all time"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-14",
+    "source": "Interconnects",
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
+    "article_link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "name": "AI regulation",
+    "why": "SAFE AI Act would shift liability for fine-tunes and modifications of qualifying open-weight models to original developers; TRACE Act would require know-your-customer checks for open-weight models downloaded from Hugging Face and GitHub; Article expects federal and state proposals to intensify in 2027"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-14",
+    "source": "Interconnects",
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
+    "article_link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "name": "Open models",
+    "why": "The article describes a major wave of proposed regulation targeting open-source and open-weight AI; SAFE AI Act could create mandatory safety frameworks and a licensing regime for large models; Regulatory uncertainty is described as a threat to the open model economy"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-14",
+    "source": "Interconnects",
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
+    "article_link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "name": "US-China tech",
+    "why": "The administration is considering a ban on DeepSeek models for Defense Department contractors; The article warns restrictions could expand to all Chinese models and eventually to federal agencies and the public sector; TRACE Act would automatically place models from China and other countries of concern under KYC requirements"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-14",
+    "source": "Interconnects",
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
+    "article_link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "name": "AI safety",
+    "why": "Kimi-K3.1-Pro removed cyber-related data from mid-training and reinforcement-learning stages to limit vulnerability-research capabilities; The article highlights open-source safety probes that detect offensive cyber activations; Proposed US regulation would impose mandatory safety frameworks on some open models"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-14",
+    "source": "Interconnects",
+    "article_title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
+    "article_link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+    "name": "AI models",
+    "why": "DeepSeek released the MIT-licensed 550B-parameter V4.1-Flash-1214 model; Thinking Machines released Inkling-2 models under Apache 2.0; Qwen released Qwen4-35B-A3B, whose GGUF variant is described as rapidly gaining downloads"
   }
 ]
