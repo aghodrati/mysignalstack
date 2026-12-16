@@ -210,5 +210,37 @@
       }
     ],
     "type": "earnings_preview"
+  },
+  {
+    "report_date": "2026-12-14",
+    "eps_estimate": 1.89,
+    "reported_eps": 2.04,
+    "surprise_pct": 7.96,
+    "type": "earnings_result"
+  },
+  {
+    "date": "2026-12-16",
+    "transcript_date": "2026-12-15",
+    "transcript_url": "https://www.fool.com/earnings/call-transcripts/2026/12/15/oracle-orcl-q2-2027-earnings-call-transcript/",
+    "earnings_direction": "long",
+    "earnings_confidence": 0.82,
+    "guidance_summary": "Q3 revenue growth guided to 36%-40% in USD, cloud revenue growth to 75%-81%, and non-GAAP EPS to $2.03-$2.11. FY27 revenue remains guided at $90 billion or more and non-GAAP EPS at $8.10 or more. Gross CapEx remains $90-$95 billion, with approximately $70 billion of net cash CapEx; second-half FY27 free cash flow is expected to be approximately negative $5 billion. Operating margins are expected to be somewhat lower in Q3 and Q4 due to the Shackelford ramp and infrastructure mix, with a return to positive free cash flow targeted in the second half of FY28.",
+    "guidance_change": "Q2 substantially exceeded the prior Q2 guidance of 30%-34% revenue growth, 65%-71% cloud growth, and $1.85-$1.93 EPS, delivering 38% revenue growth, 80% cloud growth, and $2.04 EPS. FY27 revenue guidance remains $90 billion or more, while EPS is now framed as $8.10 or more versus the prior $8.10 target. CapEx and net cash CapEx guidance are unchanged; management added clearer second-half FCF guidance and reiterated near-term operating-margin pressure.",
+    "management_tone": "confident",
+    "key_qa_moments": [
+      "Analysts questioned whether the planned second-half CapEx decline signaled weakening demand. Management said demand is higher than ever across a broader customer base, and that CapEx timing reflects projects being pulled into Q2 while FY28 capacity cannot be accelerated into FY27.",
+      "Analysts pressed on OpenAI concentration and contract durability. Management gave a mostly reassuring but somewhat non-specific response, citing confidence in OpenAI's growth, audited RPO inclusion, and the ability to redeploy capacity rapidly to other customers.",
+      "Analysts asked about New Mexico and Wisconsin permitting and the amount of guidance cushion for delays. Management acknowledged bumps, especially in New Mexico, but said the portfolio plan assumes some projects will face issues and can absorb reasonable delays; it did not quantify the cushion.",
+      "Analysts challenged the sequential RPO decline and regulatory contract removals. Management specifically confirmed that certain contracts were canceled or removed following the Commerce Department rule, while saying most value was re-contracted during the quarter and the full gap was replaced shortly after quarter-end. "
+    ],
+    "risks": [
+      "Free cash flow was negative $24.4 billion in Q2, with approximately negative $5 billion expected for the second half of FY27 and a return to positive FCF not expected until the second half of FY28.",
+      "Large-scale data-center construction and permitting remain execution risks, particularly in New Mexico and Wisconsin; operating margins are expected to decline in Q3 and Q4 during the Shackelford ramp.",
+      "RPO fell sequentially despite strong bookings because of revenue conversion and removal of contracts affected by new U.S. restrictions on remote access to advanced semiconductors; future regulatory changes could create additional adjustments.",
+      "The funding bridge depends heavily on customer prepayments, customer-provided hardware, and vendor financing, including a disclosed $15.7 billion facility at 5.5% interest, increasing financing and execution complexity.",
+      "Demand and revenue concentration among major AI customers such as OpenAI, Google, Meta, and Microsoft creates counterparty and workload-concentration risk despite management's stated ability to redeploy capacity."
+    ],
+    "summary": "The call was strongly positive for near-term earnings: Q2 revenue, cloud growth, EPS, capacity delivery, and utilization materially exceeded expectations, while Q3 growth guidance was also well above the prior quarter's outlook. Q&A responses were predominantly confident and specific on execution and RPO replacement, although management acknowledged permitting, margin, regulatory, financing, and deeply negative free-cash-flow risks. Overall, the call implies a long bias, with the main tension being exceptional AI demand versus the capital intensity and funding complexity required to serve it.",
+    "type": "earnings_transcript"
   }
 ]

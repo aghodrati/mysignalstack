@@ -3988,5 +3988,43 @@
     "trade_worthy": false,
     "context": "HPE identifies AMD\u2019s MEXT memory technology, alongside CXL, as a potential way to address memory constraints for some workloads. If supported effectively in HPE systems, it could improve the usability and competitiveness of AMD-based platforms amid high DDR5 costs and limited memory availability, but HPE provides no deployment scale, timing, or quantified commercial benefit.",
     "source": "Next Platform"
+  },
+  {
+    "id": "7f5310f43de6bc4d",
+    "ticker": "AMD",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+    "source_title": "To Infinity And Beyond With AI Server Spending!",
+    "event_type": "capex",
+    "created": "2026-12-15",
+    "claim": "AMD can capture part of rapidly expanding high-end AI rack demand",
+    "direction": "long",
+    "confidence": 0.86,
+    "importance": 8,
+    "expected_return_pct": 15.0,
+    "expected_horizon_days": 365,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "Worldwide GPU- and other-accelerator server revenue reached $157.7 billion in Q3 2026 and demand for accelerator systems with HBM memory exceeds supply, with spending expected to remain strong through 2027 and 2028. AMD is entering the high-end rack market with its Helios systems, giving it an avenue to participate in this unusually large and growing opportunity.",
+    "source": "Next Platform"
+  },
+  {
+    "id": "f81b251b6d40eb6d",
+    "ticker": "AMD",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+    "source_title": "To Infinity And Beyond With AI Server Spending!",
+    "event_type": "capex",
+    "created": "2026-12-15",
+    "claim": "Nvidia\u2019s continued dominance limits AMD\u2019s ability to win AI server share",
+    "direction": "short",
+    "confidence": 0.82,
+    "importance": 8,
+    "expected_return_pct": -10.0,
+    "expected_horizon_days": 365,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "The article says Nvidia\u2019s GPU server business remains dominant even as AMD enters the high-end rack market with Helios. Thus, the exceptional growth in AI server spending does not automatically translate into proportional AMD gains, because the incumbent retains the leading position in the highest-value GPU server segment.",
+    "source": "Next Platform"
   }
 ]

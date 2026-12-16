@@ -3076,5 +3076,24 @@
     "trade_worthy": false,
     "context": "Google\u2019s cyber-risk insurance materials reportedly say Google itself might reinsure contracts sold by insurers. Under the article\u2019s proposed structure, insurers would absorb more predictable AI-related losses while Google retained less predictable risks, potentially exposing GOOGL to difficult-to-model claims as AI deployment expands. The article does not quantify premiums, reserves, or likely losses, so the financial impact remains uncertain.",
     "source": "The Diff"
+  },
+  {
+    "id": "d90df48bb72a3a37",
+    "ticker": "GOOGL",
+    "source_link": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+    "source_title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
+    "event_type": "competitive",
+    "created": "2026-12-15",
+    "claim": "GOOGL faces pressure on AI inference economics",
+    "direction": "short",
+    "confidence": 0.82,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article places Google among companies exposed across hyperscale cloud and AI model businesses. Open-weight models captured 78% of OpenRouter\u2019s processed tokens while accounting for only 29% of spending, and average open-weight pricing fell 79% during 2026 as closed-weight pricing also declined 58%. If these trends extend to Google\u2019s services, price competition and substitution toward cheaper open models could pressure inference revenue, margins, and infrastructure strategy, although the article provides no Google-specific pricing, usage, or financial data.",
+    "source": "Next Platform"
   }
 ]

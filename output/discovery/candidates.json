@@ -13263,5 +13263,159 @@
     "article_link": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
     "name": "AI models",
     "why": "DeepSeek released the MIT-licensed 550B-parameter V4.1-Flash-1214 model; Thinking Machines released Inkling-2 models under Apache 2.0; Qwen released Qwen4-35B-A3B, whose GGUF variant is described as rapidly gaining downloads"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-15",
+    "source": "Stratechery",
+    "article_title": "The Lakers RSN Deal, The MLB Lockout",
+    "article_link": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+    "name": "sports media",
+    "why": "Lakers may lose their regional sports network deal; free distribution could change sports broadcasting economics"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-15",
+    "source": "Stratechery",
+    "article_title": "The Lakers RSN Deal, The MLB Lockout",
+    "article_link": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+    "name": "labor relations",
+    "why": "The article links the RSN dispute to the MLB lockout; the lockout reflects conflict between baseball players and owners"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-15",
+    "source": "Next Platform",
+    "article_title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
+    "article_link": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+    "name": "OpenRouter",
+    "ticker_guess": null,
+    "why": "Its customer data underpins the analysis; weekly token volume rose 24.6x to more than 250 trillion; open-weight models represented 78% of processed tokens but only 29% of spending in late November 2026"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-15",
+    "source": "Next Platform",
+    "article_title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
+    "article_link": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Identified as a major closed-weight model provider; direct token revenue for OpenAI and Anthropic together is estimated at about $50 billion; suggested it may eventually need open-weight models and its own inference infrastructure"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-15",
+    "source": "Next Platform",
+    "article_title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
+    "article_link": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Described as receiving the larger share of estimated combined direct token revenue with OpenAI; identified as a major closed-weight model provider that may need open-weight models and owned infrastructure over time"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-15",
+    "source": "Next Platform",
+    "article_title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
+    "article_link": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+    "name": "IBM",
+    "ticker_guess": null,
+    "why": "Used as a historical example of a company that championed RISC/Unix and later Linux; the article compares its former proprietary systems economics with today's AI model and accelerator competition"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-15",
+    "source": "Next Platform",
+    "article_title": "To Infinity And Beyond With AI Server Spending!",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+    "name": "Dell Technologies",
+    "ticker_guess": "DELL",
+    "why": "Reported $31.97 billion in Q3 2026 server sales, up 3.4x year over year; identified as the largest server vendor and a major recipient of GPU allocations for neocloud and AI customers"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-15",
+    "source": "Next Platform",
+    "article_title": "To Infinity And Beyond With AI Server Spending!",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+    "name": "Super Micro Computer",
+    "ticker_guess": "SMCI",
+    "why": "Reported $18.07 billion in Q3 2026 server sales, up 4x year over year; identified as a major recipient of GPU allocations"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-15",
+    "source": "Next Platform",
+    "article_title": "To Infinity And Beyond With AI Server Spending!",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+    "name": "Lenovo",
+    "ticker_guess": "0992.HK",
+    "why": "Recorded its best quarter in company history; generated $11.51 billion in Q3 2026 sales across customers and platforms"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-15",
+    "source": "Next Platform",
+    "article_title": "To Infinity And Beyond With AI Server Spending!",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+    "name": "Hewlett Packard Enterprise",
+    "ticker_guess": "HPE",
+    "why": "Listed among the five largest server vendors in IDC's Q3 2026 market data"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-15",
+    "source": "Next Platform",
+    "article_title": "To Infinity And Beyond With AI Server Spending!",
+    "article_link": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+    "name": "Inspur",
+    "ticker_guess": "000977.SZ",
+    "why": "Listed among the five largest server vendors in IDC's Q3 2026 market data"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-15",
+    "source": "Interconnects",
+    "article_title": "Can you trust Hugging Face downloads as a metric of success?",
+    "article_link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "name": "Hugging Face",
+    "ticker_guess": null,
+    "why": "Operates the model repository whose download metric is analyzed; changed download counting through caching behavior and implemented web-traffic caps"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-15",
+    "source": "Interconnects",
+    "article_title": "Can you trust Hugging Face downloads as a metric of success?",
+    "article_link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "name": "open-source AI",
+    "why": "Hugging Face downloads have historically been a leading adoption metric for open models; measured downloads fell 40-50% after caching changes, despite continued underlying usage growth"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-15",
+    "source": "Interconnects",
+    "article_title": "Can you trust Hugging Face downloads as a metric of success?",
+    "article_link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "name": "local LLMs",
+    "why": "Local model variants in GGUF, MLX, AWQ, GPTQ, ONNX, LiteRT and other formats have accelerated throughout 2026; December is expected to be a record month"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-15",
+    "source": "Interconnects",
+    "article_title": "Can you trust Hugging Face downloads as a metric of success?",
+    "article_link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "name": "AI tooling",
+    "why": "Transformers and vLLM now use resolve_revision to avoid counting cached model loads as downloads; rollout across libraries is expected to take 6-12 months"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-15",
+    "source": "Interconnects",
+    "article_title": "Can you trust Hugging Face downloads as a metric of success?",
+    "article_link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+    "name": "web traffic",
+    "why": "Hugging Face counts qualifying HTTP GET and HEAD requests server-side; traffic caps on high-volume users may have further reduced measured downloads"
   }
 ]

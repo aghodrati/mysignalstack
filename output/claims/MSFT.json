@@ -1746,5 +1746,24 @@
     "trade_worthy": false,
     "context": "Microsoft\u2019s large US campuses require thousands of construction workers, including more than 3,000 at Mount Pleasant, while regional labor pools are insufficient in key markets such as Virginia. The article estimates labor adds about $1.7 million per MW to the increase from traditional to liquid-cooled AI datacenter designs, and notes that wage premiums, worker housing, travel logistics and shortages can delay projects. Modularization, camps, broader apprentice ratios and retention programs may contain the risk, but MSFT\u2019s expanding 2027\u20132028 buildout remains exposed to regional labor bottlenecks and cost inflation.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "a0abfbe935fdf742",
+    "ticker": "MSFT",
+    "source_link": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+    "source_title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
+    "event_type": "competitive",
+    "created": "2026-12-15",
+    "claim": "Falling token prices could pressure Microsoft\u2019s Azure AI inference economics",
+    "direction": "short",
+    "confidence": 0.82,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article describes a widening price war, with average closed-weight token prices falling 58% and open-weight prices falling 79% during 2026. As a hyperscaler and cloud infrastructure provider, Microsoft could face lower pricing and margins for Azure-hosted inference, while growing agentic token volumes may increase demand; the article provides no Microsoft-specific exposure or financial estimate.",
+    "source": "Next Platform"
   }
 ]

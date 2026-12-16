@@ -891,5 +891,43 @@
     "trade_worthy": false,
     "context": "Broadcom expects approximately $125 billion of fiscal 2027 AI XPU and networking revenue and is securing HBM memory capacity from SK Hynix, Samsung, and Micron. This indicates that Broadcom\u2019s accelerating custom-AI-chip deployments should create additional demand for HBM supplied by SK Hynix, although the article provides no allocation split or pricing terms among suppliers.",
     "source": "Next Platform"
+  },
+  {
+    "id": "65bf0198a3b38a2f",
+    "ticker": "SKHY",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+    "source_title": "To Infinity And Beyond With AI Server Spending!",
+    "event_type": "capex",
+    "created": "2026-12-15",
+    "claim": "SK Hynix benefits from sustained AI-driven HBM and DRAM demand",
+    "direction": "long",
+    "confidence": 0.93,
+    "importance": 9,
+    "expected_return_pct": 18.0,
+    "expected_horizon_days": 365,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "AI-accelerated servers represented $157.7 billion, or 69.3% of Q3 server revenue, while demand for accelerator systems with HBM reportedly exceeds supply. The article expects server spending to remain strong through 2027 and into 2028, supporting continued volume and revenue growth for SK Hynix as a major HBM and memory supplier; elevated DRAM pricing further supports near-term sales and margins.",
+    "source": "Next Platform"
+  },
+  {
+    "id": "399f32cf172f2fbb",
+    "ticker": "SKHY",
+    "source_link": "https://www.nextplatform.com/compute/2026/12/15/to-infinity-and-beyond-with-ai-server-spending/5316581",
+    "source_title": "To Infinity And Beyond With AI Server Spending!",
+    "event_type": "capex",
+    "created": "2026-12-15",
+    "claim": "HBM price moderation limits SK Hynix\u2019s incremental margin upside",
+    "direction": "short",
+    "confidence": 0.84,
+    "importance": 7,
+    "expected_return_pct": -8.0,
+    "expected_horizon_days": 180,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "The article says HBM pricing appears to be moderating because Samsung, SK Hynix, and Micron face limits on how aggressively they can raise prices. Although AI demand remains exceptionally strong, slower HBM price increases could constrain SK Hynix\u2019s average selling prices and margin expansion relative to a scenario of continued severe HBM inflation.",
+    "source": "Next Platform"
   }
 ]

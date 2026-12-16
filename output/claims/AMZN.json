@@ -2202,5 +2202,43 @@
     "trade_worthy": false,
     "context": "The article argues that earlier-locked compute supply and more predictable demand will gradually ease the scarcity that has made AI infrastructure spending unusually manic. For AWS, normalization could reduce exceptional infrastructure-demand growth or scarcity-related pricing benefits, although the article does not quantify the effect on revenue or margins.",
     "source": "The Diff"
+  },
+  {
+    "id": "b42a64fd2cbe1af2",
+    "ticker": "AMZN",
+    "source_link": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+    "source_title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
+    "event_type": "competitive",
+    "created": "2026-12-15",
+    "claim": "AWS may gain inference demand through aggressive open-model pricing",
+    "direction": "long",
+    "confidence": 0.73,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "AWS announced Bedrock pricing for its Ergo open-weight model at $1 per million input tokens and $3 per million output tokens. As open-weight models capture 78% of OpenRouter\u2019s processed tokens and agentic usage expands rapidly, low pricing could help AWS attract inference workloads and increase Bedrock utilization, although the article does not establish Ergo\u2019s adoption or AWS\u2019s resulting revenue growth.",
+    "source": "Next Platform"
+  },
+  {
+    "id": "74cad84fa5bfe93f",
+    "ticker": "AMZN",
+    "source_link": "https://www.nextplatform.com/ai/2026/12/15/the-parallel-universes-of-transaction-and-token-processing-price-wars/5316805",
+    "source_title": "The Parallel Universes Of Transaction And Token Processing Price Wars",
+    "event_type": "competitive",
+    "created": "2026-12-15",
+    "claim": "Inference price competition could pressure AWS margins",
+    "direction": "short",
+    "confidence": 0.84,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Average open-weight token prices fell 79% during 2026 to $0.057 per million tokens, while closed-weight prices fell 58%; the widening price gap and AWS\u2019s low Ergo pricing indicate intensifying competition. If AWS must match open-model economics while funding AI infrastructure, the resulting price war could reduce monetization and returns on Bedrock inference capacity over the coming quarters.",
+    "source": "Next Platform"
   }
 ]
