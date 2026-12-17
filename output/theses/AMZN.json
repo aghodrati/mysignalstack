@@ -362,5 +362,50 @@
     "final_multiplier": 0.82,
     "confidence_before": 0.84,
     "confidence_after": 0.6888
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-17",
+    "thesis": "AMZN remains a high-confidence long because accelerating AWS demand, improving custom-silicon economics, faster capacity deployment, and durable retail-platform advantages should outweigh near-term free-cash-flow pressure, infrastructure costs, competition, and a modest latest-quarter EPS miss.",
+    "direction": "long",
+    "confidence": 0.84,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.8,
+    "earnings_direction": null,
+    "earnings_confidence": null,
+    "pre_critic_confidence": 0.84,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": 16,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "AWS growth continuing near or above its recent elevated pace as AI labs and enterprises expand inference and production workloads",
+      "Trainium3 and Trainium3SR scaling commercially, improving AWS inference price-performance and reducing reliance on Nvidia, Cerebras, and other external accelerators",
+      "External Trainium3 sales beginning in 2027, creating a new merchant-silicon revenue stream beyond AWS rentals",
+      "AWS converting its $496 billion backlog and largely booked Trainium and Graviton capacity into revenue while modular datacenter designs accelerate deployments",
+      "Ergo and Bedrock adoption increasing enterprise open-model workloads and utilization of AWS custom silicon",
+      "Fulfillment-network cost reductions and faster delivery continuing to improve retail growth and customer economics"
+    ],
+    "invalidation": [
+      "AI capex rising faster than AWS revenue and utilization, causing sustained free-cash-flow deterioration, higher leverage, or materially worse returns on invested capital",
+      "AWS growth, backlog conversion, or AI workload demand slowing materially as inference price competition compresses margins",
+      "Trainium3 or Trainium3SR suffering software, execution, power-efficiency, or availability problems that preserve Nvidia's advantage and force AWS to rely on costly external capacity",
+      "The latest-quarter EPS miss of 3.47% developing into a broader pattern of earnings and cash-flow disappointments or fundamental growth normalization below valuation requirements",
+      "Anthropic access restrictions, Meta-led agentic commerce, general-purpose shopping agents, or platform regulation materially weakening AWS and Amazon's ecosystem or retail monetization",
+      "Datacenter permitting, power, memory, optical-component, or supply-chain constraints causing meaningful capacity delays and lost customer demand"
+    ],
+    "reasoning": "The independent fundamentals are bullish with 19.6% revenue growth, strong profitability, a PEG of 1.46, and roughly 15.6% consensus upside, while the latest quarter modestly missed EPS estimates at $1.89 versus $1.96 and no earnings-call picture was available, so the thesis is bullish but tempered by Amazon's approximately $220 billion 2026 capex, higher 2027 spending, financing exposure, and uncertain cash-flow conversion.",
+    "claims_considered": 125
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-17",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.84,
+    "confidence_after": 0.84
   }
 ]

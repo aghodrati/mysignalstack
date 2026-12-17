@@ -13417,5 +13417,186 @@
     "article_link": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
     "name": "web traffic",
     "why": "Hugging Face counts qualifying HTTP GET and HEAD requests server-side; traffic caps on high-volume users may have further reduced measured downloads"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-17",
+    "source": "Stratechery",
+    "article_title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+    "article_link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Amazon is a major investor and deep AWS partner; Anthropic uses Amazon\u2019s Trainium chips for model training and inference; Anthropic models are available to AWS customers through Bedrock"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-17",
+    "source": "Stratechery",
+    "article_title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+    "article_link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Amazon describes itself as an investor and deep partner; OpenAI\u2019s contractual arrangements limited the availability of its models through Amazon Bedrock"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-16",
+    "source": "Cassandra Unchained",
+    "article_title": "The Trading Post, December 16, 2026",
+    "article_link": "https://michaeljburry.substack.com/p/the-trading-post-december-16-2026",
+    "name": "Fannie Mae",
+    "ticker_guess": null,
+    "why": "The article says Pulte\u2019s potential departure from the FHA could create uncertainty over the direction of Fannie Mae"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-16",
+    "source": "Cassandra Unchained",
+    "article_title": "The Trading Post, December 16, 2026",
+    "article_link": "https://michaeljburry.substack.com/p/the-trading-post-december-16-2026",
+    "name": "Freddie Mac",
+    "ticker_guess": null,
+    "why": "The article says Pulte\u2019s potential departure from the FHA could create uncertainty over the direction of Freddie Mac"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-16",
+    "source": "Cassandra Unchained",
+    "article_title": "The Trading Post, December 16, 2026",
+    "article_link": "https://michaeljburry.substack.com/p/the-trading-post-december-16-2026",
+    "name": "housing finance",
+    "why": "President Trump is considering Bill Pulte for UN Ambassador; Pulte\u2019s potential departure from the FHA could create uncertainty over the handling of Fannie Mae and Freddie Mac"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-16",
+    "source": "Cassandra Unchained",
+    "article_title": "Appalachia Service Project",
+    "article_link": "https://michaeljburry.substack.com/p/appalachia-service-project",
+    "name": "disaster relief",
+    "why": "Hurricane Helene washed away part of I-40 and caused landslides and flooding in southern Appalachia; Private citizens, nonprofits, and governments provided early aid; Appalachia Service Project continued disaster-repair work two years later"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-16",
+    "source": "Cassandra Unchained",
+    "article_title": "Appalachia Service Project",
+    "article_link": "https://michaeljburry.substack.com/p/appalachia-service-project",
+    "name": "Appalachia",
+    "why": "Low-income families in central Appalachia receive home repairs and rebuilds across five states and 27 counties; In 2025, 47 new homes and 1,443 repair projects were completed"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-16",
+    "source": "Cassandra Unchained",
+    "article_title": "Appalachia Service Project",
+    "article_link": "https://michaeljburry.substack.com/p/appalachia-service-project",
+    "name": "nonprofit funding",
+    "why": "Appalachia Service Project relies on unrestricted private donations for routine repairs and rebuilds; Unrestricted funds cover only about four months of operating expenses; Federal grants are largely restricted to disaster relief and similar needs"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-16",
+    "source": "Cassandra Unchained",
+    "article_title": "Appalachia Service Project",
+    "article_link": "https://michaeljburry.substack.com/p/appalachia-service-project",
+    "name": "volunteer labor",
+    "why": "Volunteers worked 396,718 hours in 2025; The organization\u2019s volunteer model reduces labor costs while donations fund skilled workers and construction materials"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "Cassandra Unchained",
+    "article_title": "Hong Kong Stocks Part III: Buy When There is Figurative Blood in the Streets",
+    "article_link": "https://michaeljburry.substack.com/p/hong-kong-stocks-part-iii-buy-when",
+    "name": "JD.com",
+    "ticker_guess": "JD",
+    "why": "Described as the author's largest Hong Kong holding; trades near decade-plus lows with a price-to-sales ratio below 0.20; article says the company continues executing despite weak sentiment and consumer conditions"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "Cassandra Unchained",
+    "article_title": "Hong Kong Stocks Part III: Buy When There is Figurative Blood in the Streets",
+    "article_link": "https://michaeljburry.substack.com/p/hong-kong-stocks-part-iii-buy-when",
+    "name": "Meituan",
+    "ticker_guess": "3690 HK",
+    "why": "Characterized as a major food-delivery platform hit by JD.com's entry and market-share gains; article argues the stock has been excessively punished"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "Cassandra Unchained",
+    "article_title": "Hong Kong Stocks Part III: Buy When There is Figurative Blood in the Streets",
+    "article_link": "https://michaeljburry.substack.com/p/hong-kong-stocks-part-iii-buy-when",
+    "name": "Alibaba",
+    "ticker_guess": "BABA",
+    "why": "Its heavy spending on AI data centers is said to have weighed on the stock; presented as another deeply discounted Hong Kong-listed Chinese technology company"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "Cassandra Unchained",
+    "article_title": "Hong Kong Stocks Part III: Buy When There is Figurative Blood in the Streets",
+    "article_link": "https://michaeljburry.substack.com/p/hong-kong-stocks-part-iii-buy-when",
+    "name": "Tencent",
+    "ticker_guess": "TCEHY",
+    "why": "Identified as another major AI/data-center spender; article says its spending is hurting free cash flow and causing valuation decoupling from the share price"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-14",
+    "source": "Cassandra Unchained",
+    "article_title": "Hong Kong Stocks Part III: Buy When There is Figurative Blood in the Streets",
+    "article_link": "https://michaeljburry.substack.com/p/hong-kong-stocks-part-iii-buy-when",
+    "name": "BYD",
+    "ticker_guess": "BYDIF",
+    "why": "Described as a technologically advantaged and manufacturing-efficient automaker; shares have fallen toward multi-year lows and trade near long-term lows on price-to-sales"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-17",
+    "source": "Doomberg",
+    "article_title": "Collateral Damage",
+    "article_link": "https://newsletter.doomberg.com/p/collateral-damage",
+    "name": "QatarEnergy",
+    "ticker_guess": null,
+    "why": "Operates Qatar\u2019s North Field and 14 Ras Laffan LNG trains; declared force majeure on long-term contracts after exports were disrupted; plans to increase LNG capacity by 85% to nearly 19 Bcf/d by 2030 were pushed back"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-17",
+    "source": "Doomberg",
+    "article_title": "Collateral Damage",
+    "article_link": "https://newsletter.doomberg.com/p/collateral-damage",
+    "name": "geopolitics",
+    "why": "US-Israel war with Iran disrupted Qatar\u2019s LNG industry; Iran\u2019s missile strikes damaged Ras Laffan and left Qatar\u2019s infrastructure exposed"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-17",
+    "source": "Doomberg",
+    "article_title": "Collateral Damage",
+    "article_link": "https://newsletter.doomberg.com/p/collateral-damage",
+    "name": "LNG",
+    "why": "Qatar\u2019s LNG exports nearly halted early in the conflict and recovered to only half of pre-war levels; US Gulf Coast capacity benefited as Qatar\u2019s supply went offline"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-17",
+    "source": "Doomberg",
+    "article_title": "Collateral Damage",
+    "article_link": "https://newsletter.doomberg.com/p/collateral-damage",
+    "name": "energy infrastructure",
+    "why": "Damage to Ras Laffan affected Qatar\u2019s LNG export operations; North Field expansion plans were delayed"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-17",
+    "source": "Doomberg",
+    "article_title": "Collateral Damage",
+    "article_link": "https://newsletter.doomberg.com/p/collateral-damage",
+    "name": "energy markets",
+    "why": "Global competitors invested heavily in late 2026 to capture Qatar\u2019s displaced LNG market share; Qatar\u2019s pre-marketed expansion capacity faces growing competitive risk"
   }
 ]
