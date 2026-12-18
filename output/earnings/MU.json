@@ -196,5 +196,12 @@
       }
     ],
     "type": "earnings_preview"
+  },
+  {
+    "report_date": "2026-12-17",
+    "eps_estimate": 38.44,
+    "reported_eps": 39.93,
+    "surprise_pct": 3.87,
+    "type": "earnings_result"
   }
 ]

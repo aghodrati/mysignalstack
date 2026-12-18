@@ -13598,5 +13598,55 @@
     "article_link": "https://newsletter.doomberg.com/p/collateral-damage",
     "name": "energy markets",
     "why": "Global competitors invested heavily in late 2026 to capture Qatar\u2019s displaced LNG market share; Qatar\u2019s pre-marketed expansion capacity faces growing competitive risk"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-17",
+    "source": "SemiAnalysis",
+    "article_title": "Ingot We Trust: Musk\u2019s Moves Towards U.S. Solar Supremacy",
+    "article_link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+    "name": "Zhejiang Jingsheng",
+    "ticker_guess": null,
+    "why": "Won the reported Tesla order for a 10 GW/year Texas wafer line; supplied the majority of the Chinese crystal pullers implicated by the article"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-17",
+    "source": "SemiAnalysis",
+    "article_title": "Ingot We Trust: Musk\u2019s Moves Towards U.S. Solar Supremacy",
+    "article_link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+    "name": "Gaoce",
+    "ticker_guess": null,
+    "why": "Reportedly won the slicing-tool portion of Tesla\u2019s Texas wafer-line order for delivery in the second half of 2026"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-17",
+    "source": "SemiAnalysis",
+    "article_title": "Ingot We Trust: Musk\u2019s Moves Towards U.S. Solar Supremacy",
+    "article_link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+    "name": "Linton Crystal Technologies",
+    "ticker_guess": null,
+    "why": "Sued Zhejiang Jingsheng over patents after losing a major U.S. solar-project competition; its complaint cited a 10 GW/year Texas line"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-17",
+    "source": "SemiAnalysis",
+    "article_title": "Ingot We Trust: Musk\u2019s Moves Towards U.S. Solar Supremacy",
+    "article_link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+    "name": "Singulus Technologies",
+    "ticker_guess": "SNG1",
+    "why": "Won an order to deliver SpaceX a turnkey heterojunction solar-cell line in the first half of 2027; framework could scale to more than 100 GW of equipment"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-17",
+    "source": "SemiAnalysis",
+    "article_title": "Ingot We Trust: Musk\u2019s Moves Towards U.S. Solar Supremacy",
+    "article_link": "https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards",
+    "name": "Qcells",
+    "ticker_guess": null,
+    "why": "Its 3.3 GW integrated ingot, wafer and cell plant is used as the article\u2019s benchmark for estimating Tesla\u2019s potential power, water and capital requirements"
   }
 ]
