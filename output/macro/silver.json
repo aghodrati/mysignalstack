@@ -1535,5 +1535,72 @@
     "direction": "bearish",
     "confidence": "medium",
     "trade_worthy": true
+  },
+  {
+    "period": "week",
+    "date": "2026-12-19",
+    "value": 42.74599838256836,
+    "delta": -1.261206312102725,
+    "history": [
+      [
+        "2026-12-14",
+        41.72999954223633
+      ],
+      [
+        "2026-12-15",
+        42.9379997253418
+      ],
+      [
+        "2026-12-16",
+        41.38100051879883
+      ],
+      [
+        "2026-12-17",
+        43.321998596191406
+      ],
+      [
+        "2026-12-18",
+        42.74599838256836
+      ]
+    ],
+    "narrative": "Silver fell 1.26 over the week, with the Seeking Alpha piece arguing that the supply deficit is less bullish than it sounds providing a plausible bearish sentiment influence. However, the other headlines are mixed\u2014BTIG described a bullish setup for gold and silver ETFs\u2014and none identifies a decisive catalyst, so the move is best viewed as broad positioning or drift.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Week In Review: Dec 18, 2026 - AI Roars Back, Oil Spikes, Silver Merges",
+        "domain": "SeekingAlpha",
+        "date": "20261219"
+      },
+      {
+        "title": "Silver: That Supply Deficit Isn't As Bullish As It Sounds",
+        "domain": "SeekingAlpha",
+        "date": "20261218"
+      },
+      {
+        "title": "Hecla Mining Stock Swings Harder Than Silver, Both Ways",
+        "domain": "Yahoo",
+        "date": "20261218"
+      },
+      {
+        "title": "Silver Prices Today: What Investors Need to Know About Silver\u2019s Latest Move",
+        "domain": "Yahoo",
+        "date": "20261218"
+      },
+      {
+        "title": "Gold Bears Aren\u2019t Out of the Woods Yet, But BTIG Sees a Bullish Setup for Gold, Silver ETFs",
+        "domain": "Benzinga",
+        "date": "20261216"
+      },
+      {
+        "title": "New Found Gold shares are trading higher after the company announced it has expanded its recently bought deal financing round to C$56 million.",
+        "domain": "Benzinga",
+        "date": "20261214"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W51",
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

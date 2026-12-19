@@ -1685,5 +1685,70 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2026-12-19",
+    "value": 47126.44921875,
+    "delta": -0.9991442728978339,
+    "history": [
+      [
+        "2026-12-13",
+        47585.7734375
+      ],
+      [
+        "2026-12-14",
+        45696.640625
+      ],
+      [
+        "2026-12-15",
+        44234.39453125
+      ],
+      [
+        "2026-12-16",
+        43988.5390625
+      ],
+      [
+        "2026-12-17",
+        44772.53515625
+      ],
+      [
+        "2026-12-18",
+        45702.828125
+      ],
+      [
+        "2026-12-19",
+        47126.44921875
+      ]
+    ],
+    "narrative": "No clear single catalyst drove Bitcoin's roughly 1% weekly decline. The VanEck mid-December Bitcoin ChainCheck may provide market-specific context, but the listed headlines offer no clear directional signal; broader themes such as the Dec. 18 review's oil spike and AI rebound are too indirect, suggesting routine positioning and drift.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Week In Review: Dec 18, 2026 - AI Roars Back, Oil Spikes, Silver Merges",
+        "domain": "SeekingAlpha",
+        "date": "20261219"
+      },
+      {
+        "title": "VanEck Mid-December 2026 Bitcoin ChainCheck",
+        "domain": "SeekingAlpha",
+        "date": "20261218"
+      },
+      {
+        "title": "Stablecoin Development shares are trading lower. The company announced it is aware of unusual trading activity and that there has been no material development in its business and affairs.",
+        "domain": "Benzinga",
+        "date": "20261217"
+      },
+      {
+        "title": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks",
+        "domain": "Yahoo",
+        "date": "20261214"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W51",
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

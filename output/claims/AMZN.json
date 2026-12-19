@@ -2373,5 +2373,43 @@
     "trade_worthy": false,
     "context": "Amazon is developing Alexa-based shopping and expects relationships with horizontal AI agents, while retaining the advantage of customer history, payment details, addresses, selection, and fulfillment. The opportunity depends on delivering a trusted customer experience and a sustainable value exchange with external agents, so the timing and economics remain uncertain.",
     "source": "Stratechery"
+  },
+  {
+    "id": "0a6763177272ed91",
+    "ticker": "AMZN",
+    "source_link": "https://stratechery.com/2026/widgets-and-workbenches/",
+    "source_title": "2026.51: Widgets and Workbenches",
+    "event_type": "product_launch",
+    "created": "2026-12-18",
+    "claim": "AI investment creates substantial long-term growth upside for AWS and Amazon",
+    "direction": "long",
+    "confidence": 0.82,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Amazon CEO Andy Jassy described AI as the biggest opportunity Amazon has ever seen, with AWS investment and agents central to the discussion. The article also argues that falling intelligence costs can make new AI applications economically viable, potentially increasing demand for infrastructure and AI services, though it does not quantify Amazon\u2019s share of that opportunity.",
+    "source": "Stratechery"
+  },
+  {
+    "id": "822a795177147d5d",
+    "ticker": "AMZN",
+    "source_link": "https://stratechery.com/2026/widgets-and-workbenches/",
+    "source_title": "2026.51: Widgets and Workbenches",
+    "event_type": "product_launch",
+    "created": "2026-12-18",
+    "claim": "Amazon could benefit from the shift toward agentic commerce",
+    "direction": "long",
+    "confidence": 0.62,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article identifies Amazon\u2019s role in agentic commerce as an ongoing strategic question and frames Jassy\u2019s interview as a capstone to discussions about agents, e-commerce, and the future of advertising businesses. It does not establish whether Amazon will capture more commerce or face disintermediation as shopping becomes agent-mediated.",
+    "source": "Stratechery"
   }
 ]

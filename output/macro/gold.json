@@ -1678,5 +1678,72 @@
     "direction": "bearish",
     "confidence": "medium",
     "trade_worthy": true
+  },
+  {
+    "period": "week",
+    "date": "2026-12-19",
+    "value": 3677.89990234375,
+    "delta": -1.757620794570569,
+    "history": [
+      [
+        "2026-12-14",
+        3689.60009765625
+      ],
+      [
+        "2026-12-15",
+        3738.10009765625
+      ],
+      [
+        "2026-12-16",
+        3638.800048828125
+      ],
+      [
+        "2026-12-17",
+        3734.60009765625
+      ],
+      [
+        "2026-12-18",
+        3677.89990234375
+      ]
+    ],
+    "narrative": "Gold slipped modestly as the headline that its recovery faded while rate-hike odds reached 85% points to renewed pressure from higher expected interest rates and yields. The reported extension of the China-U.S. trade-war truce may also have reduced safe-haven demand, though the small weekly decline suggests no powerful single catalyst.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Week In Review: Dec 18, 2026 - AI Roars Back, Oil Spikes, Silver Merges",
+        "domain": "SeekingAlpha",
+        "date": "20261219"
+      },
+      {
+        "title": "A 45-Year-Old Had $50,000 and Three Ways to Own Gold in May 2006. Now 65, the Gold Fund Is Worth About $259,700 and Newmont Stock About $149,700",
+        "domain": "Yahoo",
+        "date": "20261218"
+      },
+      {
+        "title": "I'm Betting Big On A Major Market Rotation: 2027 S&P 500 Sector Outlook",
+        "domain": "SeekingAlpha",
+        "date": "20261218"
+      },
+      {
+        "title": "Gold's Recovery Fades as Rate-Hike Odds Hit 85%",
+        "domain": "Yahoo",
+        "date": "20261218"
+      },
+      {
+        "title": "Reported Earlier, 'China signals extension of US trade war truce; Donald Trump had said d\u00e9tente would be extended past January 10 deadline ahead of G20 summit' - FT",
+        "domain": "Benzinga",
+        "date": "20261217"
+      },
+      {
+        "title": "Gold Bears Aren\u2019t Out of the Woods Yet, But BTIG Sees a Bullish Setup for Gold, Silver ETFs",
+        "domain": "Benzinga",
+        "date": "20261216"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W51",
+    "direction": "bearish",
+    "confidence": "medium",
+    "trade_worthy": true
   }
 ]

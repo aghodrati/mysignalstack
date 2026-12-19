@@ -1498,5 +1498,64 @@
     ],
     "fetch_succeeded": true,
     "week": "2026-W50"
+  },
+  {
+    "period": "week",
+    "date": "2026-12-19",
+    "value": 4.979000091552734,
+    "delta": 0.09600019454956055,
+    "history": [
+      [
+        "2026-12-14",
+        4.859000205993652
+      ],
+      [
+        "2026-12-15",
+        4.839000225067139
+      ],
+      [
+        "2026-12-16",
+        4.894999980926514
+      ],
+      [
+        "2026-12-17",
+        4.9710001945495605
+      ],
+      [
+        "2026-12-18",
+        4.979000091552734
+      ]
+    ],
+    "narrative": "The rise in the 10-year yield was most plausibly driven by renewed concern over inflation and fiscal/debt risks, reflected in the headline that SPY owners' key risk is inflation and coverage of AI spending and rising debt. Uncertainty around the Atlanta Fed appointment and the potential loss of a 2027 rate vote may also have added to expectations for a less predictable easing path, though no single headline provides a definitive catalyst.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "3 Big Questions Shaping Global Markets In 2027",
+        "domain": "SeekingAlpha",
+        "date": "20261219"
+      },
+      {
+        "title": "AI Spending, Rising Debt And Other Potential Risks Facing Markets In The Year Ahead",
+        "domain": "SeekingAlpha",
+        "date": "20261218"
+      },
+      {
+        "title": "Trump Vs. Warsh: SPY Owners' Real Risk Is Inflation",
+        "domain": "Yahoo",
+        "date": "20261218"
+      },
+      {
+        "title": "'Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote' - Bloomberg Exclusive",
+        "domain": "Benzinga",
+        "date": "20261218"
+      },
+      {
+        "title": "Nvidia stock got cut in half \u2014 and the bond market saw it coming: Chart of the Day",
+        "domain": "Yahoo",
+        "date": "20261217"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W51"
   }
 ]

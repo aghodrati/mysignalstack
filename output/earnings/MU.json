@@ -203,5 +203,31 @@
     "reported_eps": 39.93,
     "surprise_pct": 3.87,
     "type": "earnings_result"
+  },
+  {
+    "date": "2026-12-19",
+    "transcript_date": "2026-12-18",
+    "transcript_url": "https://www.fool.com/earnings/call-transcripts/2026/12/18/micron-mu-q1-2027-earnings-call-transcript/",
+    "earnings_direction": "long",
+    "earnings_confidence": 0.9,
+    "guidance_summary": "Fiscal Q2 revenue guided to $68 billion plus or minus $1.5 billion, with non-GAAP gross margin of approximately 87%, operating expenses of approximately $2.39 billion, and EPS of $43.50 plus or minus $1. First-half fiscal 2027 CapEx is expected to be approximately $24 billion, with second-half spending higher and near prior expectations; fiscal 2027 operating expenses are now expected to increase by approximately $3 billion due to higher incentive compensation and R&D activity.",
+    "guidance_change": "Q1 revenue and EPS materially exceeded the prior $60-$63 billion and $37.15-$39.15 guidance ranges, while gross margin also exceeded the prior approximately 86.3% outlook. Management now guides to another record Q2 at $68 billion revenue and 87% margin, and expects full-year fiscal 2027 margins to remain at similar levels. First-half CapEx is approximately $24 billion, below the prior estimate, although second-half CapEx is expected to be higher and near prior expectations; full-year opex growth is higher due to compensation and R&D.",
+    "management_tone": "confident",
+    "key_qa_moments": [
+      "Analysts pressed on Chinese customers attempting to exit memory contracts and the impact of export controls. Management acknowledged near-term demand effects, particularly in NAND, but said Micron has no China-based SCAs, China revenue is only single-digit in fiscal 2027, and DRAM demand remains extremely tight.",
+      "On NAND consumer weakness, analysts asked whether data-center demand could absorb excess PC and smartphone supply. Management said it is reallocating client-SSD supply toward data-center SSDs, but that the transition takes several quarters; consumer demand is expected to rebound in the second half of calendar 2027, while Micron remains less exposed to consumer markets.",
+      "When questioned about margin sustainability, management gave unusually specific reassurance: margins should remain at similar levels for the rest of fiscal 2027, supported by constrained supply and secular demand, despite incentive compensation, materials inflation and startup costs offsetting price gains in Q2.",
+      "On the possibility of demand moderation, management emphasized multiple supply-control levers, including CapEx, technology-transition timing, product mix and equipment timing, but repeatedly cited SCAs and upside HBM requests as evidence that supply remains the binding constraint."
+    ],
+    "risks": [
+      "Export-control licensing, data-center regulations and financing weakness could reduce demand, with the impact more pronounced in NAND.",
+      "Consumer weakness and elevated NAND inventory among some China-linked customers are pressuring client SSD and other consumer demand; Micron expects NAND bit shipments below industry growth in calendar 2027.",
+      "Management expects smartphone units to decline in the high-teens percentage range in calendar 2026 and PC units to decline in the low-double-digit range in calendar 2026 and 2027.",
+      "Operating expenses are expected to rise by approximately $3 billion in fiscal 2027, while higher incentive compensation, commodity costs and fab startup costs could limit margin expansion.",
+      "The growth of HBM carries increasingly unfavorable wafer trade ratios, potentially constraining conventional DRAM supply and raising execution and capital intensity requirements.",
+      "Large construction and advanced-packaging investments, including the $25 billion Marcy facility, carry long lead times and will not contribute materially until later years."
+    ],
+    "summary": "Micron delivered a major earnings beat, with record revenue, 87% gross margin, strong cash generation and a Q2 outlook implying continued sequential growth and roughly stable peak-cycle margins. The Q&A acknowledged real NAND, China, export-control and consumer risks, but management provided specific mitigation points, including limited China exposure, customer take-or-pay commitments, HBM sellouts and durable data-center demand. Overall, the call supports a bullish earnings view, although the outlook is increasingly dependent on sustained AI/HBM demand and successful execution of a very large capacity and R&D investment cycle.",
+    "type": "earnings_transcript"
   }
 ]

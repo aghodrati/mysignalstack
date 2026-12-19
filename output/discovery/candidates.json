@@ -13648,5 +13648,75 @@
     "name": "Qcells",
     "ticker_guess": null,
     "why": "Its 3.3 GW integrated ingot, wafer and cell plant is used as the article\u2019s benchmark for estimating Tesla\u2019s potential power, water and capital requirements"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-18",
+    "source": "Stratechery",
+    "article_title": "2026.51: Widgets and Workbenches",
+    "article_link": "https://stratechery.com/2026/widgets-and-workbenches/",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Released Skydive, a voice-activated computer-use interface; cited as part of a potentially transformative shift toward AI-centered computing"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-18",
+    "source": "Stratechery",
+    "article_title": "2026.51: Widgets and Workbenches",
+    "article_link": "https://stratechery.com/2026/widgets-and-workbenches/",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Introduced Claude Widgets, customized interactive widgets for iOS and macOS Home Screens; positioned as strategically impressive and embarrassing for Apple"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-18",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #224",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Released the Astra 6.3 AI model; launched Skydive, a voice-driven computer-interaction tool demonstrated for video editing and accessibility"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-18",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #224",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Announced Claude Conjectures, an open catalog of AI-generated molecular-biology hypotheses; plans to provide up to $100 million in grants for scientists pursuing the hypotheses"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-18",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #224",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+    "name": "Physical Intelligence",
+    "ticker_guess": null,
+    "why": "Released the \u03c0\u2081 general-purpose robot foundation model; demonstrated longer-horizon tasks including cooking, grocery organization, laundry, and custom wire-harness assembly"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-18",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #224",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+    "name": "Science Corp",
+    "ticker_guess": null,
+    "why": "Identified Parkinson\u2019s disease as the first clinical target for its biohybrid brain-computer interface; the implant uses living engineered neurons and microLEDs to deliver dopamine signals, but remains investigational with no human-trial timeline or clinical data"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-18",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #224",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+    "name": "Antares",
+    "ticker_guess": null,
+    "why": "Raised a $465 million Series D at a $4 billion valuation led by Paradigm; plans to use the funding to fulfill its backlog of contracts involving working nuclear reactors for terrestrial and space applications"
   }
 ]

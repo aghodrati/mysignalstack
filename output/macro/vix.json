@@ -1807,5 +1807,69 @@
     ],
     "fetch_succeeded": true,
     "week": "2026-W50"
+  },
+  {
+    "period": "week",
+    "date": "2026-12-19",
+    "value": 17.389999389648438,
+    "delta": -5.8600006103515625,
+    "history": [
+      [
+        "2026-12-14",
+        24.610000610351562
+      ],
+      [
+        "2026-12-15",
+        25.399999618530273
+      ],
+      [
+        "2026-12-16",
+        23.770000457763672
+      ],
+      [
+        "2026-12-17",
+        20.3799991607666
+      ],
+      [
+        "2026-12-18",
+        17.389999389648438
+      ]
+    ],
+    "narrative": "There is no clear single catalyst in the listed headlines for the sharp weekly VIX decline. The S&P 500 \"Tactical Buy, Classic Double Bottom\" commentary may reflect improving equity sentiment and reduced hedging demand, while the Nifty trade-deal and Fed-rate-hike concerns appear market-specific or stale rather than a broad U.S. volatility driver.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "S&P500: Tactical Buy, Classic Double Bottom",
+        "domain": "Seeking Alpha",
+        "date": "20261217"
+      },
+      {
+        "title": "S&P 500: Tactical Buy, Classic Double Bottom",
+        "domain": "Seeking Alpha",
+        "date": "20261217"
+      },
+      {
+        "title": "opening: Trading setup for the day",
+        "domain": "The Economic Times",
+        "date": "20261217"
+      },
+      {
+        "title": "Sun Pharma, Nestle India, HCL Tech, SBI top gainers and losers on Nifty and Sensex on Wednesday",
+        "domain": "The Economic Times",
+        "date": "20261216"
+      },
+      {
+        "title": "Nifty slips below 26,000 again as trade deal cheer fades",
+        "domain": "The Hindu Business Line",
+        "date": "20261215"
+      },
+      {
+        "title": "U.S. Stocks Tumble as Investors Fear Fed Rate Hikes Could End Four",
+        "domain": "Natural News",
+        "date": "20261212"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W51"
   }
 ]

@@ -1342,5 +1342,52 @@
     "direction": "bearish",
     "confidence": "medium",
     "trade_worthy": true
+  },
+  {
+    "period": "week",
+    "date": "2026-12-19",
+    "value": 5.382999897003174,
+    "delta": -0.1113386904736613,
+    "history": [
+      [
+        "2026-12-14",
+        5.235000133514404
+      ],
+      [
+        "2026-12-15",
+        5.243500232696533
+      ],
+      [
+        "2026-12-16",
+        5.222499847412109
+      ],
+      [
+        "2026-12-17",
+        5.411499977111816
+      ],
+      [
+        "2026-12-18",
+        5.382999897003174
+      ]
+    ],
+    "narrative": "Copper fell 0.11 over the week, but the listed headlines do not provide a clear, specific catalyst for the move. \u201c2027 Market Outlook: 5 Charts Flash Warning Signs\u201d may reflect broader risk-off concerns, while \u201cHow Tight Supplies Could Support Commodity Prices In 2027\u201d is a longer-term bullish theme that does not clearly explain this week\u2019s decline.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "2027 Market Outlook: 5 Charts Flash Warning Signs",
+        "domain": "SeekingAlpha",
+        "date": "20261218"
+      },
+      {
+        "title": "How Tight Supplies Could Support Commodity Prices In 2027",
+        "domain": "SeekingAlpha",
+        "date": "20261217"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W51",
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

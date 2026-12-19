@@ -1579,5 +1579,72 @@
     "direction": "bearish",
     "confidence": "medium",
     "trade_worthy": true
+  },
+  {
+    "period": "week",
+    "date": "2026-12-19",
+    "value": 81.25,
+    "delta": 5.2461181500733645,
+    "history": [
+      [
+        "2026-12-14",
+        77.5199966430664
+      ],
+      [
+        "2026-12-15",
+        76.08000183105469
+      ],
+      [
+        "2026-12-16",
+        78.33999633789062
+      ],
+      [
+        "2026-12-17",
+        81.51000213623047
+      ],
+      [
+        "2026-12-18",
+        81.25
+      ]
+    ],
+    "narrative": "WTI\u2019s roughly 7% weekly gain was most plausibly driven by escalating geopolitical supply risk, particularly the headline that Iran hit at least eight oil tankers in a record daily tally since the war began. The report that world August oil production dropped also supports a tighter-supply interpretation, while energy-sector strength appears to have reflected the oil move rather than independently driving it.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Week In Review: Dec 18, 2026 - AI Roars Back, Oil Spikes, Silver Merges",
+        "domain": "SeekingAlpha",
+        "date": "20261219"
+      },
+      {
+        "title": "World August Oil Production Drops",
+        "domain": "SeekingAlpha",
+        "date": "20261219"
+      },
+      {
+        "title": "Sector Update: Energy Stocks Rise Premarket Friday",
+        "domain": "Yahoo",
+        "date": "20261218"
+      },
+      {
+        "title": "'Rubio Leans Against Running in 2028 If Vance Seeks Nomination' - Bloomberg Exclusive",
+        "domain": "Benzinga",
+        "date": "20261218"
+      },
+      {
+        "title": "'Iran hits at least eight oil tankers in record daily tally since war began' - Al Jazeera",
+        "domain": "Benzinga",
+        "date": "20261218"
+      },
+      {
+        "title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday",
+        "domain": "Yahoo",
+        "date": "20261217"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W51",
+    "direction": "bullish",
+    "confidence": "medium",
+    "trade_worthy": true
   }
 ]

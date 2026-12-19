@@ -568,5 +568,24 @@
     "trade_worthy": false,
     "context": "The article identifies Siri\u2019s requirement to work through the existing app ecosystem as a self-imposed technical and strategic constraint. Competing AI agents can perform tasks directly and generate disposable interfaces or outputs, while Siri is tied to apps built for the pre-AI era. Apple would need to make Siri an independent agent that can accomplish tasks without relying on those apps, but the article gives no evidence that this transition is imminent or that execution will succeed.",
     "source": "Stratechery"
+  },
+  {
+    "id": "d154f86042e0747a",
+    "ticker": "AAPL",
+    "source_link": "https://stratechery.com/2026/widgets-and-workbenches/",
+    "source_title": "2026.51: Widgets and Workbenches",
+    "event_type": "product_launch",
+    "created": "2026-12-18",
+    "claim": "AI-native computing could weaken Apple\u2019s device and platform centrality",
+    "direction": "short",
+    "confidence": 0.82,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The article argues computing may shift from one phone running many apps toward one AI operating across many devices. OpenAI\u2019s Skydive enables voice-activated computer use, while Anthropic\u2019s customized interactive Claude Widgets run on iOS and macOS Home Screens; the article describes Widgets as strategically impressive and an embarrassment for Apple. If users increasingly interact with AI across devices and rely less on the iPhone as their primary computing hub, Apple could face longer-term pressure on device demand, platform engagement, and ecosystem leverage.",
+    "source": "Stratechery"
   }
 ]
