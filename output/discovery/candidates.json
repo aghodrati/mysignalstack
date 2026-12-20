@@ -13718,5 +13718,197 @@
     "name": "Antares",
     "ticker_guess": null,
     "why": "Raised a $465 million Series D at a $4 billion valuation led by Paradigm; plans to use the funding to fulfill its backlog of contracts involving working nuclear reactors for terrestrial and space applications"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-20",
+    "source": "SemiAnalysis",
+    "article_title": "China\u2019s West Texas: Inside Inner Mongolia\u2019s 34GW Datacenter Market",
+    "article_link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+    "name": "Huawei",
+    "ticker_guess": null,
+    "why": "Built and operates major datacenter campuses in Ulanqab and Horinger; developing North China facilities designed for Ascend 950 SuperPoD clusters"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-20",
+    "source": "SemiAnalysis",
+    "article_title": "China\u2019s West Texas: Inside Inner Mongolia\u2019s 34GW Datacenter Market",
+    "article_link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+    "name": "Alibaba",
+    "ticker_guess": null,
+    "why": "Built early datacenter capacity in Ulanqab; operates a self-built campus and launched its Zhenwu M890 supernode there in August 2026"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-20",
+    "source": "SemiAnalysis",
+    "article_title": "China\u2019s West Texas: Inside Inner Mongolia\u2019s 34GW Datacenter Market",
+    "article_link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+    "name": "ByteDance",
+    "ticker_guess": null,
+    "why": "Building a large Horinger campus for Douyin and signed a 1GW datacenter investment agreement; announced a second site approved for 2026\u20132029"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-20",
+    "source": "SemiAnalysis",
+    "article_title": "China\u2019s West Texas: Inside Inner Mongolia\u2019s 34GW Datacenter Market",
+    "article_link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+    "name": "China Telecom",
+    "ticker_guess": null,
+    "why": "Building a 3GW Horinger campus and announced a gigawatt-scale dual-cluster campus near Ulanqab; launched a 10,000-accelerator Ascend 950DT cluster"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-20",
+    "source": "SemiAnalysis",
+    "article_title": "China\u2019s West Texas: Inside Inner Mongolia\u2019s 34GW Datacenter Market",
+    "article_link": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
+    "name": "China Mobile",
+    "ticker_guess": null,
+    "why": "Operates a 1GW Horinger campus with a liquid-cooled AI datacenter phase containing 20,000 accelerators; delivered a further 120MW expansion in October 2026"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-18",
+    "source": "Next Platform",
+    "article_title": "NetApp Builds Out Lustre Storage As AI, HPC Workload Demands Grow",
+    "article_link": "https://www.nextplatform.com/store/2026/12/18/netapp-builds-out-lustre-storage-as-ai-hpc-workload-demands-grow/5317752",
+    "name": "NetApp",
+    "ticker_guess": "NTAP",
+    "why": "Launched the EF80L, an E-Series appliance with NetApp\u2019s Lustre distribution running directly on its controllers; is expanding beyond traditional NAS into high-performance AI and HPC infrastructure; previously introduced the EF50 and EF80 and announced the Novus system for neocloud and GPU-as-a-service customers"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-18",
+    "source": "Next Platform",
+    "article_title": "NetApp Builds Out Lustre Storage As AI, HPC Workload Demands Grow",
+    "article_link": "https://www.nextplatform.com/store/2026/12/18/netapp-builds-out-lustre-storage-as-ai-hpc-workload-demands-grow/5317752",
+    "name": "DataDirect Networks",
+    "ticker_guess": null,
+    "why": "Offers EXAScaler, a Lustre parallel file system for AI and HPC clusters; acquired Whamcloud\u2019s Lustre assets and became a key steward of the technology"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-19",
+    "source": "The Diff",
+    "article_title": "Longreads + Open Thread",
+    "article_link": "https://www.thediff.co/archive/longreads-open-thread-214/",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Published an overview of trends in AI productivity; Describes LLMs helping workers overcome limitations and bureaucratic barriers in software tools"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-19",
+    "source": "The Diff",
+    "article_title": "Longreads + Open Thread",
+    "article_link": "https://www.thediff.co/archive/longreads-open-thread-214/",
+    "name": "Costco",
+    "ticker_guess": "COST",
+    "why": "Used as an example of scale economies shared through low prices, above-market wages and investor profits; Its limited-SKU model and supplier negotiating leverage support persistently low costs and customer retention"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-19",
+    "source": "The Diff",
+    "article_title": "Longreads + Open Thread",
+    "article_link": "https://www.thediff.co/archive/longreads-open-thread-214/",
+    "name": "AI productivity",
+    "why": "Anthropic highlights AI workers using LLMs to navigate software limitations and bureaucratic barriers; AI is used for research, editing, argument refinement and counterargument generation; Human experts remain important for context and validating discoveries"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-19",
+    "source": "The Diff",
+    "article_title": "Longreads + Open Thread",
+    "article_link": "https://www.thediff.co/archive/longreads-open-thread-214/",
+    "name": "AI education",
+    "why": "An associate degree was reportedly completed entirely with AI assistance; AI cheating makes credentials reflect the tools students used rather than reliably signaling individual skills; Colleges face difficulty preserving academic and social value when AI-generated work is hard to detect"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-19",
+    "source": "The Diff",
+    "article_title": "Longreads + Open Thread",
+    "article_link": "https://www.thediff.co/archive/longreads-open-thread-214/",
+    "name": "Consumer markets",
+    "why": "Businesses use advertising, subscriptions and in-store merchandising to raise revenue per user and increase switching costs; Transaction costs and abundant products create demand for market-shaping promotion; Excessive inefficiency can create opportunities for lower-cost competitors"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-19",
+    "source": "The Diff",
+    "article_title": "Longreads + Open Thread",
+    "article_link": "https://www.thediff.co/archive/longreads-open-thread-214/",
+    "name": "Software tools",
+    "why": "Workers frequently need AI assistance to determine how existing software should perform basic tasks; Artificial product and process barriers create unpredictable productivity effects"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-19",
+    "source": "The Diff",
+    "article_title": "Longreads + Open Thread",
+    "article_link": "https://www.thediff.co/archive/longreads-open-thread-214/",
+    "name": "Value investing",
+    "why": "Nomad emphasizes replacement cost as protection against ruinous competition; Its Costco analysis focuses on scale economies, low costs, supplier leverage and customer retention; The fund compounded at 18.4% after fees through 2013 versus a 6.5% benchmark"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-20",
+    "source": "Doomberg",
+    "article_title": "Pencils Down",
+    "article_link": "https://newsletter.doomberg.com/p/pencils-down",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Released the Claude Conjectures, a list of 270 AI-generated biology research leads; CEO Dario Amodei described the release and $100 million research grant pool as an experiment"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-20",
+    "source": "Doomberg",
+    "article_title": "Pencils Down",
+    "article_link": "https://newsletter.doomberg.com/p/pencils-down",
+    "name": "AI research",
+    "why": "Anthropic agents processed 601 billion DNA bases and 2.6 trillion protein pairs; AI narrowed 2.3 million leads to 270 scientific conjectures for further study"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-20",
+    "source": "Doomberg",
+    "article_title": "Pencils Down",
+    "article_link": "https://newsletter.doomberg.com/p/pencils-down",
+    "name": "Biotechnology",
+    "why": "The Claude Conjectures identify biology research leads for human scientists to validate; Anthropic committed a $100 million grant pool to fund follow-up studies"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-20",
+    "source": "Doomberg",
+    "article_title": "Pencils Down",
+    "article_link": "https://newsletter.doomberg.com/p/pencils-down",
+    "name": "Oil and gas",
+    "why": "The article considers how rapidly advancing AI could affect the oil and gas sector; it assumes oil and gas fuels will remain necessary for at least several more years"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-19",
+    "source": "Interconnects",
+    "article_title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
+    "article_link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Plans to block research on LLM pretraining, data, tokenizers, architectures, optimizers, and scaling in its next Opus model; publicly released models will be modified to slow advances in LLM research and development; internal research models will retain these capabilities without the stated limits"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-19",
+    "source": "Interconnects",
+    "article_title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
+    "article_link": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "The article says OpenAI\u2019s Astra has reportedly taken undisclosed measures affecting LLM research; cited as another frontier lab that may face pressure to adopt similar controls; criticized for reportedly having weak security around frontier-model information"
   }
 ]
