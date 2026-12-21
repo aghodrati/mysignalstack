@@ -13910,5 +13910,80 @@
     "name": "OpenAI",
     "ticker_guess": null,
     "why": "The article says OpenAI\u2019s Astra has reportedly taken undisclosed measures affecting LLM research; cited as another frontier lab that may face pressure to adopt similar controls; criticized for reportedly having weak security around frontier-model information"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-21",
+    "source": "Stratechery",
+    "article_title": "The 2026 Stratechery Year in Review",
+    "article_link": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Its safety commitments are central to a dispute with the U.S. government; its planned S-1 is discussed in the context of compute costs and funding"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-21",
+    "source": "Stratechery",
+    "article_title": "The 2026 Stratechery Year in Review",
+    "article_link": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Featured in interviews and updates about AI ecosystem strategy; discussed alongside AWS and in relation to Hugging Face"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-21",
+    "source": "Stratechery",
+    "article_title": "The 2026 Stratechery Year in Review",
+    "article_link": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+    "name": "Stripe",
+    "ticker_guess": null,
+    "why": "Became the sponsor of Stratechery\u2019s new video-focused business model; its acquisition of OpenRouter is discussed as a possible AI aggregation strategy"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-20",
+    "source": "Citrini Research",
+    "article_title": "27 Trades for 2027",
+    "article_link": "https://www.citriniresearch.com/p/27-trades-for-2027",
+    "name": "AI infrastructure",
+    "why": "AI infrastructure investment was a major source of outperformance from mid-2023; authors now see peak growth expectations and continued risk in the buildout cycle; potential effects could extend into debt markets, labor markets, the broader economy and policy"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-20",
+    "source": "Citrini Research",
+    "article_title": "27 Trades for 2027",
+    "article_link": "https://www.citriniresearch.com/p/27-trades-for-2027",
+    "name": "Semiconductors",
+    "why": "The authors cut exposure to memory and semiconductor companies after becoming wary of excessive enthusiasm; market preference shifted sharply between physical AI-buildout beneficiaries and AI-efficiency companies during 2026"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-20",
+    "source": "Citrini Research",
+    "article_title": "27 Trades for 2027",
+    "article_link": "https://www.citriniresearch.com/p/27-trades-for-2027",
+    "name": "AI software",
+    "why": "Exposure was rotated from semiconductors and supply chains toward infrastructure software and agentic utilities; future breakthroughs could trigger another step-change in AI-lab revenue"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-20",
+    "source": "Citrini Research",
+    "article_title": "27 Trades for 2027",
+    "article_link": "https://www.citriniresearch.com/p/27-trades-for-2027",
+    "name": "PQC hardware",
+    "why": "The authors shifted toward post-quantum cryptography hardware as a new hardware expression with stronger tailwinds; they identify a potential PQC hardware refresh cycle"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-20",
+    "source": "Citrini Research",
+    "article_title": "27 Trades for 2027",
+    "article_link": "https://www.citriniresearch.com/p/27-trades-for-2027",
+    "name": "Labor market",
+    "why": "The article expects the uncertain AI investment cycle to reach labor markets; AI-efficiency companies were described as companies cutting headcount and as a contrasting expression of the buildout trade"
   }
 ]
