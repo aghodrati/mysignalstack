@@ -13985,5 +13985,65 @@
     "article_link": "https://www.citriniresearch.com/p/27-trades-for-2027",
     "name": "Labor market",
     "why": "The article expects the uncertain AI investment cycle to reach labor markets; AI-efficiency companies were described as companies cutting headcount and as a contrasting expression of the buildout trade"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-21",
+    "source": "Next Platform",
+    "article_title": "As Goes The HBM Market, So Goes The AI Market",
+    "article_link": "https://www.nextplatform.com/store/2026/12/21/as-goes-the-hbm-market-so-goes-the-ai-market/5317998",
+    "name": "Samsung Electronics",
+    "ticker_guess": null,
+    "why": "Identified alongside Micron and SK Hynix as a major HBM and DRAM supplier; expected to benefit from sustained AI-driven memory demand and constrained supply"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-21",
+    "source": "The Diff",
+    "article_title": "Credit Cards are Complicated",
+    "article_link": "https://www.thediff.co/archive/credit-cards-are-complicated/",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Seeking debt financing after difficulty attracting equity investors; recent model release reportedly improved performance and price/performance, but revenue growth may lag; lenders are scrutinizing whether its financial trajectory meets elevated AI-sector expectations"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-21",
+    "source": "The Diff",
+    "article_title": "Credit Cards are Complicated",
+    "article_link": "https://www.thediff.co/archive/credit-cards-are-complicated/",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Restricting use of its models for AI research, particularly pretraining; limiting access could protect its competitive window and margins while increasing antitrust scrutiny"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-21",
+    "source": "The Diff",
+    "article_title": "Credit Cards are Complicated",
+    "article_link": "https://www.thediff.co/archive/credit-cards-are-complicated/",
+    "name": "Zipline",
+    "ticker_guess": null,
+    "why": "Partnering with Amazon on drone delivery; can measure whether faster or cheaper delivery increases purchases, while Amazon evaluates effects on Prime renewals and broader ordering"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-21",
+    "source": "The Diff",
+    "article_title": "Credit Cards are Complicated",
+    "article_link": "https://www.thediff.co/archive/credit-cards-are-complicated/",
+    "name": "Capital One",
+    "ticker_guess": null,
+    "why": "Has 21.1% of overall credit-card balances, about 30% of low-FICO balances, and 40% of new-to-credit balances; described as a major specialist in credit-card lending to less creditworthy borrowers"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-21",
+    "source": "The Diff",
+    "article_title": "Credit Cards are Complicated",
+    "article_link": "https://www.thediff.co/archive/credit-cards-are-complicated/",
+    "name": "DoorDash",
+    "ticker_guess": null,
+    "why": "Described as part of the low-income financial ecosystem because workers can cash out earnings early; its Fast Pay fee can function as a very high-cost short-term loan; used as an example of competitive delivery-platform economics"
   }
 ]
