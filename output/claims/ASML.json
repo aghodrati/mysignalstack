@@ -245,5 +245,24 @@
     "trade_worthy": false,
     "context": "The proposed Multilateral Alignment of Technology Controls on Hardware Act would impose tougher US export controls on allied manufacturers of semiconductor equipment, including the Netherlands. Because ASML supplies the high-end lithography systems needed for leading-edge chips, the bill could constrain its ability to serve Chinese customers or otherwise complicate its European operations. Dutch Prime Minister Rob Jetten opposed the measure as unnecessary, while the article warns that passage could intensify US-China trade tensions and create broader consequences for European semiconductor suppliers.",
     "source": "Doomberg"
+  },
+  {
+    "id": "e4540d9aec9ff3ab",
+    "ticker": "ASML",
+    "source_link": "https://newsletter.doomberg.com/p/splitting-aces",
+    "source_title": "Splitting Aces",
+    "event_type": "regulatory",
+    "created": "2026-12-23",
+    "claim": "ASML faces tighter restrictions on China sales of advanced lithography equipment",
+    "direction": "short",
+    "confidence": 0.98,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The MATCH Act, included in the bipartisan export-control package sent to President Trump, specifically targets ASML\u2019s cutting-edge lithography machines as part of broader restrictions on China\u2019s access to advanced AI chips. If signed, the law would increase ASML\u2019s regulatory barriers and could reduce its addressable Chinese market for advanced equipment; the article also suggests further U.S. restrictions may follow if authorities seek to preserve a perceived American technological lead.",
+    "source": "Doomberg"
   }
 ]

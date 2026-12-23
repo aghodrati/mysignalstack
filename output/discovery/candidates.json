@@ -14045,5 +14045,71 @@
     "name": "DoorDash",
     "ticker_guess": null,
     "why": "Described as part of the low-income financial ecosystem because workers can cash out earnings early; its Fast Pay fee can function as a very high-cost short-term loan; used as an example of competitive delivery-platform economics"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-22",
+    "source": "Cassandra Unchained",
+    "article_title": "The Trading Post, December 22, 2026",
+    "article_link": "https://michaeljburry.substack.com/p/the-trading-post-december-22-2026",
+    "name": "Pomerium Capital",
+    "ticker_guess": null,
+    "why": "Author is an investor in the fund; a recent investor letter describing company visits in Japan prompted the author to buy three Japanese stocks"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-22",
+    "source": "Cassandra Unchained",
+    "article_title": "The Trading Post, December 22, 2026",
+    "article_link": "https://michaeljburry.substack.com/p/the-trading-post-december-22-2026",
+    "name": "Japan equities",
+    "why": "Author is investing in Japanese stocks; favors growth at a reasonable price over abundant but calcified value opportunities"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-21",
+    "source": "Cassandra Unchained",
+    "article_title": "The Trading Post, December 21, 2026",
+    "article_link": "https://michaeljburry.substack.com/p/the-trading-post-december-21-2026",
+    "name": "CrowdStrike",
+    "ticker_guess": "CRWD",
+    "why": "Its Falcon platform was built as a unified cloud-native platform with one agent and roughly 29 security modules; the company serves about 30,000 customers and offers usage-based Falcon Flex; the article ranks the stock last among 50 software and payments stocks and criticizes its valuation and concentration risk"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-21",
+    "source": "Cassandra Unchained",
+    "article_title": "The Trading Post, December 21, 2026",
+    "article_link": "https://michaeljburry.substack.com/p/the-trading-post-december-21-2026",
+    "name": "Palo Alto Networks",
+    "ticker_guess": "PANW",
+    "why": "The article identifies Palo Alto Networks as a leading cybersecurity safe-haven stock; it contrasts the company\u2019s bolt-on platform functions with CrowdStrike\u2019s natively integrated Falcon platform"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-21",
+    "source": "Cassandra Unchained",
+    "article_title": "The Trading Post, December 21, 2026",
+    "article_link": "https://michaeljburry.substack.com/p/the-trading-post-december-21-2026",
+    "name": "cybersecurity",
+    "why": "Palo Alto Networks and CrowdStrike are presented as major safe-haven cybersecurity stocks; CrowdStrike\u2019s Falcon platform spans endpoint, identity, cloud, security operations, data, and AI security"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-21",
+    "source": "Cassandra Unchained",
+    "article_title": "The Trading Post, December 21, 2026",
+    "article_link": "https://michaeljburry.substack.com/p/the-trading-post-december-21-2026",
+    "name": "cloud security",
+    "why": "CrowdStrike\u2019s cloud-based Falcon platform uses a single agent and cloud Threat Graph to process endpoint data; customers can activate additional modules without new paperwork or integration work"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-21",
+    "source": "Cassandra Unchained",
+    "article_title": "The Trading Post, December 21, 2026",
+    "article_link": "https://michaeljburry.substack.com/p/the-trading-post-december-21-2026",
+    "name": "AI security",
+    "why": "CrowdStrike has added AI agents and an AI-native module to its cybersecurity platform; the AI module is described as the company\u2019s fastest-growing business component"
   }
 ]

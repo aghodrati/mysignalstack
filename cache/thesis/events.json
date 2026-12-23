@@ -22275,5 +22275,66 @@
       "summary": "The article examines how credit cards combine payment processing and consumer lending, with rewards for affluent customers subsidized by interest and fees from financially stressed borrowers. It compares this structure with other high-fixed-cost, price-discriminating industries such as delivery, e-commerce, advertising, search, social media, and generative AI. Separate sections discuss OpenAI\u2019s financing difficulties, Amazon\u2019s use of Zipline to evaluate drone-delivery returns, regulatory scrutiny of reverse-acquihires, AI competition and safety incentives, and emerging forms of model misalignment."
     },
     "source": "The Diff"
+  },
+  "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/": {
+    "seen_date": "2026-12-23",
+    "article_date": "2026-12-22",
+    "title": "Winter Break: December 22nd to January 4th",
+    "text": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech , Sharp China , and Dithering will all return the week of January 4. Greatest of All Talk and Asianometry will post through the holidays on a reduced schedule. The full Stratechery posting schedule is here . Merry Christmas and Happy New Year!",
+    "event": null,
+    "source": "Stratechery"
+  },
+  "https://www.thediff.co/archive/converging-on-price-discrimination/": {
+    "seen_date": "2026-12-23",
+    "article_date": "2026-12-22",
+    "title": "Converging on Price Discrimination",
+    "text": "Plus! Multiple Models; Acceleration; Balance; Fakes",
+    "event": null,
+    "source": "The Diff"
+  },
+  "https://michaeljburry.substack.com/p/the-trading-post-december-22-2026": {
+    "seen_date": "2026-12-23",
+    "article_date": "2026-12-22",
+    "title": "The Trading Post, December 22, 2026",
+    "text": "One area that I have yet to discuss is investing in Japan. Japan is a country well-known to me, and I even ran a fund exclusvely invested in Japan. The ease of travel around such a big country was both efficient and comforting, and I loved the people I met along the way. I learned that value is abundant and often somewhat calcified. Growth at a reasonable price is the place to be. So it is, I recently looked toward Japan for growth at a reasonable price. What tipped me in that direction again was a recent investor letter from Pomerium Capital. I am an investor in Pomerium Capital , the fund run by my former analyst-turned-portfolio manager Phil Clifton. You may remember Phil from the first Tragic Algebra piece. That\u2019s his chicken scratch math. In any event, in the letter, Phil described a recent trip through Japan visiting companies. Fast forward, and I now own three Japanese stocks which also happen to be owned by Phil. Consider becoming a subscriber to Cassandra Unchained for more Trading Posts like this one, Short Thoughts, Portpourri portfolio reviews, History Rhymes, Foundations posts and the best investments Chat discussions on the internet. Join now! Read more",
+    "event": null,
+    "source": "Cassandra Unchained"
+  },
+  "https://michaeljburry.substack.com/p/the-trading-post-december-21-2026": {
+    "seen_date": "2026-12-23",
+    "article_date": "2026-12-21",
+    "title": "The Trading Post, December 21, 2026",
+    "text": "With a historic rally last week, some stocks have come into focus on the short side, especially those stocks seen as safe refuge in the market, as I discussed in Big, Safe Stocks? Ranking the Stock Market\u2019s Generals . There is no greater theme for safety in the market of late than the cybersecurity stocks Palo Alto Networks (PANW) and Crowdstrike (CRWD). In Software & Payments Stocks Part II: Productivity Tools and Cybersecurity , I ranked Crowdstrike dead last, 50 of 50, with a price to IV15 ratio of 23.18. In that post, I highlighted a difference between Crowdstrike (CRWD) and Palo Alto Networks (PANW) Unlike Palo Alto Networks, CrowdStrike was built as a platform from day one. No legacy product, no acquisitions. CrowdStrike\u2019s cloud-based Falcon platform has one agent in one cloud sending endpoint aka access point data to the CrowdStrike Threat Graph in the cloud, just as it always has. The company rode KISS to trillions of daily instances and ~30,000 customers. The company does add capabilities, such as identity protection and AI agents. Like with most software companies, its AI-native module is the fastest-growing piece of the business. The Falcon platform has 29 modules across endpoint and identity protection (the legacy core), cloud security, security operations (Next-Gen SIEM, threat intelligence), data protection, and AI/agentic security. All familiar, all the same as the others, executed differently. When a Falcon customer adds a module, modules are simply activated. Integration is instantaneous and frictionless \u2013 no paperwork or new documents. This is very different from the execution scaffolding for Palo Alto\u2019s bolt-on platform functions. This is called Falcon Flex, and it is CrowdStrike\u2019s only offering. This means revenue comes from usage/consumption rather than subscriptions. Either way, I still maintain investors have fallen in love with a well-dressed solitary point of failure. I did not short then, but the stocks today are 2-3x more dear. Consider subscribing to Cassandra Unchained for Trading Post like this one as well as feature posts, Foundations posts, Trading Posts, Short Thoughts, History Rhymes, and the best Chat discussions on the internet. Join today. Read more",
+    "event": null,
+    "source": "Cassandra Unchained"
+  },
+  "https://newsletter.doomberg.com/p/splitting-aces": {
+    "seen_date": "2026-12-23",
+    "article_date": "2026-12-23",
+    "title": "Splitting Aces",
+    "text": "\u201cProphecy is what we all have to go by now.\u201d \u2013 Prince The trick to effective lateral thinking is to minimize one\u2019s emotional attachment to the correctness of a premise while brainstorming what it might mean if it were true. Pulling on seemingly absurd strings occasionally releases a prize. When an unlikely premise is consistent with recent history and predictive about the future, we treat it as an operative mental model, to be used until its predictions cease to materialize. On November 27 th , we published an early-stage mental model that reframed the Jensen Huang scandal as cover for something much bigger than its tawdry details might imply: What if one of the frontier AI labs in the US had unlocked recursive self-improvement (RSI), and American authorities were urgently pulling up the ladders on Chinese competition? After all, if RSI can be achieved using existing architectures, then denying competitors access to those tools would presumably take on significant urgency\u2014especially if the Pentagon wanted to monopolize God Mode for itself. Where\u2019s the ball? | Getty The most extreme prediction embedded in that original piece\u2014that the US military might seek to destroy TSMC\u2019s foundries in Taiwan\u2014was a bridge too far for even our more laterally oriented readers, judging by the comments and emails it elicited. We thus returned on December 12 with a less destructive test case. The newfound urgency around getting anti-China chip restrictions through Congress\u2014and in particular, the MATCH Act aimed at ASML and its cutting-edge lithography machines\u2014seemed to play into the same theory: \u201c We\u2019ll be watching this one closely, as the fate of the MATCH Act will be an early test of whether our mental model on RSI is operative. If it is, expect US lawmakers to find whatever means are required to get the anti-China legislation over the line, regardless of what Trump might be telling reporters now or even Xi over the weekend. If the bill gets punted into the next Congress, we\u2019ll know to retire the model accordingly. \u201d For a while, the act looked unlikely to pass, embedded as it was in a broad and controversial defense authorization bill that was ultimately voted down. And then, in a rare act of bipartisan cooperation and in the closing days of the current lame-duck session, the bill was included in a broader package of related restrictions that passed both chambers with lightning speed and, quite literally, no opposition whatsoever: \u201c The House on Monday sent a package of export control proposals aimed at limiting China\u2019s access to advanced artificial intelligence chips to President Donald Trump\u2019s desk, as part of a bipartisan effort that gained momentum in the wake of a scandal involving Nvidia CEO Jensen Huang. The House overwhelmingly approved the legislation by a vote of 331-0 on its last day in session for this Congress. The Senate advanced the package unanimously on Sunday in one of the chamber\u2019s last acts of the 119th Congress. The House voted on the package via a process known as \u2018suspension of the rules,\u2019 which allows for expedited consideration of normally noncontroversial legislation but requires two-thirds support rather than a simple majority. \u201d Now we\u2019re interested | CSPAN While there is a slim chance Trump will veto the legislation, we find this unlikely in light of the toxic reaction to his most recent exercise of that presidential authority. Assuming the bill becomes law as expected, what does this mean for the status of our mental model, and might the most extreme consequences we initially contemplated materialize in the weeks or months ahead? It\u2019s now far more likely than you might think. Let\u2019s double down and explore why. Our Holiday Bonus Expires at Midnight! Don\u2019t miss this opportunity get free access to two bonus presentations with the purchase of an annual subscription: Basin Kings: How the Rice Family Conquered Appalachia and Sector Deep-Dive: North American Midstream . Upgrade Today! Read more",
+    "event": {
+      "event": "The House and Senate unanimously advanced a bipartisan package of export controls restricting China\u2019s access to advanced AI chips and targeting ASML\u2019s cutting-edge lithography equipment, sending it to President Trump for expected signature.",
+      "companies": [
+        "ASML",
+        "NVDA"
+      ],
+      "other_companies_mentioned": [],
+      "event_type": "regulatory",
+      "importance": 8,
+      "time_horizon": "weeks",
+      "key_facts": [
+        "The House approved the export-control package 331-0 on its last day in session.",
+        "The Senate advanced the package unanimously in one of its final acts of the 119th Congress.",
+        "The legislation targets China\u2019s access to advanced artificial intelligence chips.",
+        "The package includes the MATCH Act, which targets ASML\u2019s advanced lithography machines.",
+        "The article says the legislation gained momentum after a scandal involving Nvidia CEO Jensen Huang.",
+        "President Trump could still veto the legislation, but the article considers that unlikely."
+      ],
+      "type": "analysis",
+      "novel": true,
+      "summary": "The article argues that the rapid, unanimous passage of a bipartisan package restricting China\u2019s access to advanced AI chips supports its speculative theory that US authorities may be responding to a major breakthrough in recursive self-improvement at a frontier AI lab. It focuses especially on the MATCH Act\u2019s potential impact on ASML and says the legislation\u2019s expected enactment could signal much broader technology restrictions in the weeks and months ahead. The article also revisits more extreme possibilities, including threats to Taiwan\u2019s semiconductor infrastructure, while acknowledging that these remain speculative."
+    },
+    "source": "Doomberg"
   }
 }

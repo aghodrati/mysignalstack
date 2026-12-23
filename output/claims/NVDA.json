@@ -9042,5 +9042,43 @@
     "trade_worthy": false,
     "context": "AMD is entering the high-end rack market with its Helios systems, while non-GPU AI accelerator server sales more than doubled year over year to $27.3 billion. The article also discusses potential customer responses to expensive HBM, including accelerators using large SRAM stacks or memory-area-network architectures. These developments could gradually reduce Nvidia's share or pricing power, although Nvidia remains dominant and the article does not indicate an immediate displacement threat.",
     "source": "Next Platform"
+  },
+  {
+    "id": "7bc11a5cb57cf5fe",
+    "ticker": "NVDA",
+    "source_link": "https://newsletter.doomberg.com/p/splitting-aces",
+    "source_title": "Splitting Aces",
+    "event_type": "regulatory",
+    "created": "2026-12-23",
+    "claim": "NVDA faces weaker China demand from expanded AI-chip export controls",
+    "direction": "short",
+    "confidence": 0.93,
+    "importance": 9,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The bipartisan package sent to President Trump restricts China\u2019s access to advanced artificial-intelligence chips, with signature considered likely. Because NVDA sells advanced AI accelerators and the restrictions are aimed at this product category, the legislation creates a direct risk of lost or constrained Chinese sales, although the article provides no estimate of affected revenue or implementation timing.",
+    "source": "Doomberg"
+  },
+  {
+    "id": "0ce94022a204cd75",
+    "ticker": "NVDA",
+    "source_link": "https://newsletter.doomberg.com/p/splitting-aces",
+    "source_title": "Splitting Aces",
+    "event_type": "regulatory",
+    "created": "2026-12-23",
+    "claim": "NVDA gains competitive protection from restrictions on Chinese AI development",
+    "direction": "long",
+    "confidence": 0.72,
+    "importance": 7,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "By limiting China\u2019s access to advanced AI chips and ASML\u2019s cutting-edge lithography equipment, the package could slow the development of Chinese AI-chip competitors and preserve the technological lead of US suppliers such as NVDA. The article frames the measures as potentially part of a broader effort to monopolize frontier AI capabilities, but does not establish the size or durability of any resulting advantage.",
+    "source": "Doomberg"
   }
 ]
