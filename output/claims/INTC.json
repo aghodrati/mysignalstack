@@ -1613,5 +1613,24 @@
     "trade_worthy": false,
     "context": "Intel demonstrated an 800 Gbps-per-fiber, 16-wavelength microring transceiver at 5.88 pJ/b and continues pitching its Rio Rancho 300 mm silicon-photonics process to external foundry customers. However, the article says Intel has no announced customers for either the foundry offering or its OCI chiplet, while competing approaches include external-laser architectures and Nvidia\u2019s TSMC-based optical engine. Intel\u2019s technical progress therefore has not yet translated into visible customer adoption or a demonstrated revenue opportunity.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "3713ecde150c0040",
+    "ticker": "INTC",
+    "source_link": "https://www.nextplatform.com/hpc/2026/12/23/lawrence-livermore-keeps-its-options-wide-open-for-el-capitan-successor/5318348",
+    "source_title": "Lawrence Livermore Keeps Its Options Wide Open For \u201cEl Capitan\u201d Successor",
+    "event_type": "capex",
+    "created": "2026-12-23",
+    "claim": "Intel gains a speculative opportunity to supply ATS-6 custom CPUs",
+    "direction": "long",
+    "confidence": 0.86,
+    "importance": 2,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "LLNL is intentionally avoiding a predetermined vendor and is considering Arm, AMD, Intel, and others for ATS-6 partitions. The article specifically identifies Intel as a possible source of a custom ModSim CPU combining integer and floating-point capability with HBM memory, but the procurement remains open, the $250 million budget appears inadequate for the desired system, and no vendor selection or order has been announced.",
+    "source": "Next Platform"
   }
 ]

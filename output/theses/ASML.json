@@ -96,5 +96,58 @@
     "final_multiplier": 0.78,
     "confidence_before": 0.87,
     "confidence_after": 0.6786
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-24",
+    "thesis": "ASML remains a high-quality long as exceptional EUV-driven demand, raised 2026 guidance, customer commitments through 2029-2030, pricing power and strong profitability outweigh material China restrictions, high-NA timing delays, execution risks and elevated valuation.",
+    "direction": "long",
+    "confidence": 0.6240000000000001,
+    "fundamental_direction": "long",
+    "fundamental_confidence": 0.78,
+    "earnings_direction": "long",
+    "earnings_confidence": 0.88,
+    "pre_critic_confidence": 0.8,
+    "critic_multiplier": 0.78,
+    "expected_return_pct": 18,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "FY2026 revenue reaches or exceeds the \u20ac44-45 billion guide, with EUV growth above 45% and sustained strength in memory and advanced logic systems.",
+      "Customer commitments translate into continued order growth and ASML expands low-NA EUV and DUV immersion capacity by roughly 30% or more in 2027.",
+      "Pricing increases on critical systems and upgrades improve revenue and margins from 2027 onward.",
+      "High-NA EUV demonstrations progress toward production adoption, eventually broadening ASML's long-term EUV demand.",
+      "ASML develops a commercially viable hybrid-bonding tool that deepens integration with advanced-logic customers.",
+      "Installed-base-management demand remains strong and supports high-margin cash generation."
+    ],
+    "invalidation": [
+      "MATCH Act implementation materially restricts China equipment sales, servicing, upgrades and refurbishment, impairing the approximately 20% China exposure and installed-base economics.",
+      "Customer fab or cleanroom delays, supplier constraints or ramp costs prevent ASML from converting strong demand into the expected 2027-2028 output growth.",
+      "Upgrade revenue weakens materially, causing gross-margin deterioration beyond the guided 2026 ramp-related pressure.",
+      "Semiconductor spending or AI infrastructure demand slows enough to undermine the raised outlook and customer commitments through 2029-2030.",
+      "TSMC and other leading customers delay high-NA adoption materially beyond current expectations, while Huawei, Tesla or Chinese suppliers demonstrate commercially viable alternative lithography approaches.",
+      "The 29.2x forward P/E contracts because earnings growth, analyst expectations or institutional support weaken."
+    ],
+    "reasoning": "The latest quarter beat EPS estimates by 9.86% with reported EPS of 11.82 versus 10.76, while the independent fundamental and earnings-call pictures both strongly support a long through robust growth, margins, cash flow, raised guidance and durable demand, though China restrictions, execution, high-NA timing and valuation justify moderated confidence and return expectations.",
+    "claims_considered": 18
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-24",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [
+      "The claims do not support customer commitments through 2029\u20132030, pricing power, strong profitability, or elevated valuation; these are material components of the stated thesis but are absent from the evidence provided.",
+      "The conclusion that positive factors outweigh the China restrictions, competitive threats, and execution risks is not established by the claims, which provide no quantitative framework for weighing them.",
+      "The thesis understates or omits explicit long-term competitive threats from Huawei\u2019s non-EUV approach and Tesla\u2019s proposed free-electron-laser EUV architecture.",
+      "The evidence for exceptional EUV-driven demand is narrower than the wording suggests: it establishes strong Q2 growth and raised 2026 guidance, not necessarily exceptional demand extending beyond the near term.",
+      "High-NA evidence is internally mixed rather than simply supportive: validation improves the long-term outlook, but TSMC\u2019s delayed adoption defers a major catalyst.",
+      "The December 23 China stockpiling support is explicitly temporary and therefore does not offset the longer-term equipment, service, and geopolitical risks identified in the same claims.",
+      "The 80% confidence level appears too high given multiple high-confidence, high-importance China risks and the absence of evidence for several stated offsets."
+    ],
+    "llm_multiplier": 0.78,
+    "llm_reasoning": "The synthesis is directionally grounded in near-term growth and long-term EUV validation but overreaches by asserting unsupported valuation, profitability, customer-commitment, pricing-power, and risk-balancing conclusions while omitting material competitive threats.",
+    "final_multiplier": 0.78,
+    "confidence_before": 0.8,
+    "confidence_after": 0.6240000000000001
   }
 ]

@@ -1453,5 +1453,23 @@
   "https://newsletter.doomberg.com/p/splitting-aces": [
     "ASML",
     "NVDA"
+  ],
+  "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war": [
+    "ASML",
+    "NVDA"
+  ],
+  "https://www.nextplatform.com/hpc/2026/12/23/lawrence-livermore-keeps-its-options-wide-open-for-el-capitan-successor/5318348": [
+    "AMD",
+    "AMZN",
+    "ARM",
+    "CBRS",
+    "GOOGL",
+    "INTC",
+    "META",
+    "MSFT",
+    "NVDA"
+  ],
+  "https://www.nextplatform.com/connect/2026/12/22/a-tale-of-three-ethernets/5318219": [
+    "NVDA"
   ]
 }

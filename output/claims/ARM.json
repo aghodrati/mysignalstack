@@ -378,5 +378,24 @@
     "trade_worthy": false,
     "context": "Garman said more than 98% of AWS\u2019s 1,000 largest customers intentionally use Graviton for at least some workloads, and AWS has deployed more Graviton chips in recent years than Intel and AMD x86 chips combined. AWS also claims Graviton offers 20%\u201330% better performance at 10%\u201320% lower pricing for applicable workloads, suggesting sustained hyperscaler and enterprise validation of ARM-based server computing. The article does not quantify the direct financial benefit to ARM or specify royalty economics.",
     "source": "Stratechery"
+  },
+  {
+    "id": "28b47ca9785590b4",
+    "ticker": "ARM",
+    "source_link": "https://www.nextplatform.com/hpc/2026/12/23/lawrence-livermore-keeps-its-options-wide-open-for-el-capitan-successor/5318348",
+    "source_title": "Lawrence Livermore Keeps Its Options Wide Open For \u201cEl Capitan\u201d Successor",
+    "event_type": "capex",
+    "created": "2026-12-23",
+    "claim": "ATS-6 creates a potential Arm CPU design opportunity",
+    "direction": "long",
+    "confidence": 0.86,
+    "importance": 3,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "LLNL is deliberately avoiding a predetermined vendor or architecture and may evaluate Arm, AMD, Intel, and others for the ModSim partition. The stated requirement for custom CPUs combining integer and floating-point capability with HBM could fit an Arm-based design, but ATS-6 is still in bidding, the $250 million plan of record is likely inadequate for the desired performance, and no award or architecture decision has been made. Any revenue opportunity for Arm therefore remains speculative and would likely materialize only over the multi-year procurement and deployment cycle.",
+    "source": "Next Platform"
   }
 ]

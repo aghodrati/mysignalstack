@@ -14111,5 +14111,150 @@
     "article_link": "https://michaeljburry.substack.com/p/the-trading-post-december-21-2026",
     "name": "AI security",
     "why": "CrowdStrike has added AI agents and an AI-native module to its cybersecurity platform; the AI module is described as the company\u2019s fastest-growing business component"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-23",
+    "source": "SemiAnalysis",
+    "article_title": "Congress Is Sleepwalking Into War With China",
+    "article_link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+    "name": "Shanghai Aishengna",
+    "ticker_guess": null,
+    "why": "Developing domestic immersion DUV lithography scanners for China; reportedly produced 5 tools in 2026 with internal targets of up to 20 in 2027; expected to service Chinese fabs and compete with ASML after foreign servicing restrictions"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-23",
+    "source": "SemiAnalysis",
+    "article_title": "Congress Is Sleepwalking Into War With China",
+    "article_link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+    "name": "CXMT",
+    "ticker_guess": null,
+    "why": "Identified as operating all six of China\u2019s most advanced 2100i DUV tools; was reportedly asked by China\u2019s NDRC to report its DUV tool and component inventories; could be materially affected by restrictions on tool servicing"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-23",
+    "source": "SemiAnalysis",
+    "article_title": "Congress Is Sleepwalking Into War With China",
+    "article_link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+    "name": "YMTC",
+    "ticker_guess": null,
+    "why": "Identified as a major Chinese NAND producer with ASML DUV equipment; reportedly targeted for Shanghai Aishengna\u2019s first domestic DUV tool; was reportedly asked by China\u2019s NDRC to report equipment and component stocks"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-23",
+    "source": "SemiAnalysis",
+    "article_title": "Congress Is Sleepwalking Into War With China",
+    "article_link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+    "name": "Huawei",
+    "ticker_guess": null,
+    "why": "China\u2019s Ascend accelerator shipments are materially behind Nvidia in FLOPs and token throughput despite significant system-power shipments; Huawei is linked in the article to Chinese domestic semiconductor and accelerator efforts; its models and hardware could benefit from or be constrained by tighter US export controls"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-23",
+    "source": "SemiAnalysis",
+    "article_title": "Congress Is Sleepwalking Into War With China",
+    "article_link": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
+    "name": "Anthropic",
+    "ticker_guess": null,
+    "why": "Published three reports identifying more than 36,000 potentially fraudulent accounts and over 200 million exchanges linked to model-distillation activity; its reports named seven Chinese AI labs and may inform enforcement under the BLADE Act"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-22",
+    "source": "Next Platform",
+    "article_title": "A Tale Of Three Ethernets",
+    "article_link": "https://www.nextplatform.com/connect/2026/12/22/a-tale-of-three-ethernets/5318219",
+    "name": "Cisco Systems",
+    "ticker_guess": "CSCO",
+    "why": "Ethernet switch sales reached $6.16 billion in Q3 2026, up 40.6% year over year, giving Cisco a 27.7% overall market share; datacenter Ethernet sales were $2.69 billion, up 76.2% year over year"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-22",
+    "source": "Next Platform",
+    "article_title": "A Tale Of Three Ethernets",
+    "article_link": "https://www.nextplatform.com/connect/2026/12/22/a-tale-of-three-ethernets/5318219",
+    "name": "Arista Networks",
+    "ticker_guess": "ANET",
+    "why": "Overall Ethernet switch sales reached $3.096 billion, up 65.2% year over year; datacenter Ethernet sales were $2.83 billion, up 66.2% year over year and 22.7% sequentially"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-22",
+    "source": "Next Platform",
+    "article_title": "A Tale Of Three Ethernets",
+    "article_link": "https://www.nextplatform.com/connect/2026/12/22/a-tale-of-three-ethernets/5318219",
+    "name": "Huawei Technologies",
+    "ticker_guess": null,
+    "why": "Overall Ethernet switch sales rose 28.6% to $1.56 billion in Q3 2026, while router sales increased 36.1% to $1.1 billion; Huawei held 7% of the global Ethernet switch market and 24.9% of the router market"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-22",
+    "source": "Next Platform",
+    "article_title": "A Tale Of Three Ethernets",
+    "article_link": "https://www.nextplatform.com/connect/2026/12/22/a-tale-of-three-ethernets/5318219",
+    "name": "Hewlett Packard Enterprise",
+    "ticker_guess": "HPE",
+    "why": "HPE, including Juniper Networks, recorded $1.2 billion in overall Ethernet switch sales, up 17.7% year over year; datacenter Ethernet sales were $361 million, up 21.3% year over year"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-22",
+    "source": "Next Platform",
+    "article_title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
+    "article_link": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
+    "name": "Sandisk",
+    "ticker_guess": null,
+    "why": "Promotes memory-centric AI design; highlights NAND flash role; article supplied by Sandisk"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-22",
+    "source": "Next Platform",
+    "article_title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
+    "article_link": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
+    "name": "AI inference",
+    "why": "Inference workloads now dominate AI; they drive data movement needs; performance depends on data availability"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-22",
+    "source": "Next Platform",
+    "article_title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
+    "article_link": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
+    "name": "Memory-centric architecture",
+    "why": "Design shift from GPU-first to memory-first; memory hierarchy critical; impacts performance"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-22",
+    "source": "Next Platform",
+    "article_title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
+    "article_link": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
+    "name": "High-bandwidth memory",
+    "why": "HBM used in GPUs; has capacity, power, cost limits; struggles with inference demands"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-22",
+    "source": "Next Platform",
+    "article_title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
+    "article_link": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
+    "name": "NAND flash memory",
+    "why": "Low-latency flash considered as HBM extension; part of multi-tiered memory strategy"
+  },
+  {
+    "type": "theme",
+    "date": "2026-12-22",
+    "source": "Next Platform",
+    "article_title": "Memory-Centric Design Helps AI Datacenters Work Smarter, Not Harder",
+    "article_link": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
+    "name": "Storage hierarchy",
+    "why": "Hot/warm/cold data tiers enable efficient data access; reduce GPU idle time"
   }
 ]
