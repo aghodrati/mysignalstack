@@ -14256,5 +14256,45 @@
     "article_link": "https://www.nextplatform.com/store/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317257",
     "name": "Storage hierarchy",
     "why": "Hot/warm/cold data tiers enable efficient data access; reduce GPU idle time"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-25",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #225",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+    "name": "Neuralink",
+    "ticker_guess": null,
+    "why": "Announced that its Blindsight visual prosthesis is ready for its first human implant; device has FDA Breakthrough Device Designation and has reportedly operated successfully in monkeys for five years"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-25",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #225",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+    "name": "Merck",
+    "ticker_guess": "MRK",
+    "why": "Its individualized mRNA cancer vaccine with Moderna received FDA acceptance and Priority Review; FDA decision for resected stage IIB\u2013IV melanoma is targeted for June 28, 2027"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-25",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #225",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+    "name": "Moderna",
+    "ticker_guess": "MRNA",
+    "why": "Its personalized mRNA cancer vaccine with Merck received FDA acceptance and Priority Review; Phase 3 melanoma data reportedly showed a 42% reduction in recurrence or death versus Keytruda alone"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-25",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #225",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+    "name": "Compass Pathways",
+    "ticker_guess": "CMPS",
+    "why": "FDA accepted its COMP360 synthetic psilocybin application for treatment-resistant depression; product received Priority Review and may receive an expedited decision without an advisory committee meeting"
   }
 ]

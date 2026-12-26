@@ -1646,5 +1646,72 @@
     "direction": "bullish",
     "confidence": "medium",
     "trade_worthy": true
+  },
+  {
+    "period": "week",
+    "date": "2026-12-26",
+    "value": 80.93000030517578,
+    "delta": -0.7115713603899954,
+    "history": [
+      [
+        "2026-12-18",
+        81.25
+      ],
+      [
+        "2026-12-21",
+        81.94000244140625
+      ],
+      [
+        "2026-12-22",
+        84.33999633789062
+      ],
+      [
+        "2026-12-23",
+        81.29000091552734
+      ],
+      [
+        "2026-12-24",
+        80.93000030517578
+      ]
+    ],
+    "narrative": "No clear single catalyst explains the modest weekly decline: the 2027 outlook arguing that a large surplus may not arrive was supportive, while the report that U.S. diesel fell below $5 for the first time since July points to softer refined-product demand. Iran-related headlines add geopolitical uncertainty but do not establish a clear near-term supply disruption, so the move likely reflects broad positioning and drift.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "2027 Oil Market Outlook: Why The Big Surplus May Not Arrive",
+        "domain": "SeekingAlpha",
+        "date": "20261225"
+      },
+      {
+        "title": "Trump's Iran Decision Reveals Trouble for Energy Stocks",
+        "domain": "Yahoo",
+        "date": "20261224"
+      },
+      {
+        "title": "Sector Update: Energy Stocks Mostly Lower Pre-Bell Thursday",
+        "domain": "Yahoo",
+        "date": "20261224"
+      },
+      {
+        "title": "Energy Stocks Still Look Cheap Heading Into 2027",
+        "domain": "SeekingAlpha",
+        "date": "20261224"
+      },
+      {
+        "title": "'US Diesel Falls Below $5 a Gallon for First Time Since July' - Bloomberg",
+        "domain": "Benzinga",
+        "date": "20261224"
+      },
+      {
+        "title": "Sen. Adam Schiff Blasts Trump Over Iran War, Says Tensions Never End Despite Repeated Victory Claims \u2014 Analyst Warns Situation Could Get \u2018Out of Control\u2019",
+        "domain": "Benzinga",
+        "date": "20261224"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W52",
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

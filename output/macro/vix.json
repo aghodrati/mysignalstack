@@ -1871,5 +1871,69 @@
     ],
     "fetch_succeeded": true,
     "week": "2026-W51"
+  },
+  {
+    "period": "week",
+    "date": "2026-12-26",
+    "value": 14.819999694824219,
+    "delta": -5.559999465942383,
+    "history": [
+      [
+        "2026-12-18",
+        17.389999389648438
+      ],
+      [
+        "2026-12-21",
+        17.0
+      ],
+      [
+        "2026-12-22",
+        17.350000381469727
+      ],
+      [
+        "2026-12-23",
+        15.680000305175781
+      ],
+      [
+        "2026-12-24",
+        14.819999694824219
+      ]
+    ],
+    "narrative": "There is no clear single catalyst for the sharp decline in VIX; the headlines instead point to a mildly risk-off equity week, with rising bond yields and IT/telecom weakness pushing the Nifty below 25,400. The volatility compression therefore most plausibly reflects holiday-thinned trading and reduced near-term hedging demand rather than a decisive change in fundamentals.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Technical View: Break below weekly low may put Nifty's 25,000 at risk next week despite VIX hitting 3-month low; 63,900 key for Bank Nifty upside",
+        "domain": "Moneycontrol",
+        "date": "20261224"
+      },
+      {
+        "title": "Mid Day Bell: Nifty Slips 0.82% as IT, Telecom Drag; Metal Holds Firm",
+        "domain": "scanx.trade",
+        "date": "20261224"
+      },
+      {
+        "title": "Sensex tanks 600 points, Nifty cracks below 25,400. Will Santa skip D",
+        "domain": "The Economic Times",
+        "date": "20261222"
+      },
+      {
+        "title": "Sensex drops 500 points, Nifty below 25,450 amid rising bond yields. No \u2018Secret Santa\u2019 gift this time?",
+        "domain": "The Economic Times",
+        "date": "20261222"
+      },
+      {
+        "title": "Dalal Street Week Ahead: US GDP, PCE prices, oil prices among 10 key factors to watch",
+        "domain": "Moneycontrol",
+        "date": "20261220"
+      },
+      {
+        "title": "This Week's Stock Market Rally May Not Last For Very Long",
+        "domain": "Seeking Alpha",
+        "date": "20261220"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W52"
   }
 ]

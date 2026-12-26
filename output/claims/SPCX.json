@@ -967,5 +967,43 @@
     "trade_worthy": false,
     "context": "SpaceX\u2019s reported HJT choice is better suited than standard ground-oriented TOPCon to lightweight, flexible satellite arrays because it can use thin wafers and avoids the cost burden of III-V cells. The article\u2019s modeling nevertheless indicates severe degradation for unprotected silicon in orbit, especially for n-type cells, while SpaceX\u2019s dopant choice, coatings and qualification results are undisclosed. Any advantage therefore depends on successfully developing a radiation-tolerant, lightweight cell rather than merely installing the HJT line.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "1908f812a12520e1",
+    "ticker": "SPCX",
+    "source_link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+    "source_title": "Weekly Dose of Optimism #225",
+    "event_type": "other",
+    "created": "2026-12-25",
+    "claim": "SPCX gains a launch-cost and utilization advantage from full Starship reusability",
+    "direction": "long",
+    "confidence": 0.88,
+    "importance": 9,
+    "expected_return_pct": 8.0,
+    "expected_horizon_days": 365,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": true,
+    "context": "Starship Flight 16 reportedly recovered both the Super Heavy booster and upper stage, with both vehicles in good condition and expected to fly again. Reusing both stages could reduce launch costs, improve vehicle utilization, and support stronger long-term operating economics for SpaceX, although the milestone still requires repeatable execution.",
+    "source": "Not Boring"
+  },
+  {
+    "id": "c3559b7ea6dff44b",
+    "ticker": "SPCX",
+    "source_link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+    "source_title": "Weekly Dose of Optimism #225",
+    "event_type": "other",
+    "created": "2026-12-25",
+    "claim": "SPCX\u2019s Starship roadmap gains credibility for higher launch cadence and new missions",
+    "direction": "long",
+    "confidence": 0.8,
+    "importance": 8,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "The reported recovery de-risks planned next steps including Florida launches from Kennedy Space Center, in-space propellant transfer, and the Artemis III Moon Mission. Successful execution could expand SpaceX\u2019s launch capacity and mission opportunities, but these initiatives remain future plans rather than realized revenue or contracted demand in the article.",
+    "source": "Not Boring"
   }
 ]

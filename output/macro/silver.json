@@ -1602,5 +1602,62 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2026-12-26",
+    "value": 42.42399978637695,
+    "delta": -2.072847142129308,
+    "history": [
+      [
+        "2026-12-18",
+        42.74599838256836
+      ],
+      [
+        "2026-12-21",
+        41.92499923706055
+      ],
+      [
+        "2026-12-22",
+        40.97700119018555
+      ],
+      [
+        "2026-12-23",
+        41.46099853515625
+      ],
+      [
+        "2026-12-24",
+        42.42399978637695
+      ]
+    ],
+    "narrative": "No clear single catalyst emerges from these headlines; the week's decline appears most consistent with technical and sentiment-driven selling. Seeking Alpha's \"The Technicals: Support Broke, Has Gold Found A Floor Yet?\" points to weakening precious-metals momentum, while the Yahoo coverage emphasizing silver's sharp losses reinforces a cautious tone, but neither provides a specific forward-looking driver.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "The Technicals: Support Broke, Has Gold Found A Floor Yet?",
+        "domain": "SeekingAlpha",
+        "date": "20261225"
+      },
+      {
+        "title": "Bought Silver at January\u2019s Peak? The SLV ETF Is Down 65% Since",
+        "domain": "Yahoo",
+        "date": "20261223"
+      },
+      {
+        "title": "Silver Prices Today: What Investors Need to Know About Silver\u2019s Latest Move",
+        "domain": "Yahoo",
+        "date": "20261223"
+      },
+      {
+        "title": "When Will We Favor Gold Again?",
+        "domain": "SeekingAlpha",
+        "date": "20261222"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W52",
+    "direction": "bearish",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

@@ -132,5 +132,49 @@
     "final_multiplier": 1.0,
     "confidence_before": 0.72,
     "confidence_after": 0.72
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-26",
+    "thesis": "SPCX has exceptional strategic and operating momentum in launch, connectivity, and AI infrastructure, but its extreme valuation and unprecedented capital-intensive expansion make the risk-reward unfavorable until compute economics, funding, and execution are demonstrated.",
+    "direction": "short",
+    "confidence": 0.64,
+    "fundamental_direction": "short",
+    "fundamental_confidence": 0.72,
+    "earnings_direction": "long",
+    "earnings_confidence": 0.68,
+    "pre_critic_confidence": 0.64,
+    "critic_multiplier": 1.0,
+    "expected_return_pct": -22,
+    "expected_horizon_days": 365,
+    "catalysts": [
+      "Failure to deliver the targeted 13 GW of 2027 compute capacity because of power, cooling, permitting, financing, or construction bottlenecks",
+      "Weakening AI demand or spot compute pricing that leaves new infrastructure underutilized or produces inadequate returns",
+      "Starship heat-shield, turnaround, or cadence problems delaying reusable-launch economics and Starlink expansion",
+      "Terafab and solar-manufacturing delays, cost overruns, or qualification failures",
+      "Further evidence that the $500 billion-$1 trillion 2027 ARR ambition is not supported by contracted demand or sustainable margins"
+    ],
+    "invalidation": [
+      "Sustained revenue and EBITDA acceleration with operating margins improving materially from the current reported loss profile",
+      "Successful execution of the 13 GW-or-better 2027 compute plan with strong utilization, customer renewals, and rapid capital payback",
+      "Large binding AI-cloud contracts and evidence that compute pricing and demand support the projected infrastructure returns",
+      "Repeatable Starship reuse and materially higher launch cadence that unlock durable cost reductions and substantial new revenue",
+      "Successful Terafab and solar-cell commercialization that lowers satellite and AI-infrastructure costs without consuming excessive capital",
+      "A valuation reset supported by durable free cash flow, reduced financing risk, and earnings growth sufficient to justify the current multiples"
+    ],
+    "reasoning": "The latest call, strong 161% revenue growth, confident 2027 compute guidance, Starship milestones, and quarterly EPS of $0.35 versus a $0.16 estimate support a bullish operating picture, but the independent fundamental assessment remains bearish because of a -41.6% operating margin and roughly 125x forward earnings/38x EV-to-revenue valuation, while the call's $35 billion-$40 billion near-term capex and speculative ARR targets leave execution, funding, demand, and credibility risks dominant.",
+    "claims_considered": 53
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-26",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [],
+    "llm_multiplier": null,
+    "llm_reasoning": null,
+    "final_multiplier": 1.0,
+    "confidence_before": 0.64,
+    "confidence_after": 0.64
   }
 ]
