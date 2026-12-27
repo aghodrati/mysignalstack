@@ -14296,5 +14296,15 @@
     "name": "Compass Pathways",
     "ticker_guess": "CMPS",
     "why": "FDA accepted its COMP360 synthetic psilocybin application for treatment-resistant depression; product received Priority Review and may receive an expedited decision without an advisory committee meeting"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-25",
+    "source": "Cassandra Unchained",
+    "article_title": "Short Thoughts: Netflix, and about Broadcom",
+    "article_link": "https://michaeljburry.substack.com/p/short-thoughts-netflix-and-about",
+    "name": "Netflix",
+    "ticker_guess": "NFLX",
+    "why": "Had more than 325 million paid memberships at the end of 2025; management said it had reached about 40% penetration of its addressable market; growth in mature markets is expected to skew toward average revenue per membership and advertising"
   }
 ]

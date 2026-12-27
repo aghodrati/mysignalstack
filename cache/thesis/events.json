@@ -22563,5 +22563,54 @@
       "summary": "The article presents a collection of optimistic technology, medical, and regulatory developments. It highlights SpaceX's reported first full recovery of an orbital launch system, Neuralink's preparation for a first human Blindsight implant, FDA efforts to streamline clinical trials, and regulatory progress for personalized cancer vaccines and synthetic psilocybin. It also briefly features portfolio companies developing supersonic aircraft and automated construction systems."
     },
     "source": "Not Boring"
+  },
+  "https://michaeljburry.substack.com/p/short-thoughts-netflix-and-about": {
+    "seen_date": "2026-12-27",
+    "article_date": "2026-12-25",
+    "title": "Short Thoughts: Netflix, and about Broadcom",
+    "text": "Netflix is a fairly simple business to understand. It sells one product - a subscription to watch films, series, live events and even games. It has different subscription price tiers, and the lowest tier allows advertising in some countries. It had more than 325 million paid memberships at the end of 2025 before deciding to withhold that quarterly number from investors. Ted Sarandos, co-CEO of Netflix, said on December 7th it was now about 40% penetrated into its addressable market. Co-CEO Greg Peters said on the 3rd quarter conference call October 20th, \u201c We\u2019re more deeply penetrated, so our revenue growth drivers in those markets [US, UK, Australia] are going to skew towards ARM [Average Revenue per Membership] and advertising growth .\u201d Regardless of negotiations for sports or efforts at new content, these are signs the business is maturing and will rely on price increases and advertising opportunities to grow rather than significant new subscriber additions. We all see it - generally we face a screen with choices of streaming services, and Netflix is but one option. Everyone else is now streaming too. The competition fully arrived some time ago, and the stock price shows this. Over the last 5-6 years it has had a big drop, a big rally, and another big drop, all to end up at 2021\u2019s level. I went through a decade of filings and a good number of earnings transcripts, and three facts jumped out at me. One is the rise in operating margin. Consider becoming a free or paid subscriber to Cassandra Unchained, where you will find Short Thoughts like this one as well as feature articles, Trading Posts, Portpourri portfolio reviews, Foundations articles, History Rhymes pieces and the best Chat discussiosn on the web! Join now! Read more",
+    "event": {
+      "event": "Netflix is portrayed as a maturing streaming business whose future growth will depend increasingly on price increases, average revenue per membership, and advertising rather than substantial subscriber additions.",
+      "companies": [],
+      "other_companies_mentioned": [
+        {
+          "name": "Netflix",
+          "ticker": "NFLX",
+          "why": "Had more than 325 million paid memberships at the end of 2025; management said it had reached about 40% penetration of its addressable market; growth in mature markets is expected to skew toward average revenue per membership and advertising"
+        }
+      ],
+      "event_type": "competitive",
+      "importance": 4,
+      "time_horizon": "quarters",
+      "key_facts": [
+        "Netflix had more than 325 million paid memberships at the end of 2025 before deciding to stop reporting that quarterly number to investors.",
+        "Co-CEO Ted Sarandos said on December 7 that Netflix was about 40% penetrated into its addressable market.",
+        "Co-CEO Greg Peters said growth in the United States, United Kingdom, and Australia would increasingly come from average revenue per membership and advertising.",
+        "The article argues that Netflix's business is maturing and will rely more on price increases and advertising than on significant new subscriber additions.",
+        "The article says streaming competition has fully arrived and Netflix is now one of several streaming-service options.",
+        "Netflix's operating margin has risen over the past decade.",
+        "The author says Netflix's stock has experienced a major drop, rally, and subsequent drop over the past five to six years, ending around its 2021 level."
+      ],
+      "type": "analysis",
+      "novel": false,
+      "summary": "The article describes Netflix as a relatively simple subscription business that has entered a more mature phase after reaching substantial market penetration and facing broad streaming competition. It argues that future growth will depend increasingly on pricing, average revenue per membership, and advertising rather than rapid subscriber expansion, while noting the company's improved operating margin and volatile stock performance. Although the title mentions Broadcom, the provided text contains no substantive discussion of Broadcom."
+    },
+    "source": "Cassandra Unchained"
+  },
+  "https://michaeljburry.substack.com/p/portpourri-december-23-2026": {
+    "seen_date": "2026-12-27",
+    "article_date": "2026-12-23",
+    "title": "Portpourri, December 23, 2026",
+    "text": "Rather than telling you what I think will happen in 2027, I\u2019ll just tell you how I am positioned for 2027. Portpourri, a play on Potpourri, the classifieds paper I delivered as a child, is the portfolio review feature on CU. Here I post what I own, and what I am short, and whether by options or common stock in both cases. This is not meant to feature in-depth analysis, nor is it meant to be overly long. Short and to the point. First there are two new positions today. One is surprising. Consider becoming a free or paid subscriber to Cassandra Unchained where you can read Portpourri articles like this one as well as features, Foundations pieces, History Rhymes, Short Thoughts, Trading Posts, AMAs, and the best Chat discussions on the internet. Join now! Read more",
+    "event": null,
+    "source": "Cassandra Unchained"
+  },
+  "https://newsletter.doomberg.com/p/egress-flywheel": {
+    "seen_date": "2026-12-27",
+    "article_date": "2026-12-27",
+    "title": "Egress Flywheel",
+    "text": "Hello, Doomberg Pro members! For our last Pro Tier presentation of the year, we tackle one of the most pernicious narratives plaguing the North American energy scene. Across all manner of outlets, from the Financial Times to social media to the advocacy of myriad money managers, one oft-repeated message has led investors astray time and time again: The P\u2026 Read more",
+    "event": null,
+    "source": "Doomberg"
   }
 }
