@@ -44,5 +44,52 @@
     "final_multiplier": 0.666,
     "confidence_before": 0.72,
     "confidence_after": 0.47952
+  },
+  {
+    "event": "aggregated",
+    "date": "2026-12-29",
+    "thesis": "XOM has a moderately bullish outlook as accelerating Guyana production and a constructive earnings-call backdrop outweigh valuation and geopolitical risks, though the upside is likely measured rather than outsized.",
+    "direction": "long",
+    "confidence": 0.574,
+    "fundamental_direction": "neutral",
+    "fundamental_confidence": 0.7,
+    "earnings_direction": "long",
+    "earnings_confidence": 0.86,
+    "pre_critic_confidence": 0.7,
+    "critic_multiplier": 0.82,
+    "expected_return_pct": 6.0,
+    "expected_horizon_days": 180,
+    "catalysts": [
+      "Errea Wittu reaches its expected 250,000 barrels-per-day initial capacity in the first quarter of 2027, lifting Guyana production and cash flow.",
+      "Continued Guyana and Permian production growth, including further benefits from Uaru and the broader Stabroek resource position.",
+      "Execution of the planned $20 billion 2027 buyback and 4% dividend increase alongside continued structural cost reductions.",
+      "Further confirmation that Golden Pass, LNG and other advantaged projects progress on schedule."
+    ],
+    "invalidation": [
+      "Roraima's Venezuela-related territorial dispute causes material legal, diplomatic or operational delays or losses.",
+      "Errea Wittu or other Guyana projects experience significant startup delays, cost overruns or weaker-than-expected production and cash flow.",
+      "A sustained decline in oil prices or refining margins forces ExxonMobil to support distributions with additional balance-sheet leverage.",
+      "Higher EV-to-revenue and PEG multiples, negative analyst revisions, institutional outflows and limited consensus fair-value upside lead to meaningful valuation compression.",
+      "Execution or geopolitical problems delay Golden Pass, Rovuma LNG or other major growth projects."
+    ],
+    "reasoning": "The 4.91% quarterly EPS beat and strongly constructive earnings call support a long position reinforced by high-confidence Guyana growth claims, but neutral fundamentals, limited valuation upside, weaker flows and acknowledged commodity, geopolitical and distribution risks constrain confidence and expected returns.",
+    "claims_considered": 4
+  },
+  {
+    "event": "critic",
+    "date": "2026-12-29",
+    "deterministic_flags": [],
+    "deterministic_multiplier": 1.0,
+    "llm_concerns": [
+      "The thesis invokes a constructive earnings-call backdrop, but none of the supplied claims address an earnings call.",
+      "It asserts that Guyana growth outweighs valuation risks, yet no supplied claim establishes any valuation risk or provides evidence for that relative weighting.",
+      "\u201cAccelerating\u201d Guyana production is somewhat stronger than the claims, which support material near-term Uaru growth and long-term resource upside but do not explicitly establish acceleration.",
+      "The claims support Guyana upside and Roraima geopolitical/legal risk, but do not directly substantiate the further conclusion that upside will be measured rather than outsized."
+    ],
+    "llm_multiplier": 0.82,
+    "llm_reasoning": "The bullish direction is broadly supported by three Guyana claims versus one risk claim, but the synthesis overreaches by adding an unsubstantiated earnings backdrop, valuation framing, relative-risk conclusion, and characterization of upside magnitude.",
+    "final_multiplier": 0.82,
+    "confidence_before": 0.7,
+    "confidence_after": 0.574
   }
 ]

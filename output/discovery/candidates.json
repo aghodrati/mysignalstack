@@ -14306,5 +14306,15 @@
     "name": "Netflix",
     "ticker_guess": "NFLX",
     "why": "Had more than 325 million paid memberships at the end of 2025; management said it had reached about 40% penetration of its addressable market; growth in mature markets is expected to skew toward average revenue per membership and advertising"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-29",
+    "source": "Doomberg",
+    "article_title": "Piece En Prise",
+    "article_link": "https://newsletter.doomberg.com/p/piece-en-prise",
+    "name": "Occidental Petroleum",
+    "ticker_guess": "OXY",
+    "why": "Holds the remaining 20% of the Roraima Block joint venture; partnered with ExxonMobil on the acquisition and development of the offshore area"
   }
 ]

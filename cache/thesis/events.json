@@ -22612,5 +22612,39 @@
     "text": "Hello, Doomberg Pro members! For our last Pro Tier presentation of the year, we tackle one of the most pernicious narratives plaguing the North American energy scene. Across all manner of outlets, from the Financial Times to social media to the advocacy of myriad money managers, one oft-repeated message has led investors astray time and time again: The P\u2026 Read more",
     "event": null,
     "source": "Doomberg"
+  },
+  "https://newsletter.doomberg.com/p/piece-en-prise": {
+    "seen_date": "2026-12-29",
+    "article_date": "2026-12-29",
+    "title": "Piece En Prise",
+    "text": "\u201cChess is not for timid souls.\u201d \u2013 Wilhelm Steinitz On October 10, 2013, the Venezuelan navy of newly elected President Nicol\u00e1s Maduro seized the Teknik Perdana , a Malaysian-owned survey vessel that had been contracted by US-based oil and gas independent Anadarko Petroleum. The ship was studying the seafloor of the Roraima Block, which the company had licensed from Guyana on remarkably favorable terms. Its 36 crew members\u2014including five US citizens\u2014were taken into custody, elevating the situation to something of a diplomatic crisis. Within a week, the crew was released and tensions defused, but the impact of those events on the energy sector was far-reaching. Because of the century-old dispute over the Essequibo region, Venezuela claims rights over much of Guyana\u2019s offshore waters and had long warned that it would enforce its stance to the west of a 70-degree azimuth line originating at Punta Playa. The disputed area encompasses most of the Roraima Block and the northwestern edges of the Stabroek Block, which had been licensed to ExxonMobil under similarly generous terms in the late 1990s. The Teknik Perdana incident proved Caracas wasn\u2019t bluffing, and Exxon was sure to remain east of that all-important demarcation when it embarked on its own drilling campaign. Exxon hit generational pay dirt with its Liza-1 well in 2015 and, well, we all know what happened next : \u201c ExxonMobil Guyana today announced startup of production at Uaru, the fifth development in Guyana\u2019s offshore Stabroek block, raising Guyana\u2019s installed production capacity to 1.1 million barrels per day. The Errea Wittu floating production storage and offloading (FPSO) vessel joins the Destiny, Unity, Prosperity, and ONE GUYANA FPSOs\u2026 The Errea Wittu FPSO, meaning \u2018abundance\u2019 in the Warrau language, is expected to achieve its initial production capacity of 250,000 barrels per day in the first quarter of 2027. The FPSO has a storage capacity of two million barrels. Designed to deliver strong performance in safety, cost efficiency and emissions reduction, the Uaru project continues to advance operational excellence in Guyana. \u201d Anadarko was subsequently swallowed up by Occidental Petroleum and Maduro by the US military, which made this somewhat underreported development from a few weeks ago exceptionally interesting: \u201c ExxonMobil Holdings Corp. has gained control of an offshore area twice the size of Yellowstone National Park bordering Venezuelan waters and Guyana\u2019s Stabroek Block, home to the largest oil discovery in a generation. The company based in Spring, Texas, will operate the Roraima Block and hold an 80% stake through a joint venture with Occidental Petroleum Corp., Guyana Natural Resources Minister Vickram Bharrat said at a news conference on Tuesday. \u201d Exxon\u2019s move is certainly interesting on a standalone basis; however, the acquisition arrives alongside a trio of related developments\u2014commercial, geopolitical, and legal\u2014that could well evolve into something much larger. Let\u2019s connect a few dots. Read more",
+    "event": {
+      "event": "ExxonMobil gained control and operatorship of Guyana\u2019s offshore Roraima Block, taking an 80% stake through a joint venture with Occidental Petroleum.",
+      "companies": [
+        "XOM"
+      ],
+      "other_companies_mentioned": [
+        {
+          "name": "Occidental Petroleum",
+          "ticker": "OXY",
+          "why": "Holds the remaining 20% of the Roraima Block joint venture; partnered with ExxonMobil on the acquisition and development of the offshore area"
+        }
+      ],
+      "event_type": "m_and_a",
+      "importance": 8,
+      "time_horizon": "months",
+      "key_facts": [
+        "ExxonMobil Holdings gained control of the Roraima Block, an offshore area bordering Venezuelan waters and Guyana\u2019s Stabroek Block.",
+        "ExxonMobil will operate the Roraima Block and hold an 80% stake through a joint venture with Occidental Petroleum.",
+        "The Roraima Block is approximately twice the size of Yellowstone National Park and had previously been licensed to Anadarko Petroleum.",
+        "The block lies within a historically disputed offshore area claimed by Venezuela, creating potential geopolitical and legal complications.",
+        "ExxonMobil\u2019s Stabroek Block operations in Guyana have reached 1.1 million barrels per day of installed production capacity after the startup of the Uaru development.",
+        "The Uaru project\u2019s Errea Wittu FPSO is expected to reach an initial production capacity of 250,000 barrels per day in the first quarter of 2027."
+      ],
+      "type": "analysis",
+      "novel": true,
+      "summary": "The article examines ExxonMobil\u2019s acquisition and operatorship of Guyana\u2019s Roraima offshore block, where it will own 80% alongside Occidental Petroleum. It argues that the move could be significant because the block borders Venezuela and Exxon\u2019s highly productive Stabroek Block, reviving longstanding geopolitical, commercial, and legal issues surrounding the disputed waters. The article also highlights Exxon\u2019s expanding Guyana production, including the newly started Uaru development."
+    },
+    "source": "Doomberg"
   }
 }
