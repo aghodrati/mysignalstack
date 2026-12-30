@@ -14316,5 +14316,25 @@
     "name": "Occidental Petroleum",
     "ticker_guess": "OXY",
     "why": "Holds the remaining 20% of the Roraima Block joint venture; partnered with ExxonMobil on the acquisition and development of the offshore area"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-29",
+    "source": "Interconnects",
+    "article_title": "2026 Interconnects year in review",
+    "article_link": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "name": "Ai2",
+    "ticker_guess": null,
+    "why": "The author left Ai2 after working on Olmo models; his departure and transition took nearly seven months before launching Trillium Labs"
+  },
+  {
+    "type": "company",
+    "date": "2026-12-29",
+    "source": "Interconnects",
+    "article_title": "2026 Interconnects year in review",
+    "article_link": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+    "name": "Trillium Labs",
+    "ticker_guess": null,
+    "why": "The author launched Trillium Labs in October 2026 as his new AI-focused endeavor; he plans to increase work with policymakers and expand physical-world activities in 2027"
   }
 ]
