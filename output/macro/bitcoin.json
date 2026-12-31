@@ -1810,5 +1810,181 @@
     "direction": "bullish",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "month",
+    "date": "2026-12-31",
+    "value": 50800.01171875,
+    "delta": -13.705207480242809,
+    "history": [
+      [
+        "2026-12-02",
+        58867.9921875
+      ],
+      [
+        "2026-12-03",
+        52760.890625
+      ],
+      [
+        "2026-12-04",
+        45358.2890625
+      ],
+      [
+        "2026-12-05",
+        43018.3359375
+      ],
+      [
+        "2026-12-06",
+        46408.94921875
+      ],
+      [
+        "2026-12-07",
+        47403.43359375
+      ],
+      [
+        "2026-12-08",
+        47297.51953125
+      ],
+      [
+        "2026-12-09",
+        50420.12890625
+      ],
+      [
+        "2026-12-10",
+        46876.62890625
+      ],
+      [
+        "2026-12-11",
+        46930.4453125
+      ],
+      [
+        "2026-12-12",
+        47602.0625
+      ],
+      [
+        "2026-12-13",
+        47585.7734375
+      ],
+      [
+        "2026-12-14",
+        45696.640625
+      ],
+      [
+        "2026-12-15",
+        44234.39453125
+      ],
+      [
+        "2026-12-16",
+        43988.5390625
+      ],
+      [
+        "2026-12-17",
+        44772.53515625
+      ],
+      [
+        "2026-12-18",
+        45702.828125
+      ],
+      [
+        "2026-12-19",
+        47046.83984375
+      ],
+      [
+        "2026-12-20",
+        46406.328125
+      ],
+      [
+        "2026-12-21",
+        44984.3203125
+      ],
+      [
+        "2026-12-22",
+        47983.51953125
+      ],
+      [
+        "2026-12-23",
+        46998.78515625
+      ],
+      [
+        "2026-12-24",
+        49187.49609375
+      ],
+      [
+        "2026-12-25",
+        49856.12890625
+      ],
+      [
+        "2026-12-26",
+        49297.64453125
+      ],
+      [
+        "2026-12-27",
+        49236.98828125
+      ],
+      [
+        "2026-12-28",
+        48965.03125
+      ],
+      [
+        "2026-12-29",
+        48033.078125
+      ],
+      [
+        "2026-12-30",
+        49938.203125
+      ],
+      [
+        "2026-12-31",
+        50800.01171875
+      ]
+    ],
+    "narrative": "Bitcoin was essentially flat to slightly lower over the month, and the headlines do not identify a clear, specific crypto catalyst. Broad risk-off developments, including the announced U.S. strike on Cuba, may have weighed on sentiment, while the SeekingAlpha headline about a possible Bitcoin sentiment washout is more descriptive than explanatory.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes",
+        "domain": "Yahoo",
+        "date": "20261230"
+      },
+      {
+        "title": "Sentiment Washout For Bitcoin?",
+        "domain": "SeekingAlpha",
+        "date": "20261230"
+      },
+      {
+        "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
+        "domain": "Yahoo",
+        "date": "20261229"
+      },
+      {
+        "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
+        "domain": "Yahoo",
+        "date": "20261228"
+      },
+      {
+        "title": "Weekend Commentary: Just The Facts For Now",
+        "domain": "SeekingAlpha",
+        "date": "20261227"
+      },
+      {
+        "title": "Week In Review: Dec 18, 2026 - AI Roars Back, Oil Spikes, Silver Merges",
+        "domain": "SeekingAlpha",
+        "date": "20261219"
+      },
+      {
+        "title": "Stablecoin Development shares are trading lower. The company announced it is aware of unusual trading activity and that there has been no material development in its business and affairs.",
+        "domain": "Benzinga",
+        "date": "20261217"
+      },
+      {
+        "title": "StablecoinX shares are trading higher after the company launched its flagship infrastructure software platform, StablecoinX Harness.",
+        "domain": "Benzinga",
+        "date": "20261203"
+      }
+    ],
+    "fetch_succeeded": true,
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

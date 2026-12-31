@@ -1659,5 +1659,150 @@
     "direction": "bearish",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "month",
+    "date": "2026-12-31",
+    "value": 42.209999084472656,
+    "delta": -4.582138141419656,
+    "history": [
+      [
+        "2026-12-02",
+        44.23699951171875
+      ],
+      [
+        "2026-12-03",
+        45.92599868774414
+      ],
+      [
+        "2026-12-04",
+        45.68299865722656
+      ],
+      [
+        "2026-12-07",
+        44.63399887084961
+      ],
+      [
+        "2026-12-08",
+        44.92399978637695
+      ],
+      [
+        "2026-12-09",
+        45.46699905395508
+      ],
+      [
+        "2026-12-10",
+        43.90299987792969
+      ],
+      [
+        "2026-12-11",
+        43.29199981689453
+      ],
+      [
+        "2026-12-14",
+        41.72999954223633
+      ],
+      [
+        "2026-12-15",
+        42.9379997253418
+      ],
+      [
+        "2026-12-16",
+        41.38100051879883
+      ],
+      [
+        "2026-12-17",
+        43.321998596191406
+      ],
+      [
+        "2026-12-18",
+        42.74599838256836
+      ],
+      [
+        "2026-12-21",
+        41.92499923706055
+      ],
+      [
+        "2026-12-22",
+        40.97700119018555
+      ],
+      [
+        "2026-12-23",
+        41.46099853515625
+      ],
+      [
+        "2026-12-24",
+        42.42399978637695
+      ],
+      [
+        "2026-12-28",
+        41.553001403808594
+      ],
+      [
+        "2026-12-29",
+        41.132999420166016
+      ],
+      [
+        "2026-12-30",
+        40.27399826049805
+      ],
+      [
+        "2026-12-31",
+        42.209999084472656
+      ]
+    ],
+    "narrative": "Silver fell 4.58 over the month, and the Yahoo headline calling it its worst year since 1981 confirms broad weakness, but it does not identify a specific new catalyst. The Dec. 16 BTIG commentary cited a bullish setup for gold and silver ETFs, creating a conflicting signal; overall, no clear single driver is evident and the move appears largely positioning or broad-market drift.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "I Got 3 Big Bets Wrong In 2026: What I Learned",
+        "domain": "SeekingAlpha",
+        "date": "20261231"
+      },
+      {
+        "title": "Silver Prices Today: What Investors Need to Know About Silver\u2019s Latest Move",
+        "domain": "Yahoo",
+        "date": "20261229"
+      },
+      {
+        "title": "Gold, Silver Or Copper For $100,000 In 2027?",
+        "domain": "Yahoo",
+        "date": "20261228"
+      },
+      {
+        "title": "Weekend Commentary: Just The Facts For Now",
+        "domain": "SeekingAlpha",
+        "date": "20261227"
+      },
+      {
+        "title": "Silver Is Having Its Worst Year Since 1981",
+        "domain": "Yahoo",
+        "date": "20261226"
+      },
+      {
+        "title": "The Biggest Dividend Investing Mistake I See Heading Into 2027",
+        "domain": "SeekingAlpha",
+        "date": "20261226"
+      },
+      {
+        "title": "SGOV ETF Beat Bitcoin, Nvidia and Gold in 2026: Should Investors Buy Treasury ETFs for 2027?",
+        "domain": "Benzinga",
+        "date": "20261225"
+      },
+      {
+        "title": "Gold Bears Aren\u2019t Out of the Woods Yet, But BTIG Sees a Bullish Setup for Gold, Silver ETFs",
+        "domain": "Benzinga",
+        "date": "20261216"
+      },
+      {
+        "title": "New Found Gold shares are trading higher after the company announced it has expanded its recently bought deal financing round to C$56 million.",
+        "domain": "Benzinga",
+        "date": "20261214"
+      }
+    ],
+    "fetch_succeeded": true,
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

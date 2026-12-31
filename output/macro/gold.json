@@ -1807,5 +1807,150 @@
     "direction": "bearish",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "month",
+    "date": "2026-12-31",
+    "value": 3564.0,
+    "delta": -3.139013452914796,
+    "history": [
+      [
+        "2026-12-02",
+        3679.5
+      ],
+      [
+        "2026-12-03",
+        3770.89990234375
+      ],
+      [
+        "2026-12-04",
+        3783.300048828125
+      ],
+      [
+        "2026-12-07",
+        3784.800048828125
+      ],
+      [
+        "2026-12-08",
+        3797.10009765625
+      ],
+      [
+        "2026-12-09",
+        3801.800048828125
+      ],
+      [
+        "2026-12-10",
+        3745.800048828125
+      ],
+      [
+        "2026-12-11",
+        3743.699951171875
+      ],
+      [
+        "2026-12-14",
+        3689.60009765625
+      ],
+      [
+        "2026-12-15",
+        3738.10009765625
+      ],
+      [
+        "2026-12-16",
+        3638.800048828125
+      ],
+      [
+        "2026-12-17",
+        3734.60009765625
+      ],
+      [
+        "2026-12-18",
+        3677.89990234375
+      ],
+      [
+        "2026-12-21",
+        3635.89990234375
+      ],
+      [
+        "2026-12-22",
+        3607.300048828125
+      ],
+      [
+        "2026-12-23",
+        3618.60009765625
+      ],
+      [
+        "2026-12-24",
+        3646.699951171875
+      ],
+      [
+        "2026-12-28",
+        3603.10009765625
+      ],
+      [
+        "2026-12-29",
+        3564.199951171875
+      ],
+      [
+        "2026-12-30",
+        3533.60009765625
+      ],
+      [
+        "2026-12-31",
+        3564.0
+      ]
+    ],
+    "narrative": "Gold was essentially flat to slightly lower over the month, and there is no clear single catalyst in the headlines provided. The bearish tone in \u201cGold's Worst Year Since 2013\u201d and \u201cSGOV ETF Beat Bitcoin, Nvidia and Gold in 2026\u201d points to weak relative demand and competition from Treasury yields, but these appear more like retrospective sentiment than a specific monthly driver.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "I Got 3 Big Bets Wrong In 2026: What I Learned",
+        "domain": "SeekingAlpha",
+        "date": "20261231"
+      },
+      {
+        "title": "A Mechanic Bought One Gold Coin With His Tax Refund Every April From 2005 to 2015. Now 70, He Has 11 Coins That Cost About $11,700 and Are Worth About $40,000",
+        "domain": "Yahoo",
+        "date": "20261230"
+      },
+      {
+        "title": "Ray Dalio Says America Will Pay Its Debts but the Dollars It Pays With Will Be Worth Less",
+        "domain": "Yahoo",
+        "date": "20261230"
+      },
+      {
+        "title": "Their Late Aunt Bought 36 Gold Bars in 2004, When an Ounce Cost Less Than $400. Two Sisters, 59 and 63, Found Them in Her Safe Deposit Box, and Each One\u2019s Half Is Worth About $65,461",
+        "domain": "Yahoo",
+        "date": "20261230"
+      },
+      {
+        "title": "Gold's Worst Year Since 2013: What History Says Happens When the Fed Stops Hiking",
+        "domain": "Benzinga",
+        "date": "20261229"
+      },
+      {
+        "title": "2027 S&P 500 Market Outlook: Earnings Growth May Not Be Enough",
+        "domain": "SeekingAlpha",
+        "date": "20261229"
+      },
+      {
+        "title": "2 Beaten-Down ETF Income Opportunities",
+        "domain": "SeekingAlpha",
+        "date": "20261228"
+      },
+      {
+        "title": "SGOV ETF Beat Bitcoin, Nvidia and Gold in 2026: Should Investors Buy Treasury ETFs for 2027?",
+        "domain": "Benzinga",
+        "date": "20261225"
+      },
+      {
+        "title": "Donald Trump Jr. Reportedly Promoted Goldco More Than 100 Times Since 2023 \u2014 Firm Settles SEC Allegations It Misled Investors for $6.1 Million",
+        "domain": "Benzinga",
+        "date": "20261220"
+      }
+    ],
+    "fetch_succeeded": true,
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

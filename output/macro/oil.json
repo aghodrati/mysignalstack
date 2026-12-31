@@ -1713,5 +1713,160 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "month",
+    "date": "2026-12-31",
+    "value": 80.70999908447266,
+    "delta": -7.2192193740844175,
+    "history": [
+      [
+        "2026-12-02",
+        86.98999786376953
+      ],
+      [
+        "2026-12-03",
+        84.36000061035156
+      ],
+      [
+        "2026-12-04",
+        83.1500015258789
+      ],
+      [
+        "2026-12-07",
+        81.58999633789062
+      ],
+      [
+        "2026-12-08",
+        82.29000091552734
+      ],
+      [
+        "2026-12-09",
+        82.01000213623047
+      ],
+      [
+        "2026-12-10",
+        81.91000366210938
+      ],
+      [
+        "2026-12-11",
+        77.19999694824219
+      ],
+      [
+        "2026-12-14",
+        77.5199966430664
+      ],
+      [
+        "2026-12-15",
+        76.08000183105469
+      ],
+      [
+        "2026-12-16",
+        78.33999633789062
+      ],
+      [
+        "2026-12-17",
+        81.51000213623047
+      ],
+      [
+        "2026-12-18",
+        81.25
+      ],
+      [
+        "2026-12-21",
+        81.94000244140625
+      ],
+      [
+        "2026-12-22",
+        84.33999633789062
+      ],
+      [
+        "2026-12-23",
+        81.29000091552734
+      ],
+      [
+        "2026-12-24",
+        80.93000030517578
+      ],
+      [
+        "2026-12-28",
+        79.88999938964844
+      ],
+      [
+        "2026-12-29",
+        78.93000030517578
+      ],
+      [
+        "2026-12-30",
+        76.36000061035156
+      ],
+      [
+        "2026-12-31",
+        80.70999908447266
+      ]
+    ],
+    "narrative": "WTI's roughly 8% monthly decline is most plausibly associated with weak refined-product demand and broader market softness, with \"Gasoline Prices End 2026 At 10-Month Low\" providing the clearest bearish signal. Late-month Strait of Hormuz incidents and the OPEC report may have offered some support, but they are too recent or nonspecific to explain the full move or establish a durable reversal catalyst.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Gasoline Prices End 2026 At 10-Month Low",
+        "domain": "SeekingAlpha",
+        "date": "20261230"
+      },
+      {
+        "title": "Exchange-Traded Funds Lower as US Equities Fall After Midday",
+        "domain": "Yahoo",
+        "date": "20261229"
+      },
+      {
+        "title": "Sector Update: Energy Stocks Gain Pre-Bell Tuesday",
+        "domain": "Yahoo",
+        "date": "20261229"
+      },
+      {
+        "title": "Oil Is Up, But Transocean's Revenue Barely Moved",
+        "domain": "Yahoo",
+        "date": "20261229"
+      },
+      {
+        "title": "Tanker Near Al Faw, Iraq, Claims Projectile Exploded Off Starboard Side; No Damage Or Casualties Reported",
+        "domain": "Benzinga",
+        "date": "20261229"
+      },
+      {
+        "title": "Qatar's Nakilat Says LNG Carrier Bu Samra Damaged After Being Hit By Unidentified Objects In Strait Of Hormuz On Monday",
+        "domain": "Benzinga",
+        "date": "20261229"
+      },
+      {
+        "title": "Oil Futures, ETFs Rise As Zohran Mamdani Joins Kamala Harris, Gavin Newsom to Slam Trump's Attack on Cuba: 'Horrifying Consequences'",
+        "domain": "Benzinga",
+        "date": "20261229"
+      },
+      {
+        "title": "OPEC Monthly Oil Market Report, December 2026",
+        "domain": "SeekingAlpha",
+        "date": "20261228"
+      },
+      {
+        "title": "2026 Oil Markets: From Expectation To Intractable Conflict",
+        "domain": "SeekingAlpha",
+        "date": "20261227"
+      },
+      {
+        "title": "Stock Market Today: Quantum Fears Lift Cybersecurity and Sink Bitcoin as Huang Faces the Senate",
+        "domain": "ChartMill",
+        "date": "20261204"
+      },
+      {
+        "title": "Stock Market Today: Chips Rally on Jensen Huang's Defense, but Lawmakers Call It \"Willful Blindness\"",
+        "domain": "ChartMill",
+        "date": "20261202"
+      }
+    ],
+    "fetch_succeeded": true,
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

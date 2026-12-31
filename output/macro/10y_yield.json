@@ -1611,5 +1611,147 @@
     ],
     "fetch_succeeded": true,
     "week": "2026-W52"
+  },
+  {
+    "period": "month",
+    "date": "2026-12-31",
+    "value": 5.1479997634887695,
+    "delta": 0.07199954986572266,
+    "history": [
+      [
+        "2026-12-02",
+        5.076000213623047
+      ],
+      [
+        "2026-12-03",
+        5.076000213623047
+      ],
+      [
+        "2026-12-04",
+        5.021999835968018
+      ],
+      [
+        "2026-12-07",
+        5.004000186920166
+      ],
+      [
+        "2026-12-08",
+        5.004000186920166
+      ],
+      [
+        "2026-12-09",
+        4.936999797821045
+      ],
+      [
+        "2026-12-10",
+        4.928999900817871
+      ],
+      [
+        "2026-12-11",
+        4.882999897003174
+      ],
+      [
+        "2026-12-14",
+        4.859000205993652
+      ],
+      [
+        "2026-12-15",
+        4.839000225067139
+      ],
+      [
+        "2026-12-16",
+        4.894999980926514
+      ],
+      [
+        "2026-12-17",
+        4.9710001945495605
+      ],
+      [
+        "2026-12-18",
+        4.979000091552734
+      ],
+      [
+        "2026-12-21",
+        5.010000228881836
+      ],
+      [
+        "2026-12-22",
+        5.011000156402588
+      ],
+      [
+        "2026-12-23",
+        5.0279998779296875
+      ],
+      [
+        "2026-12-24",
+        5.0279998779296875
+      ],
+      [
+        "2026-12-28",
+        5.035999774932861
+      ],
+      [
+        "2026-12-29",
+        5.064000129699707
+      ],
+      [
+        "2026-12-30",
+        5.056000232696533
+      ],
+      [
+        "2026-12-31",
+        5.1479997634887695
+      ]
+    ],
+    "narrative": "The modest 7-basis-point rise appears consistent with a mild repricing toward higher-for-longer policy, supported by headlines that investors see potential for two more Fed hikes in 2027 and that inflation may remain above target until 2029. However, no single headline provides a definitive monthly catalyst, so the move was likely driven by broad rate expectations and positioning rather than a discrete shock.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "The Fed Expects To Miss Its Target Until 2029 - Why Wait To Raise Rates?",
+        "domain": "SeekingAlpha",
+        "date": "20261231"
+      },
+      {
+        "title": "Expect The Fed To Conduct Smaller RMP Than A Year Ago",
+        "domain": "SeekingAlpha",
+        "date": "20261231"
+      },
+      {
+        "title": "Two Measures Of Inflation: November 2026",
+        "domain": "SeekingAlpha",
+        "date": "20261229"
+      },
+      {
+        "title": "Billionaire Ken Fisher\u2019s Firm Went From $3.8 Million to $4.6 Billion in This Treasury ETF in Just 3 Months",
+        "domain": "Yahoo",
+        "date": "20261228"
+      },
+      {
+        "title": "Trump Turns on the Fed Again, Says US Should Have Lowest Interest Rates in the World: \u2018Biggest Problem We Have Isn\u2019t China, It\u2019s the Fed\u2019",
+        "domain": "Benzinga",
+        "date": "20261224"
+      },
+      {
+        "title": "Regulators Shelve Major Bank Liquidity Rules Overhaul, Raising Questions About Post-SVB Safeguards: Report",
+        "domain": "Benzinga",
+        "date": "20261222"
+      },
+      {
+        "title": "Two More Fed Hikes in 2027? Bond ETFs Reveal Where Investors Are Placing Their Bets",
+        "domain": "Benzinga",
+        "date": "20261218"
+      },
+      {
+        "title": "Trump Vs. Warsh: SPY Owners' Real Risk Is Inflation",
+        "domain": "Yahoo",
+        "date": "20261218"
+      },
+      {
+        "title": "Nvidia stock got cut in half \u2014 and the bond market saw it coming: Chart of the Day",
+        "domain": "Yahoo",
+        "date": "20261217"
+      }
+    ],
+    "fetch_succeeded": true
   }
 ]

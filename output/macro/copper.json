@@ -1441,5 +1441,140 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "month",
+    "date": "2026-12-31",
+    "value": 5.92549991607666,
+    "delta": 6.020749283571192,
+    "history": [
+      [
+        "2026-12-02",
+        5.589000225067139
+      ],
+      [
+        "2026-12-03",
+        5.618000030517578
+      ],
+      [
+        "2026-12-04",
+        5.578000068664551
+      ],
+      [
+        "2026-12-07",
+        5.468999862670898
+      ],
+      [
+        "2026-12-08",
+        5.502500057220459
+      ],
+      [
+        "2026-12-09",
+        5.578499794006348
+      ],
+      [
+        "2026-12-10",
+        5.474999904632568
+      ],
+      [
+        "2026-12-11",
+        5.388999938964844
+      ],
+      [
+        "2026-12-14",
+        5.235000133514404
+      ],
+      [
+        "2026-12-15",
+        5.243500232696533
+      ],
+      [
+        "2026-12-16",
+        5.222499847412109
+      ],
+      [
+        "2026-12-17",
+        5.411499977111816
+      ],
+      [
+        "2026-12-18",
+        5.382999897003174
+      ],
+      [
+        "2026-12-21",
+        5.415999889373779
+      ],
+      [
+        "2026-12-22",
+        5.388500213623047
+      ],
+      [
+        "2026-12-23",
+        5.410999774932861
+      ],
+      [
+        "2026-12-24",
+        5.454999923706055
+      ],
+      [
+        "2026-12-28",
+        5.394999980926514
+      ],
+      [
+        "2026-12-29",
+        5.377999782562256
+      ],
+      [
+        "2026-12-30",
+        5.432499885559082
+      ],
+      [
+        "2026-12-31",
+        5.92549991607666
+      ]
+    ],
+    "narrative": "No clear single catalyst this month\u2014copper's modest rise appears driven by broad positioning around AI and energy-transition demand, alongside tariff and supply-chain speculation. The \u201c2027 Market Outlook\u201d tariff/US-stockpile warning and SeekingAlpha\u2019s \u201cCopper Fundamentals Remain Mixed\u201d point to offsetting forces rather than a clean directional signal.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China",
+        "domain": "Benzinga",
+        "date": "20261227"
+      },
+      {
+        "title": "Weekend Commentary: Just The Facts For Now",
+        "domain": "SeekingAlpha",
+        "date": "20261227"
+      },
+      {
+        "title": "CopperCorp Resources Inc. (TSXV:CPER) Closes First Tranche of Private Placement Raising Over $568,000",
+        "domain": "Yahoo",
+        "date": "20261223"
+      },
+      {
+        "title": "ETFs to Benefit as AI Boom & Energy Transition Fuel Copper Demand",
+        "domain": "Yahoo",
+        "date": "20261223"
+      },
+      {
+        "title": "Copper Fundamentals Remain Mixed",
+        "domain": "SeekingAlpha",
+        "date": "20261222"
+      },
+      {
+        "title": "He Moves $300,000 of His 401(k) Out of Stocks and Into Copper to Escape the AI Hype. Copper Sinks Nearly 20% Anyway, Because the Metal Was Riding the Same Bet",
+        "domain": "Yahoo",
+        "date": "20261221"
+      },
+      {
+        "title": "2027 Market Outlook: 5 Charts Flash Warning Signs",
+        "domain": "SeekingAlpha",
+        "date": "20261218"
+      }
+    ],
+    "fetch_succeeded": true,
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

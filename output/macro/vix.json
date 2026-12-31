@@ -1935,5 +1935,137 @@
     ],
     "fetch_succeeded": true,
     "week": "2026-W52"
+  },
+  {
+    "period": "month",
+    "date": "2026-12-31",
+    "value": 17.950000762939453,
+    "delta": -0.42999839782714844,
+    "history": [
+      [
+        "2026-12-02",
+        18.3799991607666
+      ],
+      [
+        "2026-12-03",
+        18.459999084472656
+      ],
+      [
+        "2026-12-04",
+        21.670000076293945
+      ],
+      [
+        "2026-12-07",
+        23.260000228881836
+      ],
+      [
+        "2026-12-08",
+        21.829999923706055
+      ],
+      [
+        "2026-12-09",
+        20.729999542236328
+      ],
+      [
+        "2026-12-10",
+        26.229999542236328
+      ],
+      [
+        "2026-12-11",
+        23.25
+      ],
+      [
+        "2026-12-14",
+        24.610000610351562
+      ],
+      [
+        "2026-12-15",
+        25.399999618530273
+      ],
+      [
+        "2026-12-16",
+        23.770000457763672
+      ],
+      [
+        "2026-12-17",
+        20.3799991607666
+      ],
+      [
+        "2026-12-18",
+        17.389999389648438
+      ],
+      [
+        "2026-12-21",
+        17.0
+      ],
+      [
+        "2026-12-22",
+        17.350000381469727
+      ],
+      [
+        "2026-12-23",
+        15.680000305175781
+      ],
+      [
+        "2026-12-24",
+        14.819999694824219
+      ],
+      [
+        "2026-12-28",
+        15.430000305175781
+      ],
+      [
+        "2026-12-29",
+        15.550000190734863
+      ],
+      [
+        "2026-12-30",
+        16.81999969482422
+      ],
+      [
+        "2026-12-31",
+        17.950000762939453
+      ]
+    ],
+    "narrative": "There is no clear single catalyst in the listed headlines for the modest 0.43-point decline in the VIX. The Dec. 31 report citing US inflation worries and Fed caution suggests ongoing macro uncertainty, while the mostly India-specific market updates are unlikely to have materially driven US volatility; the move was probably broad positioning or drift.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Sensex, Nifty seen weaker amid US inflation worries, Fed caution",
+        "domain": "NewsBytes",
+        "date": "20261231"
+      },
+      {
+        "title": "opening: Trading setup for the day",
+        "domain": "The Economic Times",
+        "date": "20261231"
+      },
+      {
+        "title": "Mid Day Bell: Nifty Flat as Realty Leads, Pharma Drags",
+        "domain": "scanx.trade",
+        "date": "20261230"
+      },
+      {
+        "title": "opening: Trading setup for the day",
+        "domain": "The Economic Times",
+        "date": "20261230"
+      },
+      {
+        "title": "Mid Day Bell: Nifty Slips Below 25,200 as PSU Banks Drag Indices",
+        "domain": "scanx.trade",
+        "date": "20261229"
+      },
+      {
+        "title": "Street poised for positive start as GIFT Nifty signals gains",
+        "domain": "The Economic Times",
+        "date": "20261229"
+      },
+      {
+        "title": "Macro Outlook For AI Stocks Into 2027",
+        "domain": "Seeking Alpha",
+        "date": "20261228"
+      }
+    ],
+    "fetch_succeeded": true
   }
 ]
