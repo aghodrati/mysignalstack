@@ -14336,5 +14336,15 @@
     "name": "Trillium Labs",
     "ticker_guess": null,
     "why": "The author launched Trillium Labs in October 2026 as his new AI-focused endeavor; he plans to increase work with policymakers and expand physical-world activities in 2027"
+  },
+  {
+    "type": "company",
+    "date": "2027-01-01",
+    "source": "Not Boring",
+    "article_title": "Weekly Dose of Optimism #226",
+    "article_link": "https://www.notboring.co/p/weekly-dose-of-optimism-226",
+    "name": "OpenAI",
+    "ticker_guess": null,
+    "why": "Published 55 AI-generated papers addressing major open problems in mathematics and physics; claimed results include work on the Grand Riemann Hypothesis, Navier\u2013Stokes equations, Langlands program, and cosmic censorship, though none had been peer-reviewed."
   }
 ]

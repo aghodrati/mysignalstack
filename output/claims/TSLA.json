@@ -359,5 +359,24 @@
     "trade_worthy": false,
     "context": "Tesla\u2019s Fort Bend plan calls for approximately $10.1 billion of investment, including $8.6 billion of equipment, while the company has not disclosed final cell technology, phase-one capacity, power design or a firm production schedule. The article presents competing evidence for TOPCon and HJT, notes that HJT lines are materially more expensive, and indicates that the imported tools alone may represent only part of a much larger build. Large early capex combined with uncertain process selection, domestic production costs and competition from much cheaper Chinese modules creates a risk that solar growth will dilute near-term free cash flow or earn below-target returns.",
     "source": "SemiAnalysis"
+  },
+  {
+    "id": "028acaeaebb9b3da",
+    "ticker": "TSLA",
+    "source_link": "https://www.notboring.co/p/weekly-dose-of-optimism-226",
+    "source_title": "Weekly Dose of Optimism #226",
+    "event_type": "product_launch",
+    "created": "2027-01-01",
+    "claim": "Optimus strengthens Tesla\u2019s long-term robotics growth narrative",
+    "direction": "long",
+    "confidence": 0.91,
+    "importance": 6,
+    "expected_return_pct": 0.0,
+    "expected_horizon_days": 0,
+    "catalysts": [],
+    "invalidation": [],
+    "trade_worthy": false,
+    "context": "Tesla unveiled a video of Optimus Gen 3 humanoid robots autonomously playing soccer outdoors against each other without teleoperation. The demonstration may improve perceptions of Tesla\u2019s robotics capabilities and support expectations that robotics could become a significant business opportunity for Tesla in 2027 and beyond, but it provides no evidence here of commercialization, revenue, margins, or production scale.",
+    "source": "Not Boring"
   }
 ]
