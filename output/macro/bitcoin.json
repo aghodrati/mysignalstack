@@ -1986,5 +1986,70 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2027-01-02",
+    "value": 46935.62109375,
+    "delta": -4.791351513767972,
+    "history": [
+      [
+        "2026-12-27",
+        49236.98828125
+      ],
+      [
+        "2026-12-28",
+        48965.03125
+      ],
+      [
+        "2026-12-29",
+        48033.078125
+      ],
+      [
+        "2026-12-30",
+        49938.203125
+      ],
+      [
+        "2026-12-31",
+        49323.1875
+      ],
+      [
+        "2027-01-01",
+        47345.84765625
+      ],
+      [
+        "2027-01-02",
+        46935.62109375
+      ]
+    ],
+    "narrative": "Bitcoin's modest weekly decline appears most plausibly tied to broad risk-off positioning rather than a crypto-specific catalyst: the Dec. 31 report of equity futures falling amid an oil surge points to tighter financial conditions and weaker risk appetite. The Dec. 30 headline about mixed futures ahead of FOMC minutes and the \"Sentiment Washout For Bitcoin?\" commentary reinforce uncertainty, but neither provides a clear, specific driver.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge",
+        "domain": "Yahoo",
+        "date": "20261231"
+      },
+      {
+        "title": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes",
+        "domain": "Yahoo",
+        "date": "20261230"
+      },
+      {
+        "title": "Sentiment Washout For Bitcoin?",
+        "domain": "SeekingAlpha",
+        "date": "20261230"
+      },
+      {
+        "title": "Weekend Commentary: Just The Facts For Now",
+        "domain": "SeekingAlpha",
+        "date": "20261227"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W53",
+    "direction": "bearish",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

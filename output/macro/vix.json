@@ -2067,5 +2067,65 @@
       }
     ],
     "fetch_succeeded": true
+  },
+  {
+    "period": "week",
+    "date": "2027-01-02",
+    "value": 17.690000534057617,
+    "delta": 2.8700008392333984,
+    "history": [
+      [
+        "2026-12-28",
+        15.430000305175781
+      ],
+      [
+        "2026-12-29",
+        15.550000190734863
+      ],
+      [
+        "2026-12-30",
+        16.81999969482422
+      ],
+      [
+        "2026-12-31",
+        17.690000534057617
+      ]
+    ],
+    "narrative": "The VIX's weekly rise was most plausibly driven by renewed macro uncertainty around US inflation and the Fed, reflected in the headline that Sensex and Nifty were seen weaker amid \"US inflation worries\" and \"Fed caution.\" Negative GIFT Nifty cues and expectations of a weak opening likely reinforced near-term risk aversion, even as Indian equities ended 2026 at a record high.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Nifty Ends Marginally Lower; Auto Stocks Shine on Strong December Sales",
+        "domain": "scanx.trade",
+        "date": "20270101"
+      },
+      {
+        "title": "My New Year's resolution? To disappoint more people",
+        "domain": "LBC",
+        "date": "20270101"
+      },
+      {
+        "title": "Street braces for weak opening on negative GIFT Nifty cues",
+        "domain": "The Economic Times",
+        "date": "20270101"
+      },
+      {
+        "title": "Nifty Ends 2026 at Record High, Metal Stocks Lead Rally",
+        "domain": "scanx.trade",
+        "date": "20261231"
+      },
+      {
+        "title": "Sensex, Nifty seen weaker amid US inflation worries, Fed caution",
+        "domain": "NewsBytes",
+        "date": "20261231"
+      },
+      {
+        "title": "opening: Trading setup for the day",
+        "domain": "The Economic Times",
+        "date": "20261231"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W53"
   }
 ]

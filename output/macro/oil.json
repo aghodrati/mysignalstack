@@ -1868,5 +1868,68 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2027-01-02",
+    "value": 80.87000274658203,
+    "delta": -0.07413512710676695,
+    "history": [
+      [
+        "2026-12-28",
+        79.88999938964844
+      ],
+      [
+        "2026-12-29",
+        78.93000030517578
+      ],
+      [
+        "2026-12-30",
+        76.36000061035156
+      ],
+      [
+        "2026-12-31",
+        80.87000274658203
+      ]
+    ],
+    "narrative": "WTI was essentially unchanged this week, with no clear single catalyst: geopolitical risk around the Strait of Hormuz, including the damaged LNG carrier and reported projectile near an Iraqi tanker, was offset by the absence of casualties or confirmed supply disruption. The headline that U.S. emergency oil stocks are 38% lower than at the start of the spring Iran war adds a modest upside vulnerability, but the 10-month low in gasoline prices and quiet price action suggest broad positioning and drift dominated.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "The U.S. Has 38% Less Emergency Oil to Hold Prices Down Than When the Spring 2026 Iran War Began",
+        "domain": "Yahoo",
+        "date": "20270102"
+      },
+      {
+        "title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Thursday",
+        "domain": "Yahoo",
+        "date": "20261231"
+      },
+      {
+        "title": "Macro Insights: The Great Market Reversal Vs. 2027 Crash Risks, And Where Capital Is Heading Next",
+        "domain": "SeekingAlpha",
+        "date": "20261231"
+      },
+      {
+        "title": "Gasoline Prices End 2026 At 10-Month Low",
+        "domain": "SeekingAlpha",
+        "date": "20261230"
+      },
+      {
+        "title": "Tanker Near Al Faw, Iraq, Claims Projectile Exploded Off Starboard Side; No Damage Or Casualties Reported",
+        "domain": "Benzinga",
+        "date": "20261229"
+      },
+      {
+        "title": "Qatar's Nakilat Says LNG Carrier Bu Samra Damaged After Being Hit By Unidentified Objects In Strait Of Hormuz On Monday",
+        "domain": "Benzinga",
+        "date": "20261229"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W53",
+    "direction": "bullish",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

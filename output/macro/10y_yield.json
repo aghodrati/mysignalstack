@@ -1753,5 +1753,55 @@
       }
     ],
     "fetch_succeeded": true
+  },
+  {
+    "period": "week",
+    "date": "2027-01-02",
+    "value": 5.199999809265137,
+    "delta": 0.17199993133544922,
+    "history": [
+      [
+        "2026-12-28",
+        5.035999774932861
+      ],
+      [
+        "2026-12-29",
+        5.064000129699707
+      ],
+      [
+        "2026-12-30",
+        5.056000232696533
+      ],
+      [
+        "2026-12-31",
+        5.199999809265137
+      ]
+    ],
+    "narrative": "The clearest potential catalyst was the headline \u201cTrump Bombs Iran Again: This Time Could Be Worse,\u201d as renewed conflict likely lifted oil and inflation-risk expectations and increased the term premium, pushing the 10-year yield higher. The \u201cAre Long-Term Bonds Really Safe Money?\u201d piece may reflect or reinforce broader concern about duration risk, but there is no definitive market-specific evidence in the listed headlines alone.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Trump Bombs Iran Again: This Time Could Be Worse",
+        "domain": "SeekingAlpha",
+        "date": "20270102"
+      },
+      {
+        "title": "Moving Averages Of The Ivy Portfolio And S&P 500: December 2026",
+        "domain": "SeekingAlpha",
+        "date": "20270102"
+      },
+      {
+        "title": "Are Long-Term Bonds Really Safe Money?",
+        "domain": "Yahoo",
+        "date": "20270101"
+      },
+      {
+        "title": "Stocks Rose Four Years Running. Should You Sell Some?",
+        "domain": "Yahoo",
+        "date": "20270101"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W53"
   }
 ]

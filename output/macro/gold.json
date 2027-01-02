@@ -1952,5 +1952,63 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2027-01-02",
+    "value": 3596.699951171875,
+    "delta": -1.3711026591023079,
+    "history": [
+      [
+        "2026-12-28",
+        3603.10009765625
+      ],
+      [
+        "2026-12-29",
+        3564.199951171875
+      ],
+      [
+        "2026-12-30",
+        3533.60009765625
+      ],
+      [
+        "2026-12-31",
+        3596.699951171875
+      ]
+    ],
+    "narrative": "No clear single catalyst appears to explain gold's nearly unchanged weekly move. The Benzinga piece on gold's worst year since 2013 and what happens when the Fed stops hiking is historical context rather than a specific new driver, while the silver-focused headlines and personal gold-investment stories are not strong signals for gold futures; broad positioning or drift is the most plausible explanation.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It\u2019s Worth About $116,900, and the Gain From His Lifetime Will Never Be Taxed",
+        "domain": "Yahoo",
+        "date": "20270101"
+      },
+      {
+        "title": "Comex Update: Silver Is Flashing Early Warning Signs Of A Big Move Up",
+        "domain": "SeekingAlpha",
+        "date": "20270101"
+      },
+      {
+        "title": "CFTC CoTs: Managed Money Is Short Silver For The First Time Since February 2024",
+        "domain": "SeekingAlpha",
+        "date": "20270101"
+      },
+      {
+        "title": "His Grandmother Bought 28 Gold Coins for About $8,100 Two Days Before the Year 2000 and Hid Them in a Flour Tin. Her 44-Year-Old Grandson Found Them Worth About $101,800",
+        "domain": "Yahoo",
+        "date": "20270101"
+      },
+      {
+        "title": "Gold's Worst Year Since 2013: What History Says Happens When the Fed Stops Hiking",
+        "domain": "Benzinga",
+        "date": "20261229"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W53",
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]

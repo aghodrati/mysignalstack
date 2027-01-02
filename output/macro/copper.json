@@ -1576,5 +1576,58 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2027-01-02",
+    "value": 5.981500148773193,
+    "delta": 9.65169995290196,
+    "history": [
+      [
+        "2026-12-28",
+        5.394999980926514
+      ],
+      [
+        "2026-12-29",
+        5.377999782562256
+      ],
+      [
+        "2026-12-30",
+        5.432499885559082
+      ],
+      [
+        "2026-12-31",
+        5.981500148773193
+      ]
+    ],
+    "narrative": "Copper's sharp weekly rise was most plausibly driven by tariff-related positioning and expectations of a tighter U.S. market: Benzinga's report that a million-ton U.S. stockpile is starving China and Yahoo's coverage of Trump's tariffs reshaping copper trade both point to supply dislocation and regional premiums. The Freeport headline reinforces the tariff-driven theme, although the durability of the move remains uncertain as trade flows adjust.",
+    "has_clear_driver": true,
+    "headlines_used": [
+      {
+        "title": "Buy Freeport Stock On The Copper Tariff, Or Wait?",
+        "domain": "Yahoo",
+        "date": "20270101"
+      },
+      {
+        "title": "Trump's Tariffs Reshape Copper Trade: ETFs in Focus",
+        "domain": "Yahoo",
+        "date": "20261231"
+      },
+      {
+        "title": "Copper Prices Face a 2027 Tariff Test as Million-Ton US Stockpile Starves China",
+        "domain": "Benzinga",
+        "date": "20261227"
+      },
+      {
+        "title": "Weekend Commentary: Just The Facts For Now",
+        "domain": "SeekingAlpha",
+        "date": "20261227"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W53",
+    "direction": "bullish",
+    "confidence": "medium",
+    "trade_worthy": true
   }
 ]

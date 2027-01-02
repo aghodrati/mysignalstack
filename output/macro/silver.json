@@ -1804,5 +1804,58 @@
     "direction": "neutral",
     "confidence": "low",
     "trade_worthy": false
+  },
+  {
+    "period": "week",
+    "date": "2027-01-02",
+    "value": 42.44200134277344,
+    "delta": 0.04243248276241118,
+    "history": [
+      [
+        "2026-12-28",
+        41.553001403808594
+      ],
+      [
+        "2026-12-29",
+        41.132999420166016
+      ],
+      [
+        "2026-12-30",
+        40.27399826049805
+      ],
+      [
+        "2026-12-31",
+        42.44200134277344
+      ]
+    ],
+    "narrative": "No clear single catalyst drove the nearly unchanged week; silver appears to have mostly drifted amid positioning and activity. The Seeking Alpha reports on managed money turning net short and silver flashing warning signs of a move higher provide a possible contrarian bullish setup, but they do not explain a realized move this week.",
+    "has_clear_driver": false,
+    "headlines_used": [
+      {
+        "title": "Comex Update: Silver Is Flashing Early Warning Signs Of A Big Move Up",
+        "domain": "SeekingAlpha",
+        "date": "20270101"
+      },
+      {
+        "title": "CFTC CoTs: Managed Money Is Short Silver For The First Time Since February 2024",
+        "domain": "SeekingAlpha",
+        "date": "20270101"
+      },
+      {
+        "title": "2 Silver ETFs to Watch for Outsized Volume in Trading",
+        "domain": "Yahoo",
+        "date": "20261231"
+      },
+      {
+        "title": "Silver Prices Today: What Investors Need to Know About Silver\u2019s Latest Move",
+        "domain": "Yahoo",
+        "date": "20261229"
+      }
+    ],
+    "fetch_succeeded": true,
+    "week": "2026-W53",
+    "direction": "neutral",
+    "confidence": "low",
+    "trade_worthy": false
   }
 ]
